@@ -1,0 +1,183 @@
+{
+  "common": {
+    "currency": "₦",
+    "continue": "Continue",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "submit": "Submit",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  },
+  "navigation": {
+    "cover": "Cover",
+    "summary": "Project Summary",
+    "company": "Company Introduction",
+    "market": "Market Analysis",
+    "product": "Product & Service",
+    "business": "Business Model",
+    "marketing": "Marketing Strategy",
+    "operation": "Operation Plan",
+    "team": "Team Introduction",
+    "financial": "Financial Projection",
+    "risk": "Risk Analysis",
+    "appendix": "Appendix",
+    "investmentPlan": "Investment Plan"
+  },
+  "cover": {
+    "title": "Zicash",
+    "subtitle": "Mexico Smart POS SaaS Platform",
+    "description": "Next-generation AI-powered POS system designed for Mexican SMEs",
+    "highlights": {
+      "funding": {
+        "title": "$500K",
+        "subtitle": "Funding Required"
+      },
+      "market": {
+        "title": "Mexico Market",
+        "subtitle": "$8.795B SaaS Market Size"
+      },
+      "returns": {
+        "title": "32x Returns",
+        "subtitle": "4-Year Expected ROI"
+      },
+      "technology": {
+        "title": "AI-Powered",
+        "subtitle": "Smart POS SaaS"
+      }
+    },
+    "companyInfo": {
+      "date": "Date",
+      "dateValue": "August 3, 2025",
+      "contact": "Contact",
+      "contactValue": "Tang Zhiyuan - Founder",
+      "confidential": "Confidentiality",
+      "confidentialValue": "Investors Only"
+    },
+    "disclaimer": "This investment plan is confidential and intended solely for designated investors. Distribution without written permission is prohibited.",
+    "startExploring": "Start Exploring Project Details",
+    "continueReading": "Continue Reading Project Details"
+  },
+  "auth": {
+    "title": "Access Verification",
+    "subtitle": "Please enter the access password to view investment plan details",
+    "passwordLabel": "Access Password",
+    "passwordPlaceholder": "Enter access password",
+    "showPassword": "Show Password",
+    "hidePassword": "Hide Password",
+    "verify": "Verify Access",
+    "verifying": "Verifying...",
+    "wrongPassword": "Wrong password, {{attempts}} attempts remaining",
+    "tooManyAttempts": "Too many attempts, please try again later",
+    "contactAdmin": "Too many attempts, please contact administrator",
+    "securityNote": "Password verification required to protect business confidentiality"
+  },
+  "summary": {
+    "title": "Project Summary",
+    "keyMetrics": {
+      "funding": {
+        "title": "Funding Required",
+        "value": "₦500K",
+        "subtitle": "Seed Round"
+      },
+      "marketSize": {
+        "title": "Market Size",
+        "value": "₦8.795B",
+        "subtitle": "SaaS Market Size"
+      },
+      "targetCustomers": {
+        "title": "Target Customers",
+        "value": "400K-1.2M",
+        "subtitle": "Mexican Retailers"
+      },
+      "expectedReturns": {
+        "title": "Expected Returns",
+        "value": "32x",
+        "subtitle": "4-Year ROI"
+      },
+      "growthRate": {
+        "title": "Growth Rate",
+        "value": "13.9%",
+        "subtitle": "SaaS Market CAGR"
+      },
+      "marketShare": {
+        "title": "Market Share",
+        "value": "0.5%",
+        "subtitle": "Target Market Share"
+      }
+    },
+    "overview": {
+      "title": "Project Overview",
+      "description": "Zicash is a smart POS SaaS platform designed for Mexican SMEs, leveraging AI technology and localized services to help merchants improve operational efficiency and reduce costs."
+    },
+    "problemSolution": {
+      "title": "Problem & Solution",
+      "problem": "Mexican SMEs face challenges with outdated POS systems, chaotic inventory management, and opaque financial data",
+      "solution": "Provide integrated smart POS solutions combining payment, inventory, finance, and marketing functions"
+    },
+    "businessModel": {
+      "title": "Business Model",
+      "description": "SaaS subscription + transaction commission + value-added services, diversified revenue structure ensures sustainable growth"
+    },
+    "competitiveAdvantage": {
+      "title": "Competitive Advantage",
+      "advantages": [
+        "Deep localization design",
+        "AI intelligent analysis",
+        "Integrated solution",
+        "Flexible pricing strategy"
+      ]
+    }
+  },
+  "company": {
+    "title": "Company Introduction",
+    "founders": {
+      "tangzhiyuan": {
+        "name": "Tang Zhiyuan",
+        "role": "Founder & CEO",
+        "title": "Technology Strategy & Cross-border Architecture Expert",
+        "description": "Former Senior Technical Manager at Black Shark, responsible for building underlying frameworks supporting millions of devices globally, improving system concurrency by 150%"
+      },
+      "sunbowen": {
+        "name": "Sun Bowen",
+        "role": "Co-founder & Product Manager",
+        "title": "Commercial Product & Scale Growth Expert",
+        "description": "Built internet platform with monthly GMV of 150M, achieved break-even in 90 days. Led multiple 0-1 product builds and company product system construction"
+      }
+    },
+    "values": {
+      "mission": {
+        "title": "Mission",
+        "description": "Become the intelligent hub of Latin American business ecosystem, making every transaction ignite growth engines"
+      },
+      "vision": {
+        "title": "Vision",
+        "description": "Through extremely localized digital tools, enable Mexican SMEs to access global trade networks with zero barriers"
+      },
+      "values": {
+        "title": "Values",
+        "description": "Innovation-driven, Customer-first, Data-empowered, Win-win Cooperation"
+      }
+    },
+    "achievements": {
+      "devices": {
+        "metric": "Million+",
+        "description": "Device stable operation experience"
+      },
+      "revenue": {
+        "metric": "150M",
+        "description": "Monthly GMV platform built"
+      },
+      "profitability": {
+        "metric": "90 days",
+        "description": "Achieved break-even"
+      },
+      "experience": {
+        "metric": "Multiple",
+        "description": "Well-known enterprise service experience"
+      }
+    }
+  }
+}

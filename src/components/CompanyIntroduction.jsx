@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
-import { 
+import { useTranslation } from 'react-i18next'
+import {
   Target,
   Heart,
   Users,
@@ -11,19 +12,21 @@ import {
 } from 'lucide-react'
 
 const CompanyIntroduction = () => {
+  const { t } = useTranslation()
+
   const founders = [
     {
-      name: '汤致远',
-      role: '创始人兼CEO',
-      title: '技术战略与跨境架构专家',
-      description: '曾任黑鲨团队高级技术经理，负责帮助团队搭建底层框架，支撑全球百万设备稳定运行，系统并发能力提升150%',
+      name: t('company.founders.tangzhiyuan.name'),
+      role: t('company.founders.tangzhiyuan.role'),
+      title: t('company.founders.tangzhiyuan.title'),
+      description: t('company.founders.tangzhiyuan.description'),
       avatar: '🚀'
     },
     {
-      name: '孙博文',
-      role: '联合创始人兼产品经理',
-      title: '商业化产品与规模化增长专家',
-      description: '打造月流水1.5亿级别互联网平台，上线90天实现盈亏平衡。曾主导多形态产品0-1搭建与公司产品体系构建',
+      name: t('company.founders.sunbowen.name'),
+      role: t('company.founders.sunbowen.role'),
+      title: t('company.founders.sunbowen.title'),
+      description: t('company.founders.sunbowen.description'),
       avatar: '💼'
     }
   ]
@@ -31,20 +34,20 @@ const CompanyIntroduction = () => {
   const values = [
     {
       icon: Target,
-      title: '使命',
-      description: '成为拉美商业生态的智能中枢，让每一笔交易都点燃增长引擎',
+      title: t('company.values.mission.title'),
+      description: t('company.values.mission.description'),
       color: 'from-accent-400 to-accent-600'
     },
     {
       icon: Heart,
-      title: '愿景',
-      description: '通过极致本土化的数字工具，让墨西哥中小商户零门槛接入全球贸易网络',
+      title: t('company.values.vision.title'),
+      description: t('company.values.vision.description'),
       color: 'from-secondary-400 to-secondary-600'
     },
     {
       icon: Zap,
-      title: '价值观',
-      description: '创新驱动、客户至上、数据赋能、合作共赢',
+      title: t('company.values.values.title'),
+      description: t('company.values.values.description'),
       color: 'from-warning-400 to-warning-600'
     }
   ]
@@ -52,26 +55,26 @@ const CompanyIntroduction = () => {
   const achievements = [
     {
       icon: Users,
-      metric: '百万级',
-      description: '设备稳定运行经验',
+      metric: t('company.achievements.devices.metric'),
+      description: t('company.achievements.devices.description'),
       color: 'text-accent-400'
     },
     {
       icon: TrendingUp,
-      metric: '1.5亿',
-      description: '月流水平台打造',
+      metric: t('company.achievements.revenue.metric'),
+      description: t('company.achievements.revenue.description'),
       color: 'text-success-400'
     },
     {
       icon: Award,
-      metric: '90天',
-      description: '实现盈亏平衡',
+      metric: t('company.achievements.profitability.metric'),
+      description: t('company.achievements.profitability.description'),
       color: 'text-warning-400'
     },
     {
       icon: Building2,
-      metric: '多家',
-      description: '知名企业服务经验',
+      metric: t('company.achievements.experience.metric'),
+      description: t('company.achievements.experience.description'),
       color: 'text-secondary-400'
     }
   ]

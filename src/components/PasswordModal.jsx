@@ -1,8 +1,10 @@
 import { useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import { Lock, Eye, EyeOff, Shield, AlertCircle, CheckCircle } from 'lucide-react'
 
 const PasswordModal = ({ isOpen, onClose, onSuccess }) => {
+  const { t } = useTranslation()
   const [password, setPassword] = useState('')
   const [showPassword, setShowPassword] = useState(false)
   const [isLoading, setIsLoading] = useState(false)
@@ -15,9 +17,9 @@ const PasswordModal = ({ isOpen, onClose, onSuccess }) => {
 
   const handleSubmit = async (e) => {
     e.preventDefault()
-    
+
     if (attempts >= MAX_ATTEMPTS) {
-      setError('尝试次数过多，请稍后再试')
+      setError(t('auth.tooManyAttempts'))
       return
     }
 
@@ -37,11 +39,11 @@ const PasswordModal = ({ isOpen, onClose, onSuccess }) => {
     } else {
       setIsLoading(false)
       setAttempts(prev => prev + 1)
-      setError(`密码错误，还有 ${MAX_ATTEMPTS - attempts - 1} 次尝试机会`)
+      setError(t('auth.wrongPassword', { attempts: MAX_ATTEMPTS - attempts - 1 }))
       setPassword('')
-      
+
       if (attempts + 1 >= MAX_ATTEMPTS) {
-        setError('尝试次数过多，请联系管理员')
+        setError(t('auth.contactAdmin'))
       }
     }
   }
@@ -81,9 +83,9 @@ const PasswordModal = ({ isOpen, onClose, onSuccess }) => {
               >
                 <Shield className="w-8 h-8 text-white" />
               </motion.div>
-              <h2 className="text-2xl font-bold text-white mb-2">访问验证</h2>
+              <h2 className="text-2xl font-bold text-white mb-2">{t('auth.title')}</h2>
               <p className="text-gray-300 text-sm">
-                此投资计划书为机密文件，请输入访问密码
+                {t('auth.subtitle')}
               </p>
             </div>
 
@@ -91,7 +93,7 @@ const PasswordModal = ({ isOpen, onClose, onSuccess }) => {
             <form onSubmit={handleSubmit} className="space-y-6">
               <div>
                 <label className="block text-sm font-medium text-gray-300 mb-2">
-                  访问密码
+                  {t('auth.passwordLabel')}
                 </label>
                 <div className="relative">
                   <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
@@ -102,7 +104,7 @@ const PasswordModal = ({ isOpen, onClose, onSuccess }) => {
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                     className="w-full pl-10 pr-12 py-3 bg-dark-900/50 border border-accent-500/30 rounded-lg text-white placeholder-gray-400 focus:outline-none focus:ring-2 focus:ring-accent-500 focus:border-transparent transition-all duration-300"
-                    placeholder="请输入密码"
+                    placeholder={t('auth.passwordPlaceholder')}
                     disabled={isLoading || attempts >= MAX_ATTEMPTS}
                     autoFocus
                   />
@@ -111,6 +113,7 @@ const PasswordModal = ({ isOpen, onClose, onSuccess }) => {
                     onClick={() => setShowPassword(!showPassword)}
                     className="absolute inset-y-0 right-0 pr-3 flex items-center text-gray-400 hover:text-white transition-colors"
                     disabled={isLoading}
+                    title={showPassword ? t('auth.hidePassword') : t('auth.showPassword')}
                   >
                     {showPassword ? (
                       <EyeOff className="h-5 w-5" />
@@ -144,7 +147,7 @@ const PasswordModal = ({ isOpen, onClose, onSuccess }) => {
                   className="flex-1 px-4 py-3 bg-dark-700 hover:bg-dark-600 text-gray-300 hover:text-white rounded-lg font-medium transition-all duration-300"
                   disabled={isLoading}
                 >
-                  取消
+                  {t('common.close')}
                 </button>
                 <button
                   type="submit"
@@ -158,12 +161,12 @@ const PasswordModal = ({ isOpen, onClose, onSuccess }) => {
                         transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
                         className="w-4 h-4 border-2 border-white border-t-transparent rounded-full"
                       />
-                      <span>验证中...</span>
+                      <span>{t('auth.verifying')}</span>
                     </>
                   ) : (
                     <>
                       <CheckCircle className="w-4 h-4" />
-                      <span>确认</span>
+                      <span>{t('auth.verify')}</span>
                     </>
                   )}
                 </button>

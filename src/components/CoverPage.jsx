@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import {
   Calendar,
   Mail,
@@ -9,39 +10,45 @@ import {
   TrendingUp,
   DollarSign
 } from 'lucide-react'
-
-// 封面页不需要PageHeader，保持原有的全屏设计
+import LanguageSwitcher from './LanguageSwitcher'
 
 const CoverPage = ({ onAuthRequired, isAuthenticated }) => {
+  const { t } = useTranslation()
+
   const keyHighlights = [
     {
       icon: DollarSign,
-      title: '50万美元',
-      subtitle: '融资需求',
+      title: t('cover.highlights.funding.title'),
+      subtitle: t('cover.highlights.funding.subtitle'),
       color: 'from-success-400 to-success-600'
     },
     {
       icon: Globe,
-      title: '墨西哥市场',
-      subtitle: '87.95亿美元SaaS规模',
+      title: t('cover.highlights.market.title'),
+      subtitle: t('cover.highlights.market.subtitle'),
       color: 'from-accent-400 to-accent-600'
     },
     {
       icon: TrendingUp,
-      title: '32倍回报',
-      subtitle: '4年预期投资回报',
+      title: t('cover.highlights.returns.title'),
+      subtitle: t('cover.highlights.returns.subtitle'),
       color: 'from-secondary-400 to-secondary-600'
     },
     {
       icon: Zap,
-      title: 'AI驱动',
-      subtitle: '智能收银SaaS',
+      title: t('cover.highlights.technology.title'),
+      subtitle: t('cover.highlights.technology.subtitle'),
       color: 'from-warning-400 to-warning-600'
     }
   ]
 
   return (
     <div className="min-h-screen flex flex-col justify-center items-center relative overflow-hidden">
+      {/* Language Switcher */}
+      <div className="absolute top-6 right-6 z-50">
+        <LanguageSwitcher />
+      </div>
+
       {/* Animated Background Elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <motion.div
@@ -88,13 +95,13 @@ const CoverPage = ({ onAuthRequired, isAuthenticated }) => {
             <Target className="w-12 h-12 text-white" />
           </div>
           <h1 className="text-6xl font-bold text-white mb-4 bg-gradient-to-r from-accent-400 via-white to-secondary-400 bg-clip-text text-transparent">
-            Zicash
+            {t('cover.title')}
           </h1>
           <h2 className="text-2xl font-semibold text-accent-300 mb-2">
-            墨西哥轻量化智能收银SaaS项目
+            {t('cover.subtitle')}
           </h2>
           <p className="text-lg text-gray-300 max-w-2xl mx-auto">
-            帮助墨西哥商家解决库存准确性不足、中小商户数字化程度低、管理效率有限等问题
+            {t('cover.description')}
           </p>
         </motion.div>
 
@@ -137,22 +144,22 @@ const CoverPage = ({ onAuthRequired, isAuthenticated }) => {
             <div className="flex items-center space-x-3">
               <Calendar className="w-5 h-5 text-accent-400" />
               <div>
-                <p className="text-sm text-gray-400">撰写日期</p>
-                <p className="text-white font-medium">2025年8月3日</p>
+                <p className="text-sm text-gray-400">{t('cover.companyInfo.date')}</p>
+                <p className="text-white font-medium">{t('cover.companyInfo.dateValue')}</p>
               </div>
             </div>
             <div className="flex items-center space-x-3">
               <Mail className="w-5 h-5 text-accent-400" />
               <div>
-                <p className="text-sm text-gray-400">联系方式</p>
-                <p className="text-white font-medium">汤致远 - 创始人</p>
+                <p className="text-sm text-gray-400">{t('cover.companyInfo.contact')}</p>
+                <p className="text-white font-medium">{t('cover.companyInfo.contactValue')}</p>
               </div>
             </div>
             <div className="flex items-center space-x-3">
               <Shield className="w-5 h-5 text-accent-400" />
               <div>
-                <p className="text-sm text-gray-400">保密声明</p>
-                <p className="text-white font-medium">机密文件</p>
+                <p className="text-sm text-gray-400">{t('cover.companyInfo.confidential')}</p>
+                <p className="text-white font-medium">{t('cover.companyInfo.confidentialValue')}</p>
               </div>
             </div>
           </div>
@@ -166,7 +173,7 @@ const CoverPage = ({ onAuthRequired, isAuthenticated }) => {
           className="text-center"
         >
           <p className="text-gray-400 mb-6">
-            本投资计划书为机密文件，仅供指定投资人参考，未经书面许可不得传播
+            {t('cover.disclaimer')}
           </p>
           <motion.button
             whileHover={{ scale: 1.05 }}
@@ -178,7 +185,7 @@ const CoverPage = ({ onAuthRequired, isAuthenticated }) => {
             }}
             className="bg-gradient-to-r from-accent-500 to-secondary-500 text-white px-8 py-3 rounded-full font-semibold shadow-glow hover:shadow-glow-lg transition-all duration-300 cursor-pointer border-none outline-none"
           >
-            {isAuthenticated ? '继续浏览项目详情' : '开始探索项目详情'}
+            {isAuthenticated ? t('cover.continueReading') : t('cover.startExploring')}
           </motion.button>
 
           {/* Password Hint */}
@@ -192,10 +199,7 @@ const CoverPage = ({ onAuthRequired, isAuthenticated }) => {
               <div className="bg-dark-800/50 backdrop-blur-sm border border-accent-500/20 rounded-lg px-4 py-3 inline-block">
                 <div className="flex items-center space-x-2 text-sm text-gray-300">
                   <Shield className="w-4 h-4 text-accent-400" />
-                  <span>此文档需要密码验证才能访问</span>
-                </div>
-                <div className="text-xs text-gray-400 mt-1">
-                  点击上方按钮输入访问密码
+                  <span>{t('auth.securityNote')}</span>
                 </div>
               </div>
             </motion.div>

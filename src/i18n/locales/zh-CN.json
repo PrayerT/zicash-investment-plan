@@ -1,0 +1,183 @@
+{
+  "common": {
+    "currency": "₦",
+    "continue": "继续",
+    "back": "返回",
+    "next": "下一页",
+    "previous": "上一页",
+    "close": "关闭",
+    "submit": "提交",
+    "loading": "加载中...",
+    "error": "错误",
+    "success": "成功"
+  },
+  "navigation": {
+    "cover": "封面页",
+    "summary": "项目摘要",
+    "company": "公司介绍",
+    "market": "市场分析",
+    "product": "产品服务",
+    "business": "商业模式",
+    "marketing": "营销策略",
+    "operation": "运营计划",
+    "team": "团队介绍",
+    "financial": "财务预测",
+    "risk": "风险分析",
+    "appendix": "附录",
+    "investmentPlan": "投资计划书"
+  },
+  "cover": {
+    "title": "Zicash",
+    "subtitle": "墨西哥智能收银SaaS平台",
+    "description": "基于AI技术的新一代收银系统，专为墨西哥中小商户打造",
+    "highlights": {
+      "funding": {
+        "title": "50万美元",
+        "subtitle": "融资需求"
+      },
+      "market": {
+        "title": "墨西哥市场",
+        "subtitle": "87.95亿美元SaaS规模"
+      },
+      "returns": {
+        "title": "32倍回报",
+        "subtitle": "4年预期投资回报"
+      },
+      "technology": {
+        "title": "AI驱动",
+        "subtitle": "智能收银SaaS"
+      }
+    },
+    "companyInfo": {
+      "date": "撰写日期",
+      "dateValue": "2025年8月3日",
+      "contact": "联系方式",
+      "contactValue": "汤致远 - 创始人",
+      "confidential": "机密等级",
+      "confidentialValue": "仅限投资人"
+    },
+    "disclaimer": "本投资计划书为机密文件，仅供指定投资人参考，未经书面许可不得传播",
+    "startExploring": "开始探索项目详情",
+    "continueReading": "继续浏览项目详情"
+  },
+  "auth": {
+    "title": "访问验证",
+    "subtitle": "请输入访问密码以查看投资计划书详情",
+    "passwordLabel": "访问密码",
+    "passwordPlaceholder": "请输入访问密码",
+    "showPassword": "显示密码",
+    "hidePassword": "隐藏密码",
+    "verify": "验证访问",
+    "verifying": "验证中...",
+    "wrongPassword": "密码错误，还有 {{attempts}} 次尝试机会",
+    "tooManyAttempts": "尝试次数过多，请稍后再试",
+    "contactAdmin": "尝试次数过多，请联系管理员",
+    "securityNote": "为保护商业机密，本文档需要密码验证"
+  },
+  "summary": {
+    "title": "项目摘要",
+    "keyMetrics": {
+      "funding": {
+        "title": "融资需求",
+        "value": "₦50万",
+        "subtitle": "种子轮融资"
+      },
+      "marketSize": {
+        "title": "市场规模",
+        "value": "₦87.95亿",
+        "subtitle": "SaaS市场规模"
+      },
+      "targetCustomers": {
+        "title": "目标客户",
+        "value": "40-120万家",
+        "subtitle": "墨西哥零售商户"
+      },
+      "expectedReturns": {
+        "title": "预期回报",
+        "value": "32倍",
+        "subtitle": "4年投资回报"
+      },
+      "growthRate": {
+        "title": "增长率",
+        "value": "13.9%",
+        "subtitle": "SaaS市场年增长率"
+      },
+      "marketShare": {
+        "title": "市场份额",
+        "value": "0.5%",
+        "subtitle": "目标市场占有率"
+      }
+    },
+    "overview": {
+      "title": "项目概述",
+      "description": "Zicash是一个专为墨西哥中小商户设计的智能收银SaaS平台，通过AI技术和本土化服务，帮助商户提升经营效率，降低运营成本。"
+    },
+    "problemSolution": {
+      "title": "问题与解决方案",
+      "problem": "墨西哥中小商户面临收银系统落后、库存管理混乱、财务数据不透明等痛点",
+      "solution": "提供一体化智能收银解决方案，集成支付、库存、财务、营销等功能"
+    },
+    "businessModel": {
+      "title": "商业模式",
+      "description": "SaaS订阅模式 + 交易佣金 + 增值服务，多元化收入结构确保可持续增长"
+    },
+    "competitiveAdvantage": {
+      "title": "竞争优势",
+      "advantages": [
+        "深度本土化设计",
+        "AI智能分析",
+        "一体化解决方案",
+        "灵活定价策略"
+      ]
+    }
+  },
+  "company": {
+    "title": "公司介绍",
+    "founders": {
+      "tangzhiyuan": {
+        "name": "汤致远",
+        "role": "创始人兼CEO",
+        "title": "技术战略与跨境架构专家",
+        "description": "曾任黑鲨团队高级技术经理，负责帮助团队搭建底层框架，支撑全球百万设备稳定运行，系统并发能力提升150%"
+      },
+      "sunbowen": {
+        "name": "孙博文",
+        "role": "联合创始人兼产品经理",
+        "title": "商业化产品与规模化增长专家",
+        "description": "打造月流水1.5亿级别互联网平台，上线90天实现盈亏平衡。曾主导多形态产品0-1搭建与公司产品体系构建"
+      }
+    },
+    "values": {
+      "mission": {
+        "title": "使命",
+        "description": "成为拉美商业生态的智能中枢，让每一笔交易都点燃增长引擎"
+      },
+      "vision": {
+        "title": "愿景",
+        "description": "通过极致本土化的数字工具，让墨西哥中小商户零门槛接入全球贸易网络"
+      },
+      "values": {
+        "title": "价值观",
+        "description": "创新驱动、客户至上、数据赋能、合作共赢"
+      }
+    },
+    "achievements": {
+      "devices": {
+        "metric": "百万级",
+        "description": "设备稳定运行经验"
+      },
+      "revenue": {
+        "metric": "1.5亿",
+        "description": "月流水平台打造"
+      },
+      "profitability": {
+        "metric": "90天",
+        "description": "实现盈亏平衡"
+      },
+      "experience": {
+        "metric": "多家",
+        "description": "知名企业服务经验"
+      }
+    }
+  }
+}

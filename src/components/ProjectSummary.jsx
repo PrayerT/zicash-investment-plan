@@ -1,4 +1,5 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 import {
   DollarSign,
   TrendingUp,
@@ -14,47 +15,49 @@ import {
 import PageHeader from './PageHeader'
 
 const ProjectSummary = ({ currentPage, totalPages, onPrevious, onNext, isFirst, isLast }) => {
+  const { t } = useTranslation()
+
   const keyMetrics = [
     {
       icon: DollarSign,
-      title: '融资需求',
-      value: '$50万',
-      subtitle: '种子轮融资',
+      title: t('summary.keyMetrics.funding.title'),
+      value: t('summary.keyMetrics.funding.value'),
+      subtitle: t('summary.keyMetrics.funding.subtitle'),
       color: 'from-success-400 to-success-600'
     },
     {
       icon: TrendingUp,
-      title: '市场规模',
-      value: '$87.95亿',
-      subtitle: 'SaaS市场规模',
+      title: t('summary.keyMetrics.marketSize.title'),
+      value: t('summary.keyMetrics.marketSize.value'),
+      subtitle: t('summary.keyMetrics.marketSize.subtitle'),
       color: 'from-accent-400 to-accent-600'
     },
     {
       icon: Users,
-      title: '目标客户',
-      value: '40-120万家',
-      subtitle: '墨西哥零售商户',
+      title: t('summary.keyMetrics.targetCustomers.title'),
+      value: t('summary.keyMetrics.targetCustomers.value'),
+      subtitle: t('summary.keyMetrics.targetCustomers.subtitle'),
       color: 'from-secondary-400 to-secondary-600'
     },
     {
       icon: Target,
-      title: '预期回报',
-      value: '32倍',
-      subtitle: '4年投资回报',
+      title: t('summary.keyMetrics.expectedReturns.title'),
+      value: t('summary.keyMetrics.expectedReturns.value'),
+      subtitle: t('summary.keyMetrics.expectedReturns.subtitle'),
       color: 'from-warning-400 to-warning-600'
     },
     {
       icon: BarChart3,
-      title: '增长率',
-      value: '13.9%',
-      subtitle: 'SaaS市场年增长率',
+      title: t('summary.keyMetrics.growthRate.title'),
+      value: t('summary.keyMetrics.growthRate.value'),
+      subtitle: t('summary.keyMetrics.growthRate.subtitle'),
       color: 'from-primary-400 to-primary-600'
     },
     {
       icon: Percent,
-      title: '出让股权',
-      value: '20%',
-      subtitle: '本轮融资股权',
+      title: t('summary.keyMetrics.marketShare.title'),
+      value: t('summary.keyMetrics.marketShare.value'),
+      subtitle: t('summary.keyMetrics.marketShare.subtitle'),
       color: 'from-danger-400 to-danger-600'
     }
   ]
@@ -62,14 +65,14 @@ const ProjectSummary = ({ currentPage, totalPages, onPrevious, onNext, isFirst, 
   const valuePropositions = [
     {
       icon: Zap,
-      title: '价格优势',
+      title: t('summary.competitiveAdvantage.advantages.0'),
       description: '对比同类产品价格优惠至少30%',
       color: 'text-warning-400',
       bgColor: 'from-warning-500/20 to-warning-600/20'
     },
     {
       icon: Globe,
-      title: '部署简易',
+      title: t('summary.competitiveAdvantage.advantages.1'),
       description: '无硬件直接部署，文盲店员3-5分钟可上手',
       color: 'text-accent-400',
       bgColor: 'from-accent-500/20 to-accent-600/20'

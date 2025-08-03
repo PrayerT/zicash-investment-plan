@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { useState } from 'react'
+import { useTranslation } from 'react-i18next'
 import {
   FileText,
   TrendingUp,
@@ -18,23 +19,25 @@ import {
   FileCheck,
   Home
 } from 'lucide-react'
+import LanguageSwitcher from './LanguageSwitcher'
 
 const Sidebar = ({ activeSection, setActiveSection, isAuthenticated }) => {
+  const { t } = useTranslation()
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
 
   const menuItems = [
-    { id: 'cover', label: '封面页', icon: Home },
-    { id: 'summary', label: '项目摘要', icon: FileText },
-    { id: 'company', label: '公司介绍', icon: Building2 },
-    { id: 'market', label: '市场分析', icon: TrendingUp },
-    { id: 'product', label: '产品服务', icon: Package },
-    { id: 'business', label: '商业模式', icon: Briefcase },
-    { id: 'marketing', label: '营销策略', icon: Megaphone },
-    { id: 'operation', label: '运营计划', icon: Calendar },
-    { id: 'team', label: '团队介绍', icon: Users },
-    { id: 'financial', label: '财务预测', icon: BarChart3 },
-    { id: 'risk', label: '风险分析', icon: AlertTriangle },
-    { id: 'appendix', label: '附录', icon: FileCheck },
+    { id: 'cover', label: t('navigation.cover'), icon: Home },
+    { id: 'summary', label: t('navigation.summary'), icon: FileText },
+    { id: 'company', label: t('navigation.company'), icon: Building2 },
+    { id: 'market', label: t('navigation.market'), icon: TrendingUp },
+    { id: 'product', label: t('navigation.product'), icon: Package },
+    { id: 'business', label: t('navigation.business'), icon: Briefcase },
+    { id: 'marketing', label: t('navigation.marketing'), icon: Megaphone },
+    { id: 'operation', label: t('navigation.operation'), icon: Calendar },
+    { id: 'team', label: t('navigation.team'), icon: Users },
+    { id: 'financial', label: t('navigation.financial'), icon: BarChart3 },
+    { id: 'risk', label: t('navigation.risk'), icon: AlertTriangle },
+    { id: 'appendix', label: t('navigation.appendix'), icon: FileCheck },
   ]
 
   // 获取当前页面在菜单中的索引
@@ -75,13 +78,18 @@ const Sidebar = ({ activeSection, setActiveSection, isAuthenticated }) => {
       >
       {/* Logo Section */}
       <div className="p-6 border-b border-accent-500/20">
-        <div className="flex items-center space-x-3 mb-4">
-          <div className="w-12 h-12 bg-gradient-to-r from-accent-500 to-secondary-500 rounded-xl flex items-center justify-center shadow-glow animate-glow">
-            <Target className="w-7 h-7 text-white" />
+        <div className="flex items-center justify-between mb-4">
+          <div className="flex items-center space-x-3">
+            <div className="w-12 h-12 bg-gradient-to-r from-accent-500 to-secondary-500 rounded-xl flex items-center justify-center shadow-glow animate-glow">
+              <Target className="w-7 h-7 text-white" />
+            </div>
+            <div>
+              <h1 className="text-xl font-bold text-white">Zicash</h1>
+              <p className="text-sm text-accent-300">{t('navigation.investmentPlan')}</p>
+            </div>
           </div>
-          <div>
-            <h1 className="text-xl font-bold text-white">Zicash</h1>
-            <p className="text-sm text-accent-300">投资计划书</p>
+          <div className="lg:hidden">
+            <LanguageSwitcher />
           </div>
         </div>
 

@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
+import './i18n' // 导入i18n配置
 import Sidebar from './components/Sidebar'
 import PasswordModal from './components/PasswordModal'
 import CoverPage from './components/CoverPage'
