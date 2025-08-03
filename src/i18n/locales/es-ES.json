@@ -11,6 +11,21 @@
     "error": "Error",
     "success": "Éxito"
   },
+  "app": {
+    "navigating": "Navegando...",
+    "progress": {
+      "page": "Página"
+    },
+    "hints": {
+      "title": "Métodos de navegación",
+      "keyboard": "Teclado",
+      "touch": "Táctil",
+      "space": "Espacio",
+      "swipeRight": "Desliza a la derecha →",
+      "swipeLeft": "← Desliza a la izquierda"
+    },
+    "backToTop": "Volver arriba"
+  },
   "navigation": {
     "cover": "Portada",
     "summary": "Resumen del Proyecto",
@@ -72,7 +87,9 @@
     "wrongPassword": "Contraseña incorrecta, {{attempts}} intentos restantes",
     "tooManyAttempts": "Demasiados intentos, por favor intente más tarde",
     "contactAdmin": "Demasiados intentos, por favor contacte al administrador",
-    "securityNote": "Verificación de contraseña requerida para proteger la confidencialidad comercial"
+    "securityNote": "Verificación de contraseña requerida para proteger la confidencialidad comercial",
+    "attemptsInfo": "Intentos {{attempts}} / {{max}}",
+    "protectedInfo": "Este documento está protegido por contraseña y es solo para personal autorizado"
   },
   "summary": {
     "title": "Resumen del Proyecto",

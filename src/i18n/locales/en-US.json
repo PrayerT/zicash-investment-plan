@@ -11,6 +11,21 @@
     "error": "Error",
     "success": "Success"
   },
+  "app": {
+    "navigating": "Navigating...",
+    "progress": {
+      "page": "Page"
+    },
+    "hints": {
+      "title": "Navigation",
+      "keyboard": "Keyboard",
+      "touch": "Touch",
+      "space": "Space",
+      "swipeRight": "Swipe right →",
+      "swipeLeft": "← Swipe left"
+    },
+    "backToTop": "Back to top"
+  },
   "navigation": {
     "cover": "Cover",
     "summary": "Project Summary",
@@ -72,7 +87,9 @@
     "wrongPassword": "Wrong password, {{attempts}} attempts remaining",
     "tooManyAttempts": "Too many attempts, please try again later",
     "contactAdmin": "Too many attempts, please contact administrator",
-    "securityNote": "Password verification required to protect business confidentiality"
+    "securityNote": "Password verification required to protect business confidentiality",
+    "attemptsInfo": "Attempts {{attempts}} / {{max}}",
+    "protectedInfo": "This document is password protected and for authorized personnel only"
   },
   "summary": {
     "title": "Project Summary",

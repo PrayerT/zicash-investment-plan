@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import './i18n' // 导入i18n配置
+import { useTranslation } from 'react-i18next'
 import Sidebar from './components/Sidebar'
 import PasswordModal from './components/PasswordModal'
 import CoverPage from './components/CoverPage'
@@ -17,6 +18,7 @@ import RiskAnalysis from './components/RiskAnalysis'
 import Appendix from './components/Appendix'
 
 function App() {
+  const { t } = useTranslation()
   const [activeSection, setActiveSection] = useState('cover')
   const [isScrolling, setIsScrolling] = useState(false)
   const [isAuthenticated, setIsAuthenticated] = useState(() => {
@@ -290,7 +292,7 @@ function App() {
                   transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
                   className="w-5 h-5 border-2 border-accent-500 border-t-transparent rounded-full"
                 />
-                <span className="text-white text-sm font-medium">正在跳转...</span>
+                <span className="text-white text-sm font-medium">{t('app.navigating')}</span>
               </div>
             </motion.div>
           )}
@@ -333,18 +335,18 @@ function App() {
                     ? 'text-gray-500 cursor-not-allowed opacity-50'
                     : 'text-white hover:bg-accent-500/20 hover:text-accent-300'
                 }`}
-                title="上一页 (←)"
+                title={`${t('common.previous')} (←)`}
               >
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
                 </svg>
-                <span className="hidden sm:inline text-sm">上一页</span>
+                <span className="hidden sm:inline text-sm">{t('common.previous')}</span>
               </motion.button>
 
               {/* Page Indicator with Numbers */}
               <div className="flex items-center space-x-3 px-4 py-2">
                 <div className="text-center">
-                  <div className="text-xs text-gray-400 mb-1">页面</div>
+                  <div className="text-xs text-gray-400 mb-1">{t('app.progress.page')}</div>
                   <div className="text-sm font-bold text-white">
                     {pageInfo.current} / {pageInfo.total}
                   </div>
@@ -381,9 +383,9 @@ function App() {
                     ? 'text-gray-500 cursor-not-allowed opacity-50'
                     : 'text-white hover:bg-accent-500/20 hover:text-accent-300'
                 }`}
-                title="下一页 (→)"
+                title={`${t('common.next')} (→)`}
               >
-                <span className="hidden sm:inline text-sm">下一页</span>
+                <span className="hidden sm:inline text-sm">{t('common.next')}</span>
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                 </svg>
@@ -400,25 +402,25 @@ function App() {
           className="fixed bottom-20 right-4 lg:right-8 bg-dark-800/90 backdrop-blur-sm border border-accent-500/20 rounded-xl px-4 py-3 text-xs text-gray-300 shadow-lg"
         >
           <div className="text-center">
-            <div className="text-accent-400 font-medium mb-2">导航方式</div>
+            <div className="text-accent-400 font-medium mb-2">{t('app.hints.title')}</div>
             <div className="space-y-2">
               {/* 键盘快捷键 */}
               <div>
-                <div className="text-gray-400 mb-1">键盘:</div>
+                <div className="text-gray-400 mb-1">{t('app.hints.keyboard')}:</div>
                 <div className="space-y-1">
                   <div className="flex items-center justify-between space-x-3">
-                    <span>上一页:</span>
+                    <span>{t('common.previous')}:</span>
                     <div className="flex space-x-1">
                       <kbd className="px-1.5 py-0.5 bg-dark-700 border border-accent-500/30 rounded text-xs">←</kbd>
                       <kbd className="px-1.5 py-0.5 bg-dark-700 border border-accent-500/30 rounded text-xs">↑</kbd>
                     </div>
                   </div>
                   <div className="flex items-center justify-between space-x-3">
-                    <span>下一页:</span>
+                    <span>{t('common.next')}:</span>
                     <div className="flex space-x-1">
                       <kbd className="px-1.5 py-0.5 bg-dark-700 border border-accent-500/30 rounded text-xs">→</kbd>
                       <kbd className="px-1.5 py-0.5 bg-dark-700 border border-accent-500/30 rounded text-xs">↓</kbd>
-                      <kbd className="px-1.5 py-0.5 bg-dark-700 border border-accent-500/30 rounded text-xs">空格</kbd>
+                      <kbd className="px-1.5 py-0.5 bg-dark-700 border border-accent-500/30 rounded text-xs">{t('app.hints.space')}</kbd>
                     </div>
                   </div>
                 </div>
@@ -426,15 +428,15 @@ function App() {
 
               {/* 触摸手势 */}
               <div className="border-t border-accent-500/20 pt-2">
-                <div className="text-gray-400 mb-1">触摸:</div>
+                <div className="text-gray-400 mb-1">{t('app.hints.touch')}:</div>
                 <div className="space-y-1">
                   <div className="flex items-center justify-between space-x-3">
-                    <span>上一页:</span>
-                    <span className="text-accent-300">向右滑动 →</span>
+                    <span>{t('common.previous')}:</span>
+                    <span className="text-accent-300">{t('app.hints.swipeRight')}</span>
                   </div>
                   <div className="flex items-center justify-between space-x-3">
-                    <span>下一页:</span>
-                    <span className="text-accent-300">← 向左滑动</span>
+                    <span>{t('common.next')}:</span>
+                    <span className="text-accent-300">{t('app.hints.swipeLeft')}</span>
                   </div>
                 </div>
               </div>
@@ -455,7 +457,7 @@ function App() {
           whileTap={{ scale: 0.9 }}
           className="bg-gradient-to-r from-accent-500 to-accent-600 text-white p-3 rounded-full shadow-glow hover:shadow-glow-lg transition-all duration-300 border border-accent-400/30"
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-          title="回到顶部"
+          title={t('app.backToTop')}
         >
           <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 10l7-7m0 0l7 7m-7-7v18" />

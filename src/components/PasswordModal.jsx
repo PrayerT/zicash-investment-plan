@@ -191,7 +191,7 @@ const PasswordModal = ({ isOpen, onClose, onSuccess }) => {
                   ))}
                 </div>
                 <p className="text-xs text-gray-400 mt-2">
-                  已尝试 {attempts} / {MAX_ATTEMPTS} 次
+                  {t('auth.attemptsInfo', { attempts, max: MAX_ATTEMPTS })}
                 </p>
               </motion.div>
             )}
@@ -200,7 +200,7 @@ const PasswordModal = ({ isOpen, onClose, onSuccess }) => {
             <div className="mt-6 pt-4 border-t border-accent-500/20">
               <div className="flex items-center space-x-2 text-xs text-gray-400">
                 <Shield className="w-3 h-3" />
-                <span>此文档受密码保护，仅供授权人员查看</span>
+                <span>{t('auth.protectedInfo')}</span>
               </div>
             </div>
           </motion.div>
