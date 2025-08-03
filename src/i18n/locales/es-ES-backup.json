@@ -1,0 +1,253 @@
+{
+  "common": {
+    "currency": "$",
+    "continue": "Continuar",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "close": "Cerrar",
+    "submit": "Enviar",
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito"
+  },
+  "app": {
+    "navigating": "Navegando...",
+    "progress": {
+      "page": "Página"
+    },
+    "hints": {
+      "title": "Métodos de navegación",
+      "keyboard": "Teclado",
+      "touch": "Táctil",
+      "space": "Espacio",
+      "swipeRight": "Desliza a la derecha →",
+      "swipeLeft": "← Desliza a la izquierda"
+    },
+    "backToTop": "Volver arriba"
+  },
+  "navigation": {
+    "cover": "Portada",
+    "summary": "Resumen del Proyecto",
+    "company": "Introducción de la Empresa",
+    "market": "Análisis de Mercado",
+    "product": "Producto y Servicio",
+    "business": "Modelo de Negocio",
+    "marketing": "Estrategia de Marketing",
+    "operation": "Plan de Operaciones",
+    "team": "Introducción del Equipo",
+    "financial": "Proyección Financiera",
+    "risk": "Análisis de Riesgos",
+    "appendix": "Apéndice",
+    "investmentPlan": "Plan de Inversión"
+  },
+  "cover": {
+    "title": "Zicash",
+    "subtitle": "Plataforma SaaS de POS Inteligente para México",
+    "description": "Sistema POS de nueva generación impulsado por IA diseñado para PyMEs mexicanas",
+    "highlights": {
+      "funding": {
+        "title": "$500K",
+        "subtitle": "Financiamiento Requerido"
+      },
+      "market": {
+        "title": "Mercado Mexicano",
+        "subtitle": "$8.795B Tamaño del Mercado SaaS"
+      },
+      "returns": {
+        "title": "32x Retornos",
+        "subtitle": "ROI Esperado a 4 Años"
+      },
+      "technology": {
+        "title": "Impulsado por IA",
+        "subtitle": "POS SaaS Inteligente"
+      }
+    },
+    "companyInfo": {
+      "date": "Fecha",
+      "dateValue": "3 de Agosto, 2025",
+      "contact": "Contacto",
+      "contactValue": "Tang Zhiyuan - Fundador",
+      "confidential": "Confidencialidad",
+      "confidentialValue": "Solo Inversores"
+    },
+    "disclaimer": "Este plan de inversión es confidencial y está destinado únicamente a inversores designados. La distribución sin permiso por escrito está prohibida.",
+    "startExploring": "Comenzar a Explorar Detalles del Proyecto",
+    "continueReading": "Continuar Leyendo Detalles del Proyecto"
+  },
+  "auth": {
+    "title": "Verificación de Acceso",
+    "subtitle": "Por favor ingrese la contraseña de acceso para ver los detalles del plan de inversión",
+    "passwordLabel": "Contraseña de Acceso",
+    "passwordPlaceholder": "Ingrese la contraseña de acceso",
+    "showPassword": "Mostrar Contraseña",
+    "hidePassword": "Ocultar Contraseña",
+    "verify": "Verificar Acceso",
+    "verifying": "Verificando...",
+    "wrongPassword": "Contraseña incorrecta, {{attempts}} intentos restantes",
+    "tooManyAttempts": "Demasiados intentos, por favor intente más tarde",
+    "contactAdmin": "Demasiados intentos, por favor contacte al administrador",
+    "securityNote": "Verificación de contraseña requerida para proteger la confidencialidad comercial",
+    "attemptsInfo": "Intentos {{attempts}} / {{max}}",
+    "protectedInfo": "Este documento está protegido por contraseña y es solo para personal autorizado"
+  },
+  "summary": {
+    "title": "Resumen del Proyecto",
+    "pageSubtitle": "Plataforma SaaS de POS ligera para México: resuelve problemas de precisión de inventario, baja digitalización de las PyMEs y eficiencia de gestión limitada. Proporciona soporte de decisión para proveedores nacionales y microcomerciantes mediante un sistema POS inteligente impulsado por IA que permite la transformación digital y la optimización de la cadena de suministro.",
+    "keyMetrics": {
+      "funding": {
+        "title": "Financiamiento Requerido",
+        "value": "$500K",
+        "subtitle": "Ronda Semilla"
+      },
+      "marketSize": {
+        "title": "Tamaño del Mercado",
+        "value": "$8.795B",
+        "subtitle": "Tamaño del Mercado SaaS"
+      },
+      "targetCustomers": {
+        "title": "Clientes Objetivo",
+        "value": "400K-1.2M",
+        "subtitle": "Minoristas Mexicanos"
+      },
+      "expectedReturns": {
+        "title": "Retornos Esperados",
+        "value": "32x",
+        "subtitle": "ROI a 4 Años"
+      },
+      "growthRate": {
+        "title": "Tasa de Crecimiento",
+        "value": "13.9%",
+        "subtitle": "CAGR del Mercado SaaS"
+      },
+      "marketShare": {
+        "title": "Participación de Mercado",
+        "value": "0.5%",
+        "subtitle": "Participación de Mercado Objetivo"
+      }
+    },
+    "overview": {
+      "title": "Resumen del Proyecto",
+      "description": "Zicash es una plataforma SaaS de POS inteligente diseñada para PyMEs mexicanas, aprovechando la tecnología IA y servicios localizados para ayudar a los comerciantes a mejorar la eficiencia operativa y reducir costos."
+    },
+    "problemSolution": {
+      "title": "Problema y Solución",
+      "problem": "Las PyMEs mexicanas enfrentan desafíos con sistemas POS obsoletos, gestión de inventario caótica y datos financieros opacos",
+      "solution": "Proporcionar soluciones POS inteligentes integradas que combinan funciones de pago, inventario, finanzas y marketing"
+    },
+    "businessModel": {
+      "title": "Modelo de Negocio",
+      "description": "Suscripción SaaS + comisión por transacción + servicios de valor agregado, estructura de ingresos diversificada asegura crecimiento sostenible"
+    },
+    "competitiveAdvantage": {
+      "title": "Ventaja Competitiva",
+      "advantages": [
+        "Diseño de localización profunda",
+        "Análisis inteligente con IA",
+        "Solución integrada",
+        "Estrategia de precios flexible"
+      ]
+    },
+    "valuePropositions": [
+      {
+        "title": "Mejor Valor",
+        "description": "Al menos un 30% más económico que productos similares"
+      },
+      {
+        "title": "Despliegue Fácil",
+        "description": "Sin hardware; dependientes analfabetos pueden aprender en 3-5 minutos"
+      },
+      {
+        "title": "Seguro y Confiable",
+        "description": "Los datos se cifran de forma segura en la nube con divulgación por niveles"
+      },
+      {
+        "title": "Impulsado por IA",
+        "description": "Análisis de mercado con IA y alertas inteligentes de inventario"
+      }
+    ],
+    "valuePropositionsTitle": "Propuesta de Valor Central",
+    "businessModels": [
+      { "name": "Suscripción de Comerciantes", "description": "Tarifa de suscripción SaaS" },
+      { "name": "Servicio de Valor Añadido IA", "description": "Servicio de análisis inteligente" },
+      { "name": "Finanzas de la Cadena de Suministro", "description": "Comisión de servicios financieros" },
+      { "name": "Plataforma de Agregación de Comerciantes", "description": "Comisión por transacciones de la plataforma" }
+    ],
+    "businessModelsTitle": "Modelo de Ingresos",
+    "marketOpportunity": {
+      "title": "Oportunidad de Mercado",
+      "marketSize": {
+        "title": "Tamaño de Mercado",
+        "saas": "SaaS: $8.795B",
+        "erp": "ERP: $511M"
+      },
+      "growthRate": {
+        "title": "Tasa de Crecimiento",
+        "saas": "SaaS: 13.9%",
+        "erp": "ERP: 4.3%"
+      },
+      "forecast": {
+        "title": "Pronóstico 2030",
+        "saas": "SaaS: $19.99B",
+        "erp": "ERP: $1.236B"
+      }
+    }
+  },
+  "company": {
+    "title": "Introducción de la Empresa",
+    "subtitle": "Equipo fundador de expertos en tecnología y negocios dedicado a ofrecer soluciones digitales innovadoras para el mercado latinoamericano",
+    "founders": {
+      "title": "Equipo Fundador Principal",
+      "tangzhiyuan": {
+        "name": "Tang Zhiyuan",
+        "role": "Fundador y CEO",
+        "title": "Experto en Estrategia Tecnológica y Arquitectura Transfronteriza",
+        "description": "Ex Gerente Técnico Senior en Black Shark, responsable de construir marcos subyacentes que soportan millones de dispositivos globalmente, mejorando la concurrencia del sistema en 150%"
+      },
+      "sunbowen": {
+        "name": "Sun Bowen",
+        "role": "Co-fundador y Gerente de Producto",
+        "title": "Experto en Producto Comercial y Crecimiento a Escala",
+        "description": "Construyó plataforma de internet con GMV mensual de 150M, logró equilibrio en 90 días. Lideró múltiples construcciones de productos 0-1 y construcción del sistema de productos de la empresa"
+      }
+    },
+    "values": {
+      "mission": {
+        "title": "Misión",
+        "description": "Convertirse en el centro inteligente del ecosistema empresarial latinoamericano, haciendo que cada transacción encienda motores de crecimiento"
+      },
+      "vision": {
+        "title": "Visión",
+        "description": "A través de herramientas digitales extremadamente localizadas, permitir que las PyMEs mexicanas accedan a redes comerciales globales sin barreras"
+      },
+      "values": {
+        "title": "Valores",
+        "description": "Impulsado por la innovación, Cliente primero, Empoderado por datos, Cooperación ganar-ganar"
+      }
+    },
+    "achievements": {
+      "title": "Logros del Equipo",
+      "devices": {
+        "metric": "Millón+",
+        "description": "Experiencia en operación estable de dispositivos"
+      },
+      "revenue": {
+        "metric": "150M",
+        "description": "Plataforma GMV mensual construida"
+      },
+      "profitability": {
+        "metric": "90 días",
+        "description": "Logró equilibrio"
+      },
+      "experience": {
+        "metric": "Múltiples",
+        "description": "Experiencia en servicios empresariales reconocidos"
+      }
+    },
+    "status": {
+      "title": "Estado de la Empresa",
+      "companyName": "Nombre de la empresa: aún no establecido",
+      "description": "Estamos buscando socios de inversión adecuados y estableceremos formalmente la empresa después de la financiación"
+    }
+  }
+}

@@ -1,48 +1,38 @@
 import { motion } from 'framer-motion'
-import { 
-  User, 
-  Mail, 
-  Briefcase, 
-  Award, 
-  Target, 
+import {
+  User,
+  Mail,
+  Briefcase,
+  Award,
+  Target,
   Heart,
   Code,
   TrendingUp,
   Users,
   Globe
 } from 'lucide-react'
+import { useTranslation } from 'react-i18next'
 
 const TeamIntroduction = () => {
+  const { t } = useTranslation()
   const teamMembers = [
     {
-      name: '汤致远',
-      role: '创始人兼CEO',
-      title: '技术战略与跨境架构专家',
+      name: t('team.members.tangzhiyuan.name'),
+      role: t('team.members.tangzhiyuan.role'),
+      title: t('team.members.tangzhiyuan.title'),
       avatar: '/api/placeholder/150/150',
-      experience: [
-        '曾任黑鲨团队高级技术经理',
-        '负责搭建底层框架，支撑全球百万设备稳定运行',
-        '系统并发能力提升150%',
-        '跨境电商创业团队技术负责人/全栈工程师',
-        '主导电商底层框架0-1搭建并迭代'
-      ],
-      skills: ['技术架构', '团队管理', '跨境业务', '系统优化'],
+      experience: t('team.members.tangzhiyuan.experience', { returnObjects: true }),
+      skills: t('team.members.tangzhiyuan.skills', { returnObjects: true }),
       icon: Code,
       color: 'from-blue-400 to-blue-600'
     },
     {
-      name: '孙博文',
-      role: '联合创始人兼产品经理',
-      title: '商业化产品与规模化增长专家',
+      name: t('team.members.sunbowen.name'),
+      role: t('team.members.sunbowen.role'),
+      title: t('team.members.sunbowen.title'),
       avatar: '/api/placeholder/150/150',
-      experience: [
-        '打造月流水1.5亿级别互联网平台',
-        '上线90天实现盈亏平衡',
-        '主导多形态产品0-1搭建与公司产品体系构建',
-        '多次产品矩阵搭建→核心系统设计与商业模式跑通',
-        '独立完成多个央企、国企的ERP系统建设'
-      ],
-      skills: ['产品设计', '商业模式', 'ERP系统', '项目管理'],
+      experience: t('team.members.sunbowen.experience', { returnObjects: true }),
+      skills: t('team.members.sunbowen.skills', { returnObjects: true }),
       icon: TrendingUp,
       color: 'from-purple-400 to-purple-600'
     }
@@ -51,61 +41,61 @@ const TeamIntroduction = () => {
   const companyValues = [
     {
       icon: Target,
-      title: '使命',
-      description: '成为拉美商业生态的智能中枢，让每一笔交易都点燃增长引擎',
+      title: t('team.companyValues.mission.title'),
+      description: t('team.companyValues.mission.description'),
       color: 'text-blue-500'
     },
     {
       icon: Globe,
-      title: '愿景', 
-      description: '通过极致本土化的数字工具，让墨西哥中小商户零门槛接入全球贸易网络',
+      title: t('team.companyValues.vision.title'),
+      description: t('team.companyValues.vision.description'),
       color: 'text-green-500'
     },
     {
       icon: Heart,
-      title: '价值观',
-      description: '以客户为中心，用技术创造价值，让商业更简单',
+      title: t('team.companyValues.values.title'),
+      description: t('team.companyValues.values.description'),
       color: 'text-red-500'
     }
   ]
 
   const organizationPlan = [
     {
-      role: '开发团队',
-      count: 3,
-      description: '负责产品技术开发和系统架构',
-      skills: ['React/Node.js', 'AI/ML', '云架构', '移动开发']
+      role: t('team.organizationPlan.developmentTeam.role'),
+      count: t('team.organizationPlan.developmentTeam.count'),
+      description: t('team.organizationPlan.developmentTeam.description'),
+      skills: t('team.organizationPlan.developmentTeam.skills', { returnObjects: true })
     },
     {
-      role: '产品经理',
-      count: 1,
-      description: '负责产品规划和用户体验设计',
-      skills: ['产品设计', '用户研究', '数据分析', '项目管理']
+      role: t('team.organizationPlan.productManager.role'),
+      count: t('team.organizationPlan.productManager.count'),
+      description: t('team.organizationPlan.productManager.description'),
+      skills: t('team.organizationPlan.productManager.skills', { returnObjects: true })
     },
     {
-      role: '墨西哥顾问',
-      count: 1,
-      description: '负责本地化合规和市场拓展',
-      skills: ['本地法规', '商务拓展', '文化适配', '政府关系']
+      role: t('team.organizationPlan.mexicoConsultant.role'),
+      count: t('team.organizationPlan.mexicoConsultant.count'),
+      description: t('team.organizationPlan.mexicoConsultant.description'),
+      skills: t('team.organizationPlan.mexicoConsultant.skills', { returnObjects: true })
     },
     {
-      role: '财务外包',
-      count: 1,
-      description: '委托专业代账公司处理财务事务',
-      skills: ['财务管理', '税务筹划', '合规审计', '成本控制']
+      role: t('team.organizationPlan.financeOutsourcing.role'),
+      count: t('team.organizationPlan.financeOutsourcing.count'),
+      description: t('team.organizationPlan.financeOutsourcing.description'),
+      skills: t('team.organizationPlan.financeOutsourcing.skills', { returnObjects: true })
     }
   ]
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-8 pb-16">
       {/* Header */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         className="text-center"
       >
-        <h1 className="text-4xl font-bold text-gray-800 mb-4">团队介绍</h1>
-        <p className="text-xl text-gray-600">经验丰富的创业团队，专注于技术创新与商业增长</p>
+        <h1 className="text-4xl font-bold text-gray-800 mb-4">{t('team.title')}</h1>
+        <p className="text-xl text-gray-600">{t('team.subtitle')}</p>
       </motion.div>
 
       {/* Company Vision & Mission */}
@@ -140,7 +130,7 @@ const TeamIntroduction = () => {
         transition={{ delay: 0.4 }}
         className="space-y-6"
       >
-        <h2 className="text-2xl font-bold text-gray-800 text-center mb-8">核心团队成员</h2>
+        <h2 className="text-2xl font-bold text-gray-800 text-center mb-8">{t('team.coreTeamTitle')}</h2>
         {teamMembers.map((member, index) => {
           const Icon = member.icon
           return (
@@ -174,7 +164,7 @@ const TeamIntroduction = () => {
 
                 {/* Experience */}
                 <div className="lg:col-span-2">
-                  <h4 className="text-lg font-bold text-gray-800 mb-4">工作经历与成就</h4>
+                  <h4 className="text-lg font-bold text-gray-800 mb-4">{t('team.workExperienceTitle')}</h4>
                   <ul className="space-y-3">
                     {member.experience.map((exp, idx) => (
                       <li key={idx} className="flex items-start space-x-3">
@@ -197,7 +187,7 @@ const TeamIntroduction = () => {
         transition={{ delay: 0.6 }}
         className="bg-white rounded-xl p-8 shadow-lg"
       >
-        <h2 className="text-2xl font-bold text-gray-800 text-center mb-8">团队组建计划</h2>
+        <h2 className="text-2xl font-bold text-gray-800 text-center mb-8">{t('team.organizationPlanTitle')}</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {organizationPlan.map((plan, index) => (
             <motion.div
@@ -208,13 +198,13 @@ const TeamIntroduction = () => {
               <div className="text-center mb-4">
                 <Users className="w-8 h-8 text-blue-500 mx-auto mb-2" />
                 <h3 className="text-lg font-bold text-gray-800">{plan.role}</h3>
-                <p className="text-2xl font-bold text-blue-600">{plan.count}人</p>
+                <p className="text-2xl font-bold text-blue-600">{plan.count}{t('team.personUnit')}</p>
               </div>
               
               <p className="text-gray-600 text-sm mb-4 text-center">{plan.description}</p>
               
               <div className="space-y-2">
-                <p className="text-sm font-semibold text-gray-700">核心技能:</p>
+                <p className="text-sm font-semibold text-gray-700">{t('team.coreSkillsLabel')}</p>
                 <div className="flex flex-wrap gap-1">
                   {plan.skills.map((skill, idx) => (
                     <span 
@@ -238,19 +228,19 @@ const TeamIntroduction = () => {
         transition={{ delay: 0.8 }}
         className="bg-gradient-to-r from-blue-500 to-purple-600 rounded-xl p-8 text-white text-center"
       >
-        <h2 className="text-2xl font-bold mb-4">联系我们</h2>
+        <h2 className="text-2xl font-bold mb-4">{t('team.contactTitle')}</h2>
         <div className="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-8">
           <div className="flex items-center space-x-2">
             <User className="w-5 h-5" />
-            <span>汤致远 - 创始人</span>
+            <span>{t('team.contact.founder')}</span>
           </div>
           <div className="flex items-center space-x-2">
             <Mail className="w-5 h-5" />
-            <span>联系邮箱待补充</span>
+            <span>{t('team.contact.email')}</span>
           </div>
           <div className="flex items-center space-x-2">
             <Briefcase className="w-5 h-5" />
-            <span>Zicash SaaS项目</span>
+            <span>{t('team.contact.project')}</span>
           </div>
         </div>
       </motion.div>

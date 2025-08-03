@@ -1,6 +1,6 @@
 {
   "common": {
-    "currency": "₦",
+    "currency": "$",
     "continue": "继续",
     "back": "返回",
     "next": "下一页",
@@ -14,7 +14,8 @@
   "app": {
     "navigating": "正在跳转...",
     "progress": {
-      "page": "页面"
+      "page": "页面",
+      "title": "进度"
     },
     "hints": {
       "title": "导航方式",
@@ -24,7 +25,8 @@
       "swipeRight": "向右滑动 →",
       "swipeLeft": "← 向左滑动"
     },
-    "backToTop": "回到顶部"
+    "backToTop": "回到顶部",
+    "companyTagline": "墨西哥智能收银SaaS"
   },
   "navigation": {
     "cover": "封面页",
@@ -97,12 +99,12 @@
     "keyMetrics": {
       "funding": {
         "title": "融资需求",
-        "value": "₦50万",
+        "value": "$50万",
         "subtitle": "种子轮融资"
       },
       "marketSize": {
         "title": "市场规模",
-        "value": "₦87.95亿",
+        "value": "$87.95亿",
         "subtitle": "SaaS市场规模"
       },
       "targetCustomers": {
@@ -248,6 +250,1076 @@
       "title": "公司状态",
       "companyName": "企业名称：暂时未成立主体",
       "description": "我们正在为项目寻找合适的投资伙伴，并将在融资完成后正式成立公司主体"
+    }
+  },
+  "market": {
+    "title": "市场分析",
+    "subtitle": "墨西哥SaaS和ERP市场机会深度分析",
+    "marketSize": {
+      "tam": {
+        "label": "总市场容量",
+        "description": "$87.95亿"
+      },
+      "sam": {
+        "label": "可服务市场",
+        "description": "$4-5亿"
+      },
+      "som": {
+        "label": "可获取市场",
+        "description": "$128万-1548万"
+      }
+    },
+    "growthTrend": {
+      "title": "市场增长趋势 (2023-2030)",
+      "saasMarket": "SaaS市场 (亿美元)",
+      "erpMarket": "ERP市场 (亿美元)"
+    },
+    "customerSegments": {
+      "title": "目标客户分布",
+      "segments": {
+        "retailStores": "零售小店",
+        "freshMarkets": "生鲜商超",
+        "restaurants": "餐饮店",
+        "wholesaleStores": "批发店",
+        "suppliers": "供应商",
+        "others": "其他"
+      },
+      "unit": "家",
+      "percentage": "占比"
+    },
+    "painPoints": {
+      "sme": {
+        "category": "小微商户痛点",
+        "points": {
+          "cashOnly": {
+            "issue": "现金为主，数字脱节",
+            "impact": "83%以上传统便利店不接收电子支付"
+          },
+          "highInventoryLoss": {
+            "issue": "高库存损耗",
+            "impact": "库存损耗率全球已上升至1.6%"
+          },
+          "manualInventory": {
+            "issue": "手工盘点，效率低错漏高",
+            "impact": "主要依赖Excel/笔纸管理库存"
+          },
+          "creditIssues": {
+            "issue": "资信薄弱难贷款",
+            "impact": "小微商贷申请失败率高达80%"
+          }
+        }
+      },
+      "wholesale": {
+        "category": "批发商/供应商痛点",
+        "points": {
+          "cashSettlement": {
+            "issue": "现金结算周期长、坏账难控",
+            "impact": "客户常延迟付款到30-120天"
+          },
+          "noDataGuidance": {
+            "issue": "订货无数据指导",
+            "impact": "零售商补货缺计划，难预测需求波动"
+          },
+          "customerAcquisition": {
+            "issue": "获客困难，市场关系松散",
+            "impact": "数百家零售端非稳定签约"
+          },
+          "digitalGap": {
+            "issue": "数字基础薄弱",
+            "impact": "多为线下仓库、电话、WhatsApp沟通"
+          }
+        }
+      }
+    },
+    "insights": {
+      "saasGrowth": {
+        "title": "SaaS增长率",
+        "value": "13.9%",
+        "description": "年复合增长率"
+      },
+      "erpGrowth": {
+        "title": "ERP增长率",
+        "value": "4.3%",
+        "description": "年复合增长率"
+      },
+      "targetConversion": {
+        "title": "目标转换率",
+        "value": "5-10%",
+        "description": "预期市场渗透"
+      }
+    }
+  },
+  "product": {
+    "title": "产品与服务介绍",
+    "subtitle": "基于云端的轻量化智能收银SaaS系统，融合AI技术，为墨西哥中小商户提供全方位数字化解决方案",
+    "coreFeatures": {
+      "title": "核心功能",
+      "mobileFirst": {
+        "title": "移动优先设计",
+        "description": "专为移动设备优化的收银界面，支持平板和手机操作"
+      },
+      "cloudDeployment": {
+        "title": "云端部署",
+        "description": "无需硬件投资，即开即用的云端SaaS服务"
+      },
+      "aiAnalytics": {
+        "title": "AI智能分析",
+        "description": "基于机器学习的库存预警和销售预测"
+      },
+      "dataSecurity": {
+        "title": "数据安全",
+        "description": "企业级加密，符合墨西哥数据保护法规"
+      },
+      "multiPayment": {
+        "title": "多支付方式",
+        "description": "支持现金、银行卡、移动支付等多种支付方式"
+      },
+      "realTimeReports": {
+        "title": "实时报表",
+        "description": "实时销售数据分析和可视化报表"
+      }
+    },
+    "technicalAdvantages": {
+      "title": "技术优势",
+      "lightweight": {
+        "title": "轻量化架构",
+        "description": "相比传统ERP系统，我们的解决方案更轻便、更易用"
+      },
+      "localization": {
+        "title": "本地化优势",
+        "description": "深度适配墨西哥本地业务需求和法规要求"
+      },
+      "integration": {
+        "title": "融合创新",
+        "description": "融合收银、库存、财务、营销等多个业务模块"
+      },
+      "aiDriven": {
+        "title": "AI驱动",
+        "description": "基于AI的智能推荐和预测分析能力"
+      }
+    },
+    "useCases": {
+      "title": "应用场景",
+      "retailStore": {
+        "title": "小型零售店",
+        "scenario": "墨西哥城小型零售店店主",
+        "description": "使用Zicash移动POS应用为顾客结账，自动记录销售额和库存变动。每月末一键生成西班牙语销售报表和官方电子发票用于报税。",
+        "benefits": ["自动库存管理", "一键报税", "数字化转型"]
+      },
+      "wholesaler": {
+        "title": "批发商",
+        "scenario": "Central de Abasto批发商",
+        "description": "服务50-80家零售商，使用Zicash自动同步订单和出货量，系统自动计算库存预警和推荐补货量。",
+        "benefits": ["智能补货", "订单管理", "客户信用评分"]
+      },
+      "supplier": {
+        "title": "供应商",
+        "scenario": "大型农贸批发中心供应商",
+        "description": "系统自动聚合下游商户订单和销售数据，生成智能补货建议，支持数据驱动的供应链金融服务。",
+        "benefits": ["需求预测", "供应链金融", "数据洞察"]
+      }
+    },
+    "roadmap": {
+      "title": "发展路线图",
+      "year1": {
+        "phase": "第一年",
+        "title": "基础功能完善",
+        "goals": ["完成高级系统开发", "上线AI库存预警", "获取100个种子用户"]
+      },
+      "year2": {
+        "phase": "第二年",
+        "title": "功能深化",
+        "goals": ["电子发票100%通过率", "建设双语客服团队", "获取1000个客户"]
+      },
+      "year3": {
+        "phase": "第三年",
+        "title": "业务拓展",
+        "goals": ["开辟供应链金融", "B2B2C模式尝试", "内容社区建设"]
+      },
+      "year4": {
+        "phase": "第四年",
+        "title": "规模化",
+        "goals": ["拆分业务线", "占据5%市场份额", "客户续费率80%+"]
+      }
+    }
+  },
+  "business": {
+    "title": "商业模式",
+    "subtitle": "盈利模式与竞争优势分析",
+    "revenueStreams": {
+      "title": "四大盈利模式",
+      "detailsLabel": "具体内容：",
+      "merchantSubscription": {
+        "title": "商家订阅",
+        "description": "按月/年收取SaaS订阅费用",
+        "timeline": "第1年开始",
+        "details": ["基础版：免费", "初级版：$20/月", "进阶版：$40/月", "高级版：$80/月"]
+      },
+      "aiServices": {
+        "title": "AI增值服务",
+        "description": "高级AI分析和预测服务",
+        "timeline": "第2年推出",
+        "details": ["智能库存预警", "销售预测分析", "客户行为分析", "个性化推荐"]
+      },
+      "supplyChainFinance": {
+        "title": "供应链金融",
+        "description": "金融服务佣金和利差",
+        "timeline": "第3年启动",
+        "details": ["供应商融资服务", "商户信贷产品", "保理业务", "风险评估"]
+      },
+      "merchantPlatform": {
+        "title": "商户聚合平台",
+        "description": "平台交易佣金",
+        "timeline": "第3-4年",
+        "details": ["B2B采购平台", "团购服务", "物流配送", "营销推广"]
+      }
+    },
+    "businessMetrics": {
+      "title": "关键商业指标",
+      "arpu": {
+        "metric": "客单价",
+        "description": "平均每客户月收入"
+      },
+      "cac": {
+        "metric": "获客成本",
+        "description": "平均客户获取成本"
+      },
+      "ltv": {
+        "metric": "客户生命周期价值",
+        "description": "36个月LTV"
+      },
+      "grossMargin": {
+        "metric": "毛利率",
+        "description": "SaaS业务毛利率"
+      }
+    },
+    "pricingComparison": {
+      "title": "定价策略对比 (美元/月)",
+      "monthlyFee": "月费",
+      "product": "产品"
+    },
+    "competitorAnalysis": {
+      "title": "竞争对手分析",
+      "pricing": "定价",
+      "model": "模式",
+      "coreFeatures": "核心功能",
+      "advantages": "竞争优势",
+      "ourProduct": "我们的产品",
+      "competitor": "竞争对手",
+      "zicash": {
+        "pricing": "免费 - $80/月",
+        "features": ["销售收银", "库存管理", "营业报表", "AI预警", "本地化支持"],
+        "advantages": ["价格优势30%", "轻资产SaaS", "本地化深度", "AI驱动"],
+        "model": "轻资产SaaS模式"
+      },
+      "upseller": {
+        "pricing": "$27.5 - $2746/年",
+        "features": ["订单管理", "库存同步", "物流对接", "财务结算"],
+        "advantages": ["免费增值模式", "拉美专业"],
+        "model": "Freemium模式"
+      },
+      "bindErp": {
+        "pricing": "$37 - $90/月",
+        "features": ["销售管理", "采购管理", "财务会计", "多币种"],
+        "advantages": ["本土化", "SAT认证"],
+        "model": "SaaS订阅收费"
+      },
+      "shopifyPos": {
+        "pricing": "$39 - $2300/月",
+        "features": ["销售收银", "库存管理", "支付集成", "客户管理"],
+        "advantages": ["全球品牌", "生态完整"],
+        "model": "订阅+佣金+硬件"
+      }
+    },
+    "pricingData": {
+      "zicashBasic": "Zicash入门版",
+      "zicashStarter": "Zicash初级版",
+      "zicashAdvanced": "Zicash进阶版",
+      "zicashPremium": "Zicash高级版",
+      "upsellerBasic": "UpSeller入门版",
+      "bindErpBasic": "Bind ERP入门版",
+      "shopifyBasic": "Shopify基础版"
+    }
+  },
+  "marketing": {
+    "title": "营销与销售策略",
+    "subtitle": "基于墨西哥本地市场特点，制定多渠道、本土化的营销策略，实现快速市场渗透和用户增长",
+    "entryStrategy": {
+      "title": "市场进入策略",
+      "priority": {
+        "high": "高优先级",
+        "medium": "中优先级",
+        "low": "低优先级"
+      },
+      "chineseBusinessArea": {
+        "title": "华人商超聚集区",
+        "description": "优先进入华人商户集中的区域，利用文化认同和信任基础"
+      },
+      "mexicanSME": {
+        "title": "墨西哥小微商户",
+        "description": "重点关注生鲜商超和零售小店，解决其数字化痛点"
+      },
+      "verticalPenetration": {
+        "title": "垂直市场渗透",
+        "description": "从特定行业和区域开始，逐步扩展到更广泛的市场"
+      }
+    },
+    "channelStrategy": {
+      "title": "渠道策略",
+      "chineseChamber": {
+        "title": "华人商会合作",
+        "description": "与当地华人商会建立合作关系，通过信任网络推广",
+        "tactics": ["商会活动参与", "会员推荐计划", "联合营销活动"]
+      },
+      "industryEvents": {
+        "title": "行业活动参与",
+        "description": "参加零售、餐饮等行业展会和会议，建立品牌知名度",
+        "tactics": ["展会参展", "行业论坛演讲", "案例分享"]
+      },
+      "onlineMarketing": {
+        "title": "在线营销",
+        "description": "通过SEO/SEM等数字营销手段获取线上流量",
+        "tactics": ["搜索引擎优化", "付费广告投放", "内容营销"]
+      },
+      "fieldMarketing": {
+        "title": "地推组合拳",
+        "description": "组建本地化团队，进行精准的线下推广",
+        "tactics": ["门店拜访", "产品演示", "试用推广"]
+      }
+    },
+    "socialMedia": {
+      "title": "社交媒体推广",
+      "whatsapp": {
+        "platform": "WhatsApp Business",
+        "usage": "48%商家使用率",
+        "strategy": "建立B2B社区群组，提供补货提醒和微培训"
+      },
+      "shortVideo": {
+        "platform": "Instagram Reels / TikTok",
+        "usage": "社交电商前沿",
+        "strategy": "发布快节奏案例视频，展示产品使用效果"
+      },
+      "facebook": {
+        "platform": "Facebook Groups",
+        "usage": "90%企业使用",
+        "strategy": "建立商户交流群，分享经验和最佳实践"
+      },
+      "professional": {
+        "platform": "LinkedIn / YouTube",
+        "usage": "B2B专业平台",
+        "strategy": "发布白皮书、行业报告和教学视频"
+      }
+    },
+    "brandStrategy": {
+      "title": "品牌差异化策略",
+      "labels": {
+        "dimension": "维度",
+        "current": "主流产品",
+        "solution": "我们的方案",
+        "advantage": "竞争优势"
+      },
+      "localization": {
+        "dimension": "本地融合",
+        "current": "通用工具，SAT模板",
+        "solution": "深度本地化（CXP、商业协会联合接入）",
+        "advantage": "更贴近本地需求"
+      },
+      "supplyChainFinance": {
+        "dimension": "供应链金融内嵌",
+        "current": "银行外部贷款资源",
+        "solution": "赊购额度即开即用，运营数据+授信闭环",
+        "advantage": "一站式金融服务"
+      },
+      "customerEducation": {
+        "dimension": "客户认知",
+        "current": "线上讲座/系统文档",
+        "solution": "地推+WhatsApp视频教学+本地pilot场",
+        "advantage": "更直观的用户教育"
+      },
+      "pricing": {
+        "dimension": "定价vs功能性价比",
+        "current": "相对高，符合法人企业结构",
+        "solution": "面向小店，用户规模多级折扣，性价比高",
+        "advantage": "更适合小微商户"
+      }
+    },
+    "customerLifecycle": {
+      "title": "客户生命周期管理",
+      "acquisition": {
+        "stage": "获客",
+        "description": "通过多渠道营销获取潜在客户",
+        "metrics": ["获客成本", "转化率", "渠道效果"]
+      },
+      "activation": {
+        "stage": "激活",
+        "description": "帮助新用户快速上手和体验价值",
+        "metrics": ["激活率", "首次使用时间", "功能采用率"]
+      },
+      "retention": {
+        "stage": "留存",
+        "description": "提供持续价值，保持用户活跃度",
+        "metrics": ["月活跃率", "功能使用深度", "客户满意度"]
+      },
+      "growth": {
+        "stage": "增长",
+        "description": "推动用户升级和推荐新客户",
+        "metrics": ["升级率", "推荐率", "NPS得分"]
+      }
+    }
+  },
+  "operation": {
+    "title": "运营与发展计划",
+    "subtitle": "四年发展规划，从基础建设到市场领导，逐步构建完整的商业生态系统",
+    "yearlyPlans": {
+      "year1": {
+        "year": "第一年",
+        "theme": "基础建设与种子用户",
+        "goals": {
+          "productDevelopment": {
+            "category": "产品开发",
+            "target": "完成高级层次系统开发，全力攻克现金自动化",
+            "result": "错账率下降90%"
+          },
+          "aiFeatures": {
+            "category": "AI功能",
+            "target": "上线AI库存预警",
+            "result": "跑通从损耗率识别到预警的流程"
+          },
+          "customerAcquisition": {
+            "category": "客户获取",
+            "target": "种子客户垂直锁定，启动市场推广",
+            "result": "获取前100个种子用户"
+          }
+        }
+      },
+      "year2": {
+        "year": "第二年",
+        "theme": "功能完善与规模扩张",
+        "goals": {
+          "localization": {
+            "category": "本地化",
+            "target": "在发票、报税等功能上做到极致",
+            "result": "电子发票通过率100%；生鲜损耗率从30%下降到18%"
+          },
+          "customerService": {
+            "category": "客服体系",
+            "target": "建设双语客服团队提供7*24小时在线支持",
+            "result": "建设在线支持团队使服务水准远超同行业竞争对手"
+          },
+          "userGrowth": {
+            "category": "用户增长",
+            "target": "经营规模扩张，内容社区建设",
+            "result": "获取前1000个客户，跑通内容社区功能"
+          }
+        }
+      },
+      "year3": {
+        "year": "第三年",
+        "theme": "业务拓展与生态建设",
+        "goals": {
+          "supplyChainFinance": {
+            "category": "供应链金融",
+            "target": "开辟供应链金融，通过优秀的经营数据与库存质押贷款",
+            "result": "跑通供应链金融流程；绑定金融机构推出联名贷款产品"
+          },
+          "b2b2cModel": {
+            "category": "B2B2C模式",
+            "target": "B2B2C模式尝试，从商家到C端用户全流程融会贯通",
+            "result": "跑通B2B2C业务模式（用户在线下单预约、到店取货）"
+          },
+          "communityOperation": {
+            "category": "社区运营",
+            "target": "内容社区持续活跃",
+            "result": "月均商户发布2条以上；拼团月度参与率35%左右"
+          }
+        }
+      },
+      "year4": {
+        "year": "第四年",
+        "theme": "市场领导与业务分拆",
+        "goals": {
+          "businessSeparation": {
+            "category": "业务分拆",
+            "target": "拆分业务线",
+            "result": "供应链金融业务剥离，规避风险"
+          },
+          "marketShare": {
+            "category": "市场份额",
+            "target": "占据墨西哥小型商户收银市场可观份额",
+            "result": "占据5%以上的市场份额"
+          },
+          "customerRetention": {
+            "category": "客户留存",
+            "target": "续费率达到新的突破",
+            "result": "客户续费率达80%以上"
+          }
+        }
+      },
+      "expectedResult": "预期结果："
+    },
+    "businessLines": {
+      "title": "四大业务线规划",
+      "status": {
+        "active": "进行中",
+        "development": "开发中",
+        "planning": "规划中"
+      },
+      "labels": {
+        "timeline": "时间线：",
+        "revenue": "收入模式："
+      },
+      "saasSystem": {
+        "name": "SaaS收银系统",
+        "description": "核心的智能收银和ERP功能",
+        "timeline": "第1年上线",
+        "revenue": "订阅费用"
+      },
+      "aiServices": {
+        "name": "AI增值服务",
+        "description": "智能分析、预测和推荐服务",
+        "timeline": "第2年完善",
+        "revenue": "服务费用"
+      },
+      "supplyChainFinance": {
+        "name": "供应链金融",
+        "description": "基于数据的金融服务",
+        "timeline": "第3年推出",
+        "revenue": "佣金抽成"
+      },
+      "merchantPlatform": {
+        "name": "商户聚合平台",
+        "description": "B2B2C电商和社区平台",
+        "timeline": "第3-4年",
+        "revenue": "平台抽成"
+      }
+    },
+    "keyMetrics": {
+      "title": "关键指标预测",
+      "tableHeaders": {
+        "metric": "指标",
+        "year1": "第1年",
+        "year2": "第2年",
+        "year3": "第3年",
+        "year4": "第4年"
+      },
+      "customerCount": {
+        "metric": "客户数量",
+        "unit": "家"
+      },
+      "monthlyRevenue": {
+        "metric": "月收入"
+      },
+      "marketShare": {
+        "metric": "市场份额"
+      },
+      "teamSize": {
+        "metric": "团队规模"
+      }
+    },
+    "milestones": {
+      "title": "关键里程碑",
+      "monthUnit": "个月",
+      "items": {
+        "seedFunding": "完成种子轮融资",
+        "mvpLaunch": "产品MVP上线",
+        "firstCustomers": "获得前10个付费客户",
+        "hundredCustomers": "达到100个客户里程碑",
+        "seriesA": "启动A轮融资",
+        "breakEven": "实现盈亏平衡",
+        "supplyChainFinance": "推出供应链金融服务",
+        "exit": "考虑IPO或并购退出"
+      }
+    }
+  },
+  "team": {
+    "title": "团队介绍",
+    "subtitle": "经验丰富的创业团队，专注于技术创新与商业增长",
+    "coreTeamTitle": "核心团队成员",
+    "workExperienceTitle": "工作经历与成就",
+    "organizationPlanTitle": "团队组建计划",
+    "contactTitle": "联系我们",
+    "coreSkillsLabel": "核心技能:",
+    "personUnit": "人",
+    "members": {
+      "tangzhiyuan": {
+        "name": "汤致远",
+        "role": "创始人兼CEO",
+        "title": "技术战略与跨境架构专家",
+        "experience": [
+          "曾任黑鲨团队高级技术经理",
+          "负责搭建底层框架，支撑全球百万设备稳定运行",
+          "系统并发能力提升150%",
+          "跨境电商创业团队技术负责人/全栈工程师",
+          "主导电商底层框架0-1搭建并迭代"
+        ],
+        "skills": ["技术架构", "团队管理", "跨境业务", "系统优化"]
+      },
+      "sunbowen": {
+        "name": "孙博文",
+        "role": "联合创始人兼产品经理",
+        "title": "商业化产品与规模化增长专家",
+        "experience": [
+          "打造月流水1.5亿级别互联网平台",
+          "上线90天实现盈亏平衡",
+          "主导多形态产品0-1搭建与公司产品体系构建",
+          "多次产品矩阵搭建→核心系统设计与商业模式跑通",
+          "独立完成多个央企、国企的ERP系统建设"
+        ],
+        "skills": ["产品设计", "商业模式", "ERP系统", "项目管理"]
+      }
+    },
+    "companyValues": {
+      "mission": {
+        "title": "使命",
+        "description": "成为拉美商业生态的智能中枢，让每一笔交易都点燃增长引擎"
+      },
+      "vision": {
+        "title": "愿景",
+        "description": "通过极致本土化的数字工具，让墨西哥中小商户零门槛接入全球贸易网络"
+      },
+      "values": {
+        "title": "价值观",
+        "description": "以客户为中心，用技术创造价值，让商业更简单"
+      }
+    },
+    "organizationPlan": {
+      "developmentTeam": {
+        "role": "开发团队",
+        "count": 3,
+        "description": "负责产品技术开发和系统架构",
+        "skills": ["React/Node.js", "AI/ML", "云架构", "移动开发"]
+      },
+      "productManager": {
+        "role": "产品经理",
+        "count": 1,
+        "description": "负责产品规划和用户体验设计",
+        "skills": ["产品设计", "用户研究", "数据分析", "项目管理"]
+      },
+      "mexicoConsultant": {
+        "role": "墨西哥顾问",
+        "count": 1,
+        "description": "负责本地化合规和市场拓展",
+        "skills": ["本地法规", "商务拓展", "文化适配", "政府关系"]
+      },
+      "financeOutsourcing": {
+        "role": "财务外包",
+        "count": 1,
+        "description": "委托专业代账公司处理财务事务",
+        "skills": ["财务管理", "税务筹划", "合规审计", "成本控制"]
+      }
+    },
+    "contact": {
+      "founder": "汤致远 - 创始人",
+      "email": "联系邮箱待补充",
+      "project": "Zicash SaaS项目"
+    }
+  },
+  "financial": {
+    "title": "财务预测",
+    "subtitle": "4年发展计划与投资回报分析",
+    "keyMetrics": {
+      "fundingNeed": {
+        "title": "融资需求",
+        "value": "$50万",
+        "description": "种子轮融资"
+      },
+      "expectedIRR": {
+        "title": "预期IRR",
+        "value": "73%",
+        "description": "年化收益率"
+      },
+      "fourYearCustomers": {
+        "title": "4年客户数",
+        "value": "20,000",
+        "description": "付费客户"
+      },
+      "investmentReturn": {
+        "title": "投资回报",
+        "value": "7.8倍",
+        "description": "中性预期"
+      }
+    },
+    "revenueGrowthTitle": "收入增长预测",
+    "fundingAllocationTitle": "资金用途分配",
+    "returnScenariosTitle": "投资回报情景分析",
+    "developmentTimelineTitle": "4年发展时间线",
+    "targetCustomersLabel": "目标客户数",
+    "expectedRevenueLabel": "预期收入",
+    "chartLabels": {
+      "revenue": "年收入",
+      "customers": "客户数量",
+      "revenueMillions": "收入 (百万美元)",
+      "amount": "金额",
+      "returnMultiple": "投资回报倍数",
+      "annualIRR": "年化IRR %"
+    },
+    "developmentPlan": {
+      "year1": {
+        "year": "第一年",
+        "goals": ["完成高级系统开发", "错账率下降90%", "获取100个种子用户"]
+      },
+      "year2": {
+        "year": "第二年",
+        "goals": ["发票报税功能极致化", "生鲜损耗率降至18%", "获取1000个客户"]
+      },
+      "year3": {
+        "year": "第三年",
+        "goals": ["开辟供应链金融", "利率控制到15%", "B2B2C模式跑通"]
+      },
+      "year4": {
+        "year": "第四年",
+        "goals": ["占据5%市场份额", "客户续费率80%", "业务线拆分"]
+      }
+    },
+    "fundingAllocation": {
+      "techRD": "技术研发",
+      "marketing": "市场推广",
+      "teamBuilding": "团队建设",
+      "localization": "本土化合规",
+      "riskReserve": "风险储备"
+    },
+    "returnScenarios": {
+      "conservative": "保守",
+      "neutral": "中性",
+      "optimistic": "乐观"
+    }
+  },
+  "risk": {
+    "title": "风险分析及退出机制",
+    "subtitle": "全面识别项目风险，制定相应缓解措施，并规划多元化的投资退出策略",
+    "exitStrategiesTitle": "退出策略",
+    "investmentReturnsTitle": "投资回报测算",
+    "mitigationLabel": "缓解措施：",
+    "impactLabel": "影响程度",
+    "probabilityLabel": "发生概率",
+    "triggerConditionsLabel": "触发条件：",
+    "exitStructureLabel": "退出结构：",
+    "expectedReturnsLabel": "期望回报：",
+    "caseReferenceLabel": "案例参考：",
+    "basicAssumptionsLabel": "基础假设：",
+    "basicAssumptionsText": "种子轮估值：$2.5M，投资$0.5M，持股20%。基于SaaS行业标准估值倍数和墨西哥市场增长预期。",
+    "riskLevels": {
+      "high": "高风险",
+      "mediumHigh": "中高风险",
+      "medium": "中风险",
+      "low": "低风险"
+    },
+    "impactLevels": {
+      "high": "高",
+      "medium": "中",
+      "low": "低"
+    },
+    "probabilityLevels": {
+      "high": "高",
+      "medium": "中",
+      "low": "低"
+    },
+    "tableHeaders": {
+      "scenario": "预测情况",
+      "arr4year": "4年后ARR",
+      "multiple": "估值倍数",
+      "valuation": "企业估值",
+      "shareholderValue": "20%股权价值",
+      "returnMultiple": "投资回报倍数",
+      "annualIRR": "年化IRR"
+    },
+    "riskCategories": {
+      "marketRisk": {
+        "category": "市场风险",
+        "risks": {
+          "lowSaasPenetration": {
+            "risk": "SaaS在墨西哥中小企业渗透率较低",
+            "mitigation": "锁定垂直赛道（收银/餐饮/小超市），形成从\"免费支付+AI建议\"到高级替代方案的升级路径"
+          },
+          "intenseCompetition": {
+            "risk": "同类竞争比较激烈",
+            "mitigation": "与已有本地ERP/硬件厂商形成销售合作（渠道+技术互补）"
+          }
+        }
+      },
+      "operationalRisk": {
+        "category": "运营风险",
+        "risks": {
+          "taxCompliance": {
+            "risk": "墨西哥税局强制电子发票标准，年违规罚款超$20000",
+            "mitigation": "预装税务模板，本地化数据架构，墨西哥本地税务顾问季度性更新审计模块"
+          },
+          "dataLocalization": {
+            "risk": "要求企业数据存储在墨西哥本地",
+            "mitigation": "建立墨西哥本地数据中心，确保数据合规性"
+          }
+        }
+      },
+      "supplierFinancialRisk": {
+        "category": "供应商与财务风险",
+        "risks": {
+          "loanRejection": {
+            "risk": "供应商/商户贷款申请被拒率高达80%（缺乏资料/抵押）",
+            "mitigation": "平台结合SCF（供应链融资）和早期预警模型，利用e-invoicing数据建立供应商信用评分体系"
+          },
+          "paymentDelays": {
+            "risk": "回款拖延、诈骗风险常见，影响现金流",
+            "mitigation": "设定公允dispute window，引入数字化身份（RFC、电子发票匹配）"
+          }
+        }
+      },
+      "technicalRisk": {
+        "category": "技术实施风险",
+        "risks": {
+          "fakeAI": {
+            "risk": "\"假智能\"算法推荐会误导用户、增加退货成本",
+            "mitigation": "将推荐标签体系透明化、开放用户输入/主动更新，用户全程展示AI逻辑来源"
+          },
+          "dataPrivacy": {
+            "risk": "涉及客户重要数据，墨西哥《联邦个人数据保护法》合规要求严格",
+            "mitigation": "提前备案数据隐私政策，开发符合当地法律的Consent Protocol"
+          }
+        }
+      },
+      "channelMonopoly": {
+        "category": "跨国玩家渠道垄断",
+        "risks": {
+          "hardwareBundling": {
+            "risk": "商米占POS市场25%份额，强制硬件捆绑",
+            "mitigation": "主打零硬件成本，推出免费基础版：巨头设备兼容包，收割巨头硬件用户"
+          }
+        }
+      }
+    },
+    "exitStrategies": {
+      "strategicAcquisition": {
+        "strategy": "战略收购/并购(M&A)",
+        "timeline": "3-5年",
+        "conditions": "达成协同规模；达到月ARR门槛；与行业巨头建立商务联动",
+        "structure": "由并购方以现金或股权收购全部/大部分股权",
+        "returns": "倍数退出（常见SaaS EV/ARR = 5-7×）",
+        "examples": "Paystand收购Yaydoo，Visa收购巴西支付SaaS Pismo"
+      },
+      "structuredExit": {
+        "strategy": "结构化退出",
+        "timeline": "4-5年",
+        "conditions": "ARR稳定达到平台级；融资契约中定义赎回里程碑",
+        "structure": "投资人有权按商定比例赎回股权，基于ARR回购、溢价折现等机制",
+        "returns": "平均3×回报周期为4.4年，年化IRR ≈ 40-60%",
+        "examples": "\"Flexible VC\"模式广泛用于SaaS企业"
+      },
+      "ipo": {
+        "strategy": "IPO/上市",
+        "timeline": "5-7年",
+        "conditions": "ARR > $200M；营收多国覆盖；准备披露财务&法规",
+        "structure": "通过美国OTC或墨西哥MBC/IPC板块公开发行股票",
+        "returns": "公募估值为ARR × 5-10×；可为早期投资者逐步释放股份",
+        "examples": "Rappi曾传筹划拉丁美洲上市计划"
+      },
+      "secondaryMarket": {
+        "strategy": "二级股权市场/管理层回购",
+        "timeline": "3-4年",
+        "conditions": "公司未公开上市但商业价值提升；创始或高层有资金结构能力",
+        "structure": "投资人可将股份出售给内部团队或二级机构",
+        "returns": "提供部分流动性；估值按内部谈判机制定",
+        "examples": "部分本地VC在拉美早期阶段回购原始投资人股份"
+      }
+    },
+    "investmentReturns": {
+      "conservative": {
+        "scenario": "保守"
+      },
+      "neutral": {
+        "scenario": "中性"
+      },
+      "optimistic": {
+        "scenario": "乐观"
+      }
+    }
+  },
+  "appendix": {
+    "title": "附录",
+    "subtitle": "支持材料、数据来源、合作伙伴信息及相关文档",
+    "dataSourcesTitle": "数据来源与参考资料",
+    "chartsTitle": "图表与数据可视化",
+    "partnershipsTitle": "合作伙伴与意向书",
+    "contactTitle": "联系方式",
+    "contactNote": "如需获取完整的财务模型、技术文档或安排产品演示，请联系我们的团队",
+    "statusLabels": {
+      "completed": "已完成",
+      "inProgress": "进行中",
+      "developing": "开发中",
+      "negotiating": "洽谈中",
+      "planning": "规划中",
+      "pending": "待成立",
+      "applying": "申请中",
+      "evaluating": "评估中",
+      "confirmed": "已确定"
+    },
+    "documents": {
+      "legal": {
+        "category": "法律文件",
+        "businessLicense": {
+          "name": "营业执照",
+          "status": "待成立",
+          "description": "公司主体成立后提供"
+        },
+        "intellectualProperty": {
+          "name": "知识产权证明",
+          "status": "申请中",
+          "description": "商标和专利申请材料"
+        },
+        "compliance": {
+          "name": "合规证书",
+          "status": "规划中",
+          "description": "墨西哥本地合规认证"
+        }
+      },
+      "financial": {
+        "category": "财务文件",
+        "forecastModel": {
+          "name": "财务预测模型",
+          "status": "已完成",
+          "description": "详细的4年财务预测表格"
+        },
+        "fundingPlan": {
+          "name": "资金使用计划",
+          "status": "已完成",
+          "description": "50万美元资金分配明细"
+        },
+        "returnAnalysis": {
+          "name": "投资回报分析",
+          "status": "已完成",
+          "description": "多情景下的回报测算"
+        }
+      },
+      "market": {
+        "category": "市场研究",
+        "marketReport": {
+          "name": "墨西哥SaaS市场报告",
+          "status": "已完成",
+          "description": "基于Statista等权威数据源"
+        },
+        "competitorAnalysis": {
+          "name": "竞争对手分析",
+          "status": "已完成",
+          "description": "主要竞争对手详细对比"
+        },
+        "customerResearch": {
+          "name": "客户调研报告",
+          "status": "进行中",
+          "description": "目标客户需求和痛点调研"
+        }
+      },
+      "technical": {
+        "category": "技术文档",
+        "architecture": {
+          "name": "技术架构图",
+          "status": "已完成",
+          "description": "系统整体架构设计"
+        },
+        "prototype": {
+          "name": "产品原型",
+          "status": "开发中",
+          "description": "MVP版本产品演示"
+        },
+        "apiDocs": {
+          "name": "API文档",
+          "status": "规划中",
+          "description": "第三方集成接口文档"
+        }
+      }
+    },
+    "references": {
+      "digitalPayments": {
+        "title": "Why don't more Mexican small businesses take digital payments?",
+        "source": "IUPana",
+        "description": "墨西哥小企业数字支付采用情况分析",
+        "category": "市场研究"
+      },
+      "posAdoption": {
+        "title": "Assessing adoption of point-of-sale technology in corner stores in Mexico",
+        "source": "Poverty Action",
+        "description": "POS技术在墨西哥便利店的采用评估",
+        "category": "技术应用"
+      },
+      "retailTheft": {
+        "title": "Retail theft surges in Mexico, costing billions annually",
+        "source": "Mexico Business News",
+        "description": "墨西哥零售盗窃问题及成本分析",
+        "category": "行业痛点"
+      },
+      "supplyChainFinance": {
+        "title": "Supply chain financing programs help build relationships",
+        "source": "Mexico Business News",
+        "description": "供应链金融项目在墨西哥的应用",
+        "category": "金融服务"
+      },
+      "convenienceStores": {
+        "title": "Mexican convenience stores income drops 70% in five years",
+        "source": "Mexico Business News",
+        "description": "墨西哥便利店收入下降趋势分析",
+        "category": "市场环境"
+      }
+    },
+    "charts": {
+      "saasGrowth": {
+        "title": "墨西哥SaaS市场规模增长",
+        "description": "2023-2030年市场规模预测",
+        "type": "趋势图",
+        "data": "87.95亿美元 → 199.9亿美元"
+      },
+      "customerDistribution": {
+        "title": "目标客户分布",
+        "description": "按行业和规模分类的客户画像",
+        "type": "饼图",
+        "data": "零售40-120万家，餐饮10万家"
+      },
+      "pricingComparison": {
+        "title": "竞争对手定价对比",
+        "description": "主要竞争产品价格比较",
+        "type": "柱状图",
+        "data": "我们比竞品便宜30%+"
+      },
+      "financialForecast": {
+        "title": "财务预测模型",
+        "description": "4年收入、成本、利润预测",
+        "type": "组合图",
+        "data": "第4年预计ARR达$5M"
+      }
+    },
+    "partnerships": {
+      "chineseChamber": {
+        "name": "墨西哥华人商会",
+        "type": "战略合作",
+        "status": "洽谈中",
+        "description": "通过商会网络推广产品，建立信任基础"
+      },
+      "taxAdvisor": {
+        "name": "本地税务顾问",
+        "type": "专业服务",
+        "status": "已确定",
+        "description": "确保产品符合墨西哥税务法规要求"
+      },
+      "cloudProvider": {
+        "name": "云服务提供商",
+        "type": "技术合作",
+        "status": "评估中",
+        "description": "墨西哥本地数据中心和云服务"
+      },
+      "paymentProvider": {
+        "name": "支付服务商",
+        "type": "业务合作",
+        "status": "规划中",
+        "description": "集成本地主流支付方式"
+      }
+    },
+    "founders": {
+      "tangzhiyuan": {
+        "name": "汤致远",
+        "role": "创始人兼CEO",
+        "title": "技术战略与跨境架构专家"
+      },
+      "sunbowen": {
+        "name": "孙博文",
+        "role": "联合创始人兼产品经理",
+        "title": "商业化产品与规模化增长专家"
+      }
     }
   }
 }

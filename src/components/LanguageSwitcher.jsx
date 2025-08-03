@@ -64,11 +64,11 @@ const LanguageSwitcher = () => {
             
             {/* Dropdown */}
             <motion.div
-              initial={{ opacity: 0, y: -10, scale: 0.95 }}
+              initial={{ opacity: 0, y: 10, scale: 0.95 }}
               animate={{ opacity: 1, y: 0, scale: 1 }}
-              exit={{ opacity: 0, y: -10, scale: 0.95 }}
+              exit={{ opacity: 0, y: 10, scale: 0.95 }}
               transition={{ duration: 0.2 }}
-              className="absolute top-full mt-2 right-0 w-48 bg-dark-800/95 backdrop-blur-xl border border-accent-500/20 rounded-lg shadow-2xl z-50 overflow-hidden"
+              className="absolute bottom-full mb-2 left-1/2 transform -translate-x-1/2 w-48 bg-dark-800/95 backdrop-blur-xl border border-accent-500/20 rounded-lg shadow-2xl z-50 overflow-hidden"
             >
               {languages.map((language) => (
                 <motion.button

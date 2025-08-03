@@ -26,14 +26,16 @@ import {
   Globe,
   BarChart3
 } from 'lucide-react'
+import { useTranslation } from 'react-i18next'
 import PageHeader from './PageHeader'
 
 const MarketAnalysis = ({ currentPage, totalPages, onPrevious, onNext, isFirst, isLast }) => {
+  const { t } = useTranslation()
   // TAM/SAM/SOM 数据
   const marketSizeData = [
-    { name: 'TAM', value: 8795, label: '总市场容量', color: '#00D4FF', description: '$87.95亿' },
-    { name: 'SAM', value: 500, label: '可服务市场', color: '#8B5CF6', description: '$4-5亿' },
-    { name: 'SOM', value: 15, label: '可获取市场', color: '#F59E0B', description: '$128万-1548万' }
+    { name: 'TAM', value: 8795, label: t('market.marketSize.tam.label'), color: '#00D4FF', description: t('market.marketSize.tam.description') },
+    { name: 'SAM', value: 500, label: t('market.marketSize.sam.label'), color: '#8B5CF6', description: t('market.marketSize.sam.description') },
+    { name: 'SOM', value: 15, label: t('market.marketSize.som.label'), color: '#F59E0B', description: t('market.marketSize.som.description') }
   ]
 
   // 市场增长数据
@@ -50,35 +52,35 @@ const MarketAnalysis = ({ currentPage, totalPages, onPrevious, onNext, isFirst, 
 
   // 客户分布数据
   const customerData = [
-    { segment: '零售小店', count: 800000, percentage: 53, color: '#00D4FF' },
-    { segment: '生鲜商超', count: 320000, percentage: 21, color: '#8B5CF6' },
-    { segment: '餐饮店', count: 100000, percentage: 7, color: '#10B981' },
-    { segment: '批发店', count: 100000, percentage: 7, color: '#F59E0B' },
-    { segment: '供应商', count: 75000, percentage: 5, color: '#EF4444' },
-    { segment: '其他', count: 105000, percentage: 7, color: '#6B7280' }
+    { segment: t('market.customerSegments.segments.retailStores'), count: 800000, percentage: 53, color: '#00D4FF' },
+    { segment: t('market.customerSegments.segments.freshMarkets'), count: 320000, percentage: 21, color: '#8B5CF6' },
+    { segment: t('market.customerSegments.segments.restaurants'), count: 100000, percentage: 7, color: '#10B981' },
+    { segment: t('market.customerSegments.segments.wholesaleStores'), count: 100000, percentage: 7, color: '#F59E0B' },
+    { segment: t('market.customerSegments.segments.suppliers'), count: 75000, percentage: 5, color: '#EF4444' },
+    { segment: t('market.customerSegments.segments.others'), count: 105000, percentage: 7, color: '#6B7280' }
   ]
 
   const painPoints = [
     {
-      category: '小微商户痛点',
+      category: t('market.painPoints.sme.category'),
       icon: Users,
       color: 'from-accent-400 to-accent-600',
       points: [
-        { issue: '现金为主，数字脱节', impact: '83%以上传统便利店不接收电子支付' },
-        { issue: '高库存损耗', impact: '库存损耗率全球已上升至1.6%' },
-        { issue: '手工盘点，效率低错漏高', impact: '主要依赖Excel/笔纸管理库存' },
-        { issue: '资信薄弱难贷款', impact: '小微商贷申请失败率高达80%' }
+        { issue: t('market.painPoints.sme.points.cashOnly.issue'), impact: t('market.painPoints.sme.points.cashOnly.impact') },
+        { issue: t('market.painPoints.sme.points.highInventoryLoss.issue'), impact: t('market.painPoints.sme.points.highInventoryLoss.impact') },
+        { issue: t('market.painPoints.sme.points.manualInventory.issue'), impact: t('market.painPoints.sme.points.manualInventory.impact') },
+        { issue: t('market.painPoints.sme.points.creditIssues.issue'), impact: t('market.painPoints.sme.points.creditIssues.impact') }
       ]
     },
     {
-      category: '批发商/供应商痛点',
+      category: t('market.painPoints.wholesale.category'),
       icon: DollarSign,
       color: 'from-warning-400 to-warning-600',
       points: [
-        { issue: '现金结算周期长、坏账难控', impact: '客户常延迟付款到30-120天' },
-        { issue: '订货无数据指导', impact: '零售商补货缺计划，难预测需求波动' },
-        { issue: '获客困难，市场关系松散', impact: '数百家零售端非稳定签约' },
-        { issue: '数字基础薄弱', impact: '多为线下仓库、电话、WhatsApp沟通' }
+        { issue: t('market.painPoints.wholesale.points.cashSettlement.issue'), impact: t('market.painPoints.wholesale.points.cashSettlement.impact') },
+        { issue: t('market.painPoints.wholesale.points.noDataGuidance.issue'), impact: t('market.painPoints.wholesale.points.noDataGuidance.impact') },
+        { issue: t('market.painPoints.wholesale.points.customerAcquisition.issue'), impact: t('market.painPoints.wholesale.points.customerAcquisition.impact') },
+        { issue: t('market.painPoints.wholesale.points.digitalGap.issue'), impact: t('market.painPoints.wholesale.points.digitalGap.impact') }
       ]
     }
   ]
@@ -86,11 +88,11 @@ const MarketAnalysis = ({ currentPage, totalPages, onPrevious, onNext, isFirst, 
   const COLORS = ['#00D4FF', '#8B5CF6', '#10B981', '#F59E0B', '#EF4444', '#6B7280']
 
   return (
-    <div className="space-y-12">
+    <div className="space-y-12 pb-16">
       {/* Page Header with Navigation */}
       <PageHeader
-        title="市场分析"
-        subtitle="墨西哥SaaS和ERP市场机会深度分析"
+        title={t('market.title')}
+        subtitle={t('market.subtitle')}
         currentPage={currentPage}
         totalPages={totalPages}
         onPrevious={onPrevious}
@@ -135,7 +137,7 @@ const MarketAnalysis = ({ currentPage, totalPages, onPrevious, onNext, isFirst, 
         transition={{ delay: 0.6 }}
         className="bg-dark-800/30 backdrop-blur-sm border border-accent-500/20 rounded-xl p-8"
       >
-        <h3 className="text-2xl font-bold text-white mb-6 text-center">市场增长趋势 (2023-2030)</h3>
+        <h3 className="text-2xl font-bold text-white mb-6 text-center">{t('market.growthTrend.title')}</h3>
         <div className="bg-dark-900/50 rounded-xl p-6">
           <ResponsiveContainer width="100%" height={400}>
             <LineChart data={growthData}>
@@ -156,7 +158,7 @@ const MarketAnalysis = ({ currentPage, totalPages, onPrevious, onNext, isFirst, 
                 dataKey="saas"
                 stroke="#00D4FF"
                 strokeWidth={3}
-                name="SaaS市场 (亿美元)"
+                name={t('market.growthTrend.saasMarket')}
                 dot={{ fill: '#00D4FF', strokeWidth: 2, r: 6 }}
               />
               <Line
@@ -164,7 +166,7 @@ const MarketAnalysis = ({ currentPage, totalPages, onPrevious, onNext, isFirst, 
                 dataKey="erp"
                 stroke="#8B5CF6"
                 strokeWidth={3}
-                name="ERP市场 (亿美元)"
+                name={t('market.growthTrend.erpMarket')}
                 dot={{ fill: '#8B5CF6', strokeWidth: 2, r: 6 }}
               />
             </LineChart>
@@ -179,7 +181,7 @@ const MarketAnalysis = ({ currentPage, totalPages, onPrevious, onNext, isFirst, 
         transition={{ delay: 0.8 }}
         className="bg-dark-800/50 backdrop-blur-sm border border-accent-500/20 rounded-xl p-8"
       >
-        <h3 className="text-2xl font-bold text-white mb-6 text-center">目标客户分布</h3>
+        <h3 className="text-2xl font-bold text-white mb-6 text-center">{t('market.customerSegments.title')}</h3>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           <div className="bg-dark-900/50 rounded-xl p-6">
             <ResponsiveContainer width="100%" height={300}>
@@ -199,7 +201,7 @@ const MarketAnalysis = ({ currentPage, totalPages, onPrevious, onNext, isFirst, 
                   ))}
                 </Pie>
                 <Tooltip
-                  formatter={(value, name) => [`${value}%`, '占比']}
+                  formatter={(value, name) => [`${value}%`, t('market.customerSegments.percentage')]}
                   contentStyle={{
                     backgroundColor: '#1F2937',
                     border: '1px solid #00D4FF',
@@ -227,7 +229,7 @@ const MarketAnalysis = ({ currentPage, totalPages, onPrevious, onNext, isFirst, 
                   <span className="text-white font-medium">{customer.segment}</span>
                 </div>
                 <div className="text-right">
-                  <p className="text-white font-semibold">{customer.count.toLocaleString()}家</p>
+                  <p className="text-white font-semibold">{customer.count.toLocaleString()}{t('market.customerSegments.unit')}</p>
                   <p className="text-gray-400 text-sm">{customer.percentage}%</p>
                 </div>
               </motion.div>
@@ -283,23 +285,23 @@ const MarketAnalysis = ({ currentPage, totalPages, onPrevious, onNext, isFirst, 
       >
         <div className="bg-gradient-to-r from-accent-500 to-accent-600 rounded-xl p-6 text-white text-center">
           <TrendingUp className="w-8 h-8 mx-auto mb-3" />
-          <h4 className="text-lg font-bold mb-2">SaaS增长率</h4>
-          <p className="text-3xl font-bold">13.9%</p>
-          <p className="text-accent-100">年复合增长率</p>
+          <h4 className="text-lg font-bold mb-2">{t('market.insights.saasGrowth.title')}</h4>
+          <p className="text-3xl font-bold">{t('market.insights.saasGrowth.value')}</p>
+          <p className="text-accent-100">{t('market.insights.saasGrowth.description')}</p>
         </div>
 
         <div className="bg-gradient-to-r from-success-500 to-success-600 rounded-xl p-6 text-white text-center">
           <BarChart3 className="w-8 h-8 mx-auto mb-3" />
-          <h4 className="text-lg font-bold mb-2">ERP增长率</h4>
-          <p className="text-3xl font-bold">4.3%</p>
-          <p className="text-success-100">年复合增长率</p>
+          <h4 className="text-lg font-bold mb-2">{t('market.insights.erpGrowth.title')}</h4>
+          <p className="text-3xl font-bold">{t('market.insights.erpGrowth.value')}</p>
+          <p className="text-success-100">{t('market.insights.erpGrowth.description')}</p>
         </div>
 
         <div className="bg-gradient-to-r from-secondary-500 to-secondary-600 rounded-xl p-6 text-white text-center">
           <Target className="w-8 h-8 mx-auto mb-3" />
-          <h4 className="text-lg font-bold mb-2">目标转换率</h4>
-          <p className="text-3xl font-bold">5-10%</p>
-          <p className="text-secondary-100">预期市场渗透</p>
+          <h4 className="text-lg font-bold mb-2">{t('market.insights.targetConversion.title')}</h4>
+          <p className="text-3xl font-bold">{t('market.insights.targetConversion.value')}</p>
+          <p className="text-secondary-100">{t('market.insights.targetConversion.description')}</p>
         </div>
       </motion.div>
     </div>

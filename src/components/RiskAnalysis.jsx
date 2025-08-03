@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { 
+import {
   AlertTriangle,
   Shield,
   TrendingDown,
@@ -13,95 +13,97 @@ import {
   ArrowRight,
   Target
 } from 'lucide-react'
+import { useTranslation } from 'react-i18next'
 
 const RiskAnalysis = () => {
+  const { t } = useTranslation()
   const risks = [
     {
-      category: '市场风险',
+      category: t('risk.riskCategories.marketRisk.category'),
       icon: TrendingDown,
       color: 'from-danger-400 to-danger-600',
       risks: [
         {
-          risk: 'SaaS在墨西哥中小企业渗透率较低',
+          risk: t('risk.riskCategories.marketRisk.risks.lowSaasPenetration.risk'),
           impact: 'high',
           probability: 'medium',
-          mitigation: '锁定垂直赛道（收银/餐饮/小超市），形成从"免费支付+AI建议"到高级替代'
+          mitigation: t('risk.riskCategories.marketRisk.risks.lowSaasPenetration.mitigation')
         },
         {
-          risk: '同类竞争比较激烈',
+          risk: t('risk.riskCategories.marketRisk.risks.intenseCompetition.risk'),
           impact: 'high',
           probability: 'high',
-          mitigation: '与已有本地ERP/硬件厂商形成销售合作（渠道+技术互补）'
+          mitigation: t('risk.riskCategories.marketRisk.risks.intenseCompetition.mitigation')
         }
       ]
     },
     {
-      category: '运营风险',
+      category: t('risk.riskCategories.operationalRisk.category'),
       icon: Building2,
       color: 'from-warning-400 to-warning-600',
       risks: [
         {
-          risk: '墨西哥税局强制电子发票标准，年违规罚款超$20000',
+          risk: t('risk.riskCategories.operationalRisk.risks.taxCompliance.risk'),
           impact: 'high',
           probability: 'medium',
-          mitigation: '预装税务模板，本地化数据架构，墨西哥本地税务顾问季度性更新审计模块'
+          mitigation: t('risk.riskCategories.operationalRisk.risks.taxCompliance.mitigation')
         },
         {
-          risk: '要求企业数据存储在墨西哥本地',
+          risk: t('risk.riskCategories.operationalRisk.risks.dataLocalization.risk'),
           impact: 'medium',
           probability: 'high',
-          mitigation: '建立墨西哥本地数据中心，确保数据合规性'
+          mitigation: t('risk.riskCategories.operationalRisk.risks.dataLocalization.mitigation')
         }
       ]
     },
     {
-      category: '供应商与财务风险',
+      category: t('risk.riskCategories.supplierFinancialRisk.category'),
       icon: DollarSign,
       color: 'from-warning-400 to-warning-600',
       risks: [
         {
-          risk: '供应商/商户贷款申请被拒率高达80%（缺乏资料/抵押）',
+          risk: t('risk.riskCategories.supplierFinancialRisk.risks.loanRejection.risk'),
           impact: 'high',
           probability: 'high',
-          mitigation: '平台结合SCF（供应链融资）和早期预警模型，利用e-invoicing数据建立供应商信用评分体系'
+          mitigation: t('risk.riskCategories.supplierFinancialRisk.risks.loanRejection.mitigation')
         },
         {
-          risk: '回款拖延、诈骗风险常见，影响现金流',
+          risk: t('risk.riskCategories.supplierFinancialRisk.risks.paymentDelays.risk'),
           impact: 'medium',
           probability: 'medium',
-          mitigation: '设定公允dispute window，引入数字化身份（RFC、电子发票匹配）'
+          mitigation: t('risk.riskCategories.supplierFinancialRisk.risks.paymentDelays.mitigation')
         }
       ]
     },
     {
-      category: '技术实施风险',
+      category: t('risk.riskCategories.technicalRisk.category'),
       icon: Code,
       color: 'from-secondary-400 to-secondary-600',
       risks: [
         {
-          risk: '"假智能"算法推荐会误导用户、增加退货成本',
+          risk: t('risk.riskCategories.technicalRisk.risks.fakeAI.risk'),
           impact: 'medium',
           probability: 'low',
-          mitigation: '将推荐标签体系透明化、开放用户输入/主动更新，用户全程展示AI逻辑来源'
+          mitigation: t('risk.riskCategories.technicalRisk.risks.fakeAI.mitigation')
         },
         {
-          risk: '涉及客户重要数据，墨西哥《联邦个人数据保护法》合规要求严格',
+          risk: t('risk.riskCategories.technicalRisk.risks.dataPrivacy.risk'),
           impact: 'high',
           probability: 'medium',
-          mitigation: '提前备案数据隐私政策，开发符合当地法律的Consent Protocol'
+          mitigation: t('risk.riskCategories.technicalRisk.risks.dataPrivacy.mitigation')
         }
       ]
     },
     {
-      category: '跨国玩家渠道垄断',
+      category: t('risk.riskCategories.channelMonopoly.category'),
       icon: Globe,
       color: 'from-accent-400 to-accent-600',
       risks: [
         {
-          risk: '商米占POS市场25%份额，强制硬件捆绑',
+          risk: t('risk.riskCategories.channelMonopoly.risks.hardwareBundling.risk'),
           impact: 'medium',
           probability: 'high',
-          mitigation: '主打零硬件成本，推出免费基础版：巨头设备兼容包，收割巨头硬件用户'
+          mitigation: t('risk.riskCategories.channelMonopoly.risks.hardwareBundling.mitigation')
         }
       ]
     }
@@ -109,42 +111,42 @@ const RiskAnalysis = () => {
 
   const exitStrategies = [
     {
-      strategy: '战略收购/并购(M&A)',
-      timeline: '3-5年',
-      conditions: '达成协同规模；达到月ARR门槛；与行业巨头建立商务联动',
-      structure: '由并购方以现金或股权收购全部/大部分股权',
-      returns: '倍数退出（常见SaaS EV/ARR = 5-7×）',
-      examples: 'Paystand收购Yaydoo，Visa收购巴西支付SaaS Pismo',
+      strategy: t('risk.exitStrategies.strategicAcquisition.strategy'),
+      timeline: t('risk.exitStrategies.strategicAcquisition.timeline'),
+      conditions: t('risk.exitStrategies.strategicAcquisition.conditions'),
+      structure: t('risk.exitStrategies.strategicAcquisition.structure'),
+      returns: t('risk.exitStrategies.strategicAcquisition.returns'),
+      examples: t('risk.exitStrategies.strategicAcquisition.examples'),
       icon: '🤝',
       color: 'from-success-400 to-success-600'
     },
     {
-      strategy: '结构化退出',
-      timeline: '4-5年',
-      conditions: 'ARR稳定达到平台级；融资契约中定义赎回里程碑',
-      structure: '投资人有权按商定比例赎回股权，基于ARR回购、溢价折现等机制',
-      returns: '平均3×回报周期为4.4年，年化IRR ≈ 40-60%',
-      examples: '"Flexible VC"模式广泛用于SaaS企业',
+      strategy: t('risk.exitStrategies.structuredExit.strategy'),
+      timeline: t('risk.exitStrategies.structuredExit.timeline'),
+      conditions: t('risk.exitStrategies.structuredExit.conditions'),
+      structure: t('risk.exitStrategies.structuredExit.structure'),
+      returns: t('risk.exitStrategies.structuredExit.returns'),
+      examples: t('risk.exitStrategies.structuredExit.examples'),
       icon: '📊',
       color: 'from-warning-400 to-warning-600'
     },
     {
-      strategy: 'IPO/上市',
-      timeline: '5-7年',
-      conditions: 'ARR > $200M；营收多国覆盖；准备披露财务&法规',
-      structure: '通过美国OTC或墨西哥MBC/IPC板块公开发行股票',
-      returns: '公募估值为ARR × 5-10×；可为早期投资者逐步释放股份',
-      examples: 'Rappi曾传筹划拉丁美洲上市计划',
+      strategy: t('risk.exitStrategies.ipo.strategy'),
+      timeline: t('risk.exitStrategies.ipo.timeline'),
+      conditions: t('risk.exitStrategies.ipo.conditions'),
+      structure: t('risk.exitStrategies.ipo.structure'),
+      returns: t('risk.exitStrategies.ipo.returns'),
+      examples: t('risk.exitStrategies.ipo.examples'),
       icon: '🏛️',
       color: 'from-secondary-400 to-secondary-600'
     },
     {
-      strategy: '二级股权市场/管理层回购',
-      timeline: '3-4年',
-      conditions: '公司未公开上市但商业价值提升；创始或高层有资金结构能力',
-      structure: '投资人可将股份出售给内部团队或二级机构',
-      returns: '提供部分流动性；估值按内部谈判机制定',
-      examples: '部分本地VC在拉美早期阶段回购原始投资人股份',
+      strategy: t('risk.exitStrategies.secondaryMarket.strategy'),
+      timeline: t('risk.exitStrategies.secondaryMarket.timeline'),
+      conditions: t('risk.exitStrategies.secondaryMarket.conditions'),
+      structure: t('risk.exitStrategies.secondaryMarket.structure'),
+      returns: t('risk.exitStrategies.secondaryMarket.returns'),
+      examples: t('risk.exitStrategies.secondaryMarket.examples'),
       icon: '🔄',
       color: 'from-accent-400 to-accent-600'
     }
@@ -152,7 +154,7 @@ const RiskAnalysis = () => {
 
   const investmentReturns = [
     {
-      scenario: '保守',
+      scenario: t('risk.investmentReturns.conservative.scenario'),
       arr4year: '$2.0M',
       multiple: '6×',
       valuation: '$12M',
@@ -161,7 +163,7 @@ const RiskAnalysis = () => {
       irr: '~48%'
     },
     {
-      scenario: '中性',
+      scenario: t('risk.investmentReturns.neutral.scenario'),
       arr4year: '$3.0M',
       multiple: '6.5×',
       valuation: '$19.5M',
@@ -170,7 +172,7 @@ const RiskAnalysis = () => {
       irr: '~73%'
     },
     {
-      scenario: '乐观',
+      scenario: t('risk.investmentReturns.optimistic.scenario'),
       arr4year: '$5.0M',
       multiple: '7×',
       valuation: '$35M',
@@ -181,14 +183,14 @@ const RiskAnalysis = () => {
   ]
 
   const getRiskLevel = (impact, probability) => {
-    if (impact === 'high' && probability === 'high') return { level: '高风险', color: 'bg-danger-500/20 text-danger-300' }
-    if (impact === 'high' || probability === 'high') return { level: '中高风险', color: 'bg-warning-500/20 text-warning-300' }
-    if (impact === 'medium' && probability === 'medium') return { level: '中风险', color: 'bg-warning-500/20 text-warning-300' }
-    return { level: '低风险', color: 'bg-success-500/20 text-success-300' }
+    if (impact === 'high' && probability === 'high') return { level: t('risk.riskLevels.high'), color: 'bg-danger-500/20 text-danger-300' }
+    if (impact === 'high' || probability === 'high') return { level: t('risk.riskLevels.mediumHigh'), color: 'bg-warning-500/20 text-warning-300' }
+    if (impact === 'medium' && probability === 'medium') return { level: t('risk.riskLevels.medium'), color: 'bg-warning-500/20 text-warning-300' }
+    return { level: t('risk.riskLevels.low'), color: 'bg-success-500/20 text-success-300' }
   }
 
   return (
-    <div className="space-y-12">
+    <div className="space-y-12 pb-16">
       {/* Header */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}
@@ -196,10 +198,10 @@ const RiskAnalysis = () => {
         className="text-center"
       >
         <h1 className="text-4xl font-bold text-white mb-4">
-          风险分析及退出机制
+          {t('risk.title')}
         </h1>
         <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-          全面识别项目风险，制定相应缓解措施，并规划多元化的投资退出策略
+          {t('risk.subtitle')}
         </p>
       </motion.div>
 
@@ -242,21 +244,21 @@ const RiskAnalysis = () => {
                       
                       <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
                         <div>
-                          <p className="text-sm text-gray-400 mb-1">影响程度</p>
+                          <p className="text-sm text-gray-400 mb-1">{t('risk.impactLabel')}</p>
                           <p className={`text-sm font-medium ${
                             risk.impact === 'high' ? 'text-danger-300' :
                             risk.impact === 'medium' ? 'text-warning-300' : 'text-success-300'
                           }`}>
-                            {risk.impact === 'high' ? '高' : risk.impact === 'medium' ? '中' : '低'}
+                            {risk.impact === 'high' ? t('risk.impactLevels.high') : risk.impact === 'medium' ? t('risk.impactLevels.medium') : t('risk.impactLevels.low')}
                           </p>
                         </div>
                         <div>
-                          <p className="text-sm text-gray-400 mb-1">发生概率</p>
+                          <p className="text-sm text-gray-400 mb-1">{t('risk.probabilityLabel')}</p>
                           <p className={`text-sm font-medium ${
                             risk.probability === 'high' ? 'text-danger-300' :
                             risk.probability === 'medium' ? 'text-warning-300' : 'text-success-300'
                           }`}>
-                            {risk.probability === 'high' ? '高' : risk.probability === 'medium' ? '中' : '低'}
+                            {risk.probability === 'high' ? t('risk.probabilityLevels.high') : risk.probability === 'medium' ? t('risk.probabilityLevels.medium') : t('risk.probabilityLevels.low')}
                           </p>
                         </div>
                       </div>
@@ -265,7 +267,7 @@ const RiskAnalysis = () => {
                         <div className="flex items-start space-x-2">
                           <Shield className="w-5 h-5 text-success-400 mt-0.5 flex-shrink-0" />
                           <div>
-                            <p className="text-success-300 font-medium text-sm mb-1">缓解措施：</p>
+                            <p className="text-success-300 font-medium text-sm mb-1">{t('risk.mitigationLabel')}</p>
                             <p className="text-success-200 text-sm">{risk.mitigation}</p>
                           </div>
                         </div>
@@ -286,7 +288,7 @@ const RiskAnalysis = () => {
         transition={{ delay: 0.8 }}
         className="bg-dark-800/50 backdrop-blur-sm border border-accent-500/20 rounded-xl p-8"
       >
-        <h2 className="text-2xl font-bold text-white mb-8 text-center">退出策略</h2>
+        <h2 className="text-2xl font-bold text-white mb-8 text-center">{t('risk.exitStrategiesTitle')}</h2>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
           {exitStrategies.map((strategy, index) => (
             <motion.div
@@ -307,19 +309,19 @@ const RiskAnalysis = () => {
               
               <div className="space-y-3">
                 <div>
-                  <p className="text-gray-400 text-sm mb-1">触发条件：</p>
+                  <p className="text-gray-400 text-sm mb-1">{t('risk.triggerConditionsLabel')}</p>
                   <p className="text-gray-300 text-sm">{strategy.conditions}</p>
                 </div>
                 <div>
-                  <p className="text-gray-400 text-sm mb-1">退出结构：</p>
+                  <p className="text-gray-400 text-sm mb-1">{t('risk.exitStructureLabel')}</p>
                   <p className="text-gray-300 text-sm">{strategy.structure}</p>
                 </div>
                 <div>
-                  <p className="text-gray-400 text-sm mb-1">期望回报：</p>
+                  <p className="text-gray-400 text-sm mb-1">{t('risk.expectedReturnsLabel')}</p>
                   <p className="text-success-300 text-sm">{strategy.returns}</p>
                 </div>
                 <div>
-                  <p className="text-gray-400 text-sm mb-1">案例参考：</p>
+                  <p className="text-gray-400 text-sm mb-1">{t('risk.caseReferenceLabel')}</p>
                   <p className="text-accent-300 text-sm">{strategy.examples}</p>
                 </div>
               </div>
@@ -335,18 +337,18 @@ const RiskAnalysis = () => {
         transition={{ delay: 1.4 }}
         className="bg-gradient-to-r from-accent-500/10 to-secondary-500/10 backdrop-blur-sm border border-accent-500/20 rounded-xl p-8"
       >
-        <h2 className="text-2xl font-bold text-white mb-8 text-center">投资回报测算</h2>
+        <h2 className="text-2xl font-bold text-white mb-8 text-center">{t('risk.investmentReturnsTitle')}</h2>
         <div className="overflow-x-auto">
           <table className="w-full">
             <thead>
               <tr className="border-b border-accent-500/20">
-                <th className="text-left text-white font-semibold py-3">预测情况</th>
-                <th className="text-center text-white font-semibold py-3">4年后ARR</th>
-                <th className="text-center text-white font-semibold py-3">估值倍数</th>
-                <th className="text-center text-white font-semibold py-3">企业估值</th>
-                <th className="text-center text-white font-semibold py-3">20%股权价值</th>
-                <th className="text-center text-white font-semibold py-3">投资回报倍数</th>
-                <th className="text-center text-white font-semibold py-3">年化IRR</th>
+                <th className="text-left text-white font-semibold py-3">{t('risk.tableHeaders.scenario')}</th>
+                <th className="text-center text-white font-semibold py-3">{t('risk.tableHeaders.arr4year')}</th>
+                <th className="text-center text-white font-semibold py-3">{t('risk.tableHeaders.multiple')}</th>
+                <th className="text-center text-white font-semibold py-3">{t('risk.tableHeaders.valuation')}</th>
+                <th className="text-center text-white font-semibold py-3">{t('risk.tableHeaders.shareholderValue')}</th>
+                <th className="text-center text-white font-semibold py-3">{t('risk.tableHeaders.returnMultiple')}</th>
+                <th className="text-center text-white font-semibold py-3">{t('risk.tableHeaders.annualIRR')}</th>
               </tr>
             </thead>
             <tbody>
@@ -386,10 +388,10 @@ const RiskAnalysis = () => {
         >
           <div className="flex items-center space-x-2 mb-2">
             <Target className="w-5 h-5 text-success-400" />
-            <p className="text-success-300 font-medium">基础假设：</p>
+            <p className="text-success-300 font-medium">{t('risk.basicAssumptionsLabel')}</p>
           </div>
           <p className="text-gray-300 text-sm">
-            种子轮估值：$2.5M，投资$0.5M，持股20%。基于SaaS行业标准估值倍数和墨西哥市场增长预期。
+            {t('risk.basicAssumptionsText')}
           </p>
         </motion.div>
       </motion.div>

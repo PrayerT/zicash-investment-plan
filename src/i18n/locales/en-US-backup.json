@@ -1,0 +1,544 @@
+{
+  "common": {
+    "currency": "$",
+    "continue": "Continue",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "submit": "Submit",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  },
+  "app": {
+    "navigating": "Navigating...",
+    "progress": {
+      "page": "Page",
+      "title": "Progress"
+    },
+    "hints": {
+      "title": "Navigation",
+      "keyboard": "Keyboard",
+      "touch": "Touch",
+      "space": "Space",
+      "swipeRight": "Swipe right →",
+      "swipeLeft": "← Swipe left"
+    },
+    "backToTop": "Back to top",
+    "companyTagline": "Mexico Smart POS SaaS"
+  },
+  "navigation": {
+    "cover": "Cover",
+    "summary": "Project Summary",
+    "company": "Company Introduction",
+    "market": "Market Analysis",
+    "product": "Product & Service",
+    "business": "Business Model",
+    "marketing": "Marketing Strategy",
+    "operation": "Operation Plan",
+    "team": "Team Introduction",
+    "financial": "Financial Projection",
+    "risk": "Risk Analysis",
+    "appendix": "Appendix",
+    "investmentPlan": "Investment Plan"
+  },
+  "cover": {
+    "title": "Zicash",
+    "subtitle": "Mexico Smart POS SaaS Platform",
+    "description": "Next-generation AI-powered POS system designed for Mexican SMEs",
+    "highlights": {
+      "funding": {
+        "title": "$500K",
+        "subtitle": "Funding Required"
+      },
+      "market": {
+        "title": "Mexico Market",
+        "subtitle": "$8.795B SaaS Market Size"
+      },
+      "returns": {
+        "title": "32x Returns",
+        "subtitle": "4-Year Expected ROI"
+      },
+      "technology": {
+        "title": "AI-Powered",
+        "subtitle": "Smart POS SaaS"
+      }
+    },
+    "companyInfo": {
+      "date": "Date",
+      "dateValue": "August 3, 2025",
+      "contact": "Contact",
+      "contactValue": "Tang Zhiyuan - Founder",
+      "confidential": "Confidentiality",
+      "confidentialValue": "Investors Only"
+    },
+    "disclaimer": "This investment plan is confidential and intended solely for designated investors. Distribution without written permission is prohibited.",
+    "startExploring": "Start Exploring Project Details",
+    "continueReading": "Continue Reading Project Details"
+  },
+  "auth": {
+    "title": "Access Verification",
+    "subtitle": "Please enter the access password to view investment plan details",
+    "passwordLabel": "Access Password",
+    "passwordPlaceholder": "Enter access password",
+    "showPassword": "Show Password",
+    "hidePassword": "Hide Password",
+    "verify": "Verify Access",
+    "verifying": "Verifying...",
+    "wrongPassword": "Wrong password, {{attempts}} attempts remaining",
+    "tooManyAttempts": "Too many attempts, please try again later",
+    "contactAdmin": "Too many attempts, please contact administrator",
+    "securityNote": "Password verification required to protect business confidentiality",
+    "attemptsInfo": "Attempts {{attempts}} / {{max}}",
+    "protectedInfo": "This document is password protected and for authorized personnel only"
+  },
+  "summary": {
+    "title": "Project Summary",
+    "pageSubtitle": "Lightweight smart POS SaaS for Mexico—solving inventory accuracy issues, low digitalization among SMEs, and limited management efficiency. Provides decision support for domestic suppliers and micro-merchants through an AI-driven smart POS system to enable digital transformation and supply chain optimization.",
+    "keyMetrics": {
+      "funding": {
+        "title": "Funding Required",
+        "value": "$500K",
+        "subtitle": "Seed Round"
+      },
+      "marketSize": {
+        "title": "Market Size",
+        "value": "$8.795B",
+        "subtitle": "SaaS Market Size"
+      },
+      "targetCustomers": {
+        "title": "Target Customers",
+        "value": "400K-1.2M",
+        "subtitle": "Mexican Retailers"
+      },
+      "expectedReturns": {
+        "title": "Expected Returns",
+        "value": "32x",
+        "subtitle": "4-Year ROI"
+      },
+      "growthRate": {
+        "title": "Growth Rate",
+        "value": "13.9%",
+        "subtitle": "SaaS Market CAGR"
+      },
+      "marketShare": {
+        "title": "Market Share",
+        "value": "0.5%",
+        "subtitle": "Target Market Share"
+      }
+    },
+    "overview": {
+      "title": "Project Overview",
+      "description": "Zicash is a smart POS SaaS platform designed for Mexican SMEs, leveraging AI technology and localized services to help merchants improve operational efficiency and reduce costs."
+    },
+    "problemSolution": {
+      "title": "Problem & Solution",
+      "problem": "Mexican SMEs face challenges with outdated POS systems, chaotic inventory management, and opaque financial data",
+      "solution": "Provide integrated smart POS solutions combining payment, inventory, finance, and marketing functions"
+    },
+    "businessModel": {
+      "title": "Business Model",
+      "description": "SaaS subscription + transaction commission + value-added services, diversified revenue structure ensures sustainable growth"
+    },
+    "competitiveAdvantage": {
+      "title": "Competitive Advantage",
+      "advantages": [
+        "Deep localization design",
+        "AI intelligent analysis",
+        "Integrated solution",
+        "Flexible pricing strategy"
+      ]
+    },
+    "valuePropositions": [
+      {
+        "title": "Best Value",
+        "description": "At least 30% cheaper than similar products"
+      },
+      {
+        "title": "Easy Deployment",
+        "description": "No hardware required, illiterate clerks can learn in 3-5 minutes"
+      },
+      {
+        "title": "Secure and Reliable",
+        "description": "Data is securely encrypted in the cloud with layered disclosure"
+      },
+      {
+        "title": "AI Driven",
+        "description": "AI market analysis and intelligent inventory alerts"
+      }
+    ],
+    "valuePropositionsTitle": "Core Value Proposition",
+    "businessModels": [
+      { "name": "Merchant Subscription", "description": "SaaS subscription fee" },
+      { "name": "AI Value-added Service", "description": "Intelligent analytics service" },
+      { "name": "Supply Chain Finance", "description": "Financial service commission" },
+      { "name": "Merchant Aggregation Platform", "description": "Platform transaction fee" }
+    ],
+    "businessModelsTitle": "Revenue Model",
+    "marketOpportunity": {
+      "title": "Market Opportunity",
+      "marketSize": {
+        "title": "Market Size",
+        "saas": "SaaS: $8.795B",
+        "erp": "ERP: $511M"
+      },
+      "growthRate": {
+        "title": "Growth Rate",
+        "saas": "SaaS: 13.9%",
+        "erp": "ERP: 4.3%"
+      },
+      "forecast": {
+        "title": "2030 Forecast",
+        "saas": "SaaS: $19.99B",
+        "erp": "ERP: $1.236B"
+      }
+    }
+  },
+  "company": {
+    "title": "Company Introduction",
+    "subtitle": "Founding team of experienced tech and business experts dedicated to providing innovative digital solutions for the Latin American market",
+    "founders": {
+      "title": "Core Founding Team",
+      "tangzhiyuan": {
+        "name": "Tang Zhiyuan",
+        "role": "Founder & CEO",
+        "title": "Technology Strategy & Cross-border Architecture Expert",
+        "description": "Former Senior Technical Manager at Black Shark, responsible for building underlying frameworks supporting millions of devices globally, improving system concurrency by 150%"
+      },
+      "sunbowen": {
+        "name": "Sun Bowen",
+        "role": "Co-founder & Product Manager",
+        "title": "Commercial Product & Scale Growth Expert",
+        "description": "Built internet platform with monthly GMV of 150M, achieved break-even in 90 days. Led multiple 0-1 product builds and company product system construction"
+      }
+    },
+    "values": {
+      "mission": {
+        "title": "Mission",
+        "description": "Become the intelligent hub of Latin American business ecosystem, making every transaction ignite growth engines"
+      },
+      "vision": {
+        "title": "Vision",
+        "description": "Through extremely localized digital tools, enable Mexican SMEs to access global trade networks with zero barriers"
+      },
+      "values": {
+        "title": "Values",
+        "description": "Innovation-driven, Customer-first, Data-empowered, Win-win Cooperation"
+      }
+    },
+    "achievements": {
+      "title": "Team Achievements",
+      "devices": {
+        "metric": "Million+",
+        "description": "Device stable operation experience"
+      },
+      "revenue": {
+        "metric": "150M",
+        "description": "Monthly GMV platform built"
+      },
+      "profitability": {
+        "metric": "90 days",
+        "description": "Achieved break-even"
+      },
+      "experience": {
+        "metric": "Multiple",
+        "description": "Well-known enterprise service experience"
+      }
+    },
+    "status": {
+      "title": "Company Status",
+      "companyName": "Company Name: not yet established",
+      "description": "We are seeking suitable investment partners and will formally establish the company after financing"
+    }
+  },
+  "market": {
+    "title": "Market Analysis",
+    "subtitle": "In-depth analysis of Mexico SaaS and ERP market opportunities",
+    "marketSize": {
+      "tam": {
+        "label": "Total Addressable Market",
+        "description": "$8.795B"
+      },
+      "sam": {
+        "label": "Serviceable Addressable Market",
+        "description": "$400-500M"
+      },
+      "som": {
+        "label": "Serviceable Obtainable Market",
+        "description": "$1.28M-15.48M"
+      }
+    },
+    "growthTrend": {
+      "title": "Market Growth Trends (2023-2030)",
+      "saasMarket": "SaaS Market (Billion USD)",
+      "erpMarket": "ERP Market (Billion USD)"
+    },
+    "customerSegments": {
+      "title": "Target Customer Distribution",
+      "segments": {
+        "retailStores": "Retail Stores",
+        "freshMarkets": "Fresh Markets",
+        "restaurants": "Restaurants",
+        "wholesaleStores": "Wholesale Stores",
+        "suppliers": "Suppliers",
+        "others": "Others"
+      },
+      "unit": " stores",
+      "percentage": "percentage"
+    },
+    "painPoints": {
+      "sme": {
+        "category": "SME Pain Points",
+        "points": {
+          "cashOnly": {
+            "issue": "Cash-dominant, digitally disconnected",
+            "impact": "Over 83% of traditional convenience stores don't accept electronic payments"
+          },
+          "highInventoryLoss": {
+            "issue": "High inventory shrinkage",
+            "impact": "Global inventory shrinkage rate has risen to 1.6%"
+          },
+          "manualInventory": {
+            "issue": "Manual inventory with low efficiency and high errors",
+            "impact": "Mainly rely on Excel/paper for inventory management"
+          },
+          "creditIssues": {
+            "issue": "Weak credit profile, difficult to get loans",
+            "impact": "SME loan application failure rate as high as 80%"
+          }
+        }
+      },
+      "wholesale": {
+        "category": "Wholesaler/Supplier Pain Points",
+        "points": {
+          "cashSettlement": {
+            "issue": "Long cash settlement cycles, difficult bad debt control",
+            "impact": "Customers often delay payments for 30-120 days"
+          },
+          "noDataGuidance": {
+            "issue": "No data guidance for ordering",
+            "impact": "Retailers lack planning for restocking, difficult to predict demand fluctuations"
+          },
+          "customerAcquisition": {
+            "issue": "Difficult customer acquisition, loose market relationships",
+            "impact": "Hundreds of retail endpoints without stable contracts"
+          },
+          "digitalGap": {
+            "issue": "Weak digital foundation",
+            "impact": "Mostly offline warehouses, phone, WhatsApp communication"
+          }
+        }
+      }
+    },
+    "insights": {
+      "saasGrowth": {
+        "title": "SaaS Growth Rate",
+        "value": "13.9%",
+        "description": "Compound Annual Growth Rate"
+      },
+      "erpGrowth": {
+        "title": "ERP Growth Rate",
+        "value": "4.3%",
+        "description": "Compound Annual Growth Rate"
+      },
+      "targetConversion": {
+        "title": "Target Conversion Rate",
+        "value": "5-10%",
+        "description": "Expected Market Penetration"
+      }
+    }
+  },
+  "product": {
+    "title": "Product & Service Introduction",
+    "subtitle": "Cloud-based lightweight smart POS SaaS system, integrating AI technology to provide comprehensive digital solutions for Mexican SMEs",
+    "coreFeatures": {
+      "title": "Core Features",
+      "mobileFirst": {
+        "title": "Mobile-First Design",
+        "description": "POS interface optimized for mobile devices, supporting tablet and smartphone operations"
+      },
+      "cloudDeployment": {
+        "title": "Cloud Deployment",
+        "description": "No hardware investment required, ready-to-use cloud SaaS service"
+      },
+      "aiAnalytics": {
+        "title": "AI Smart Analytics",
+        "description": "Machine learning-based inventory alerts and sales forecasting"
+      },
+      "dataSecurity": {
+        "title": "Data Security",
+        "description": "Enterprise-grade encryption, compliant with Mexican data protection regulations"
+      },
+      "multiPayment": {
+        "title": "Multiple Payment Methods",
+        "description": "Support for cash, bank cards, mobile payments and other payment methods"
+      },
+      "realTimeReports": {
+        "title": "Real-time Reports",
+        "description": "Real-time sales data analysis and visualization reports"
+      }
+    },
+    "technicalAdvantages": {
+      "title": "Technical Advantages",
+      "lightweight": {
+        "title": "Lightweight Architecture",
+        "description": "Compared to traditional ERP systems, our solution is lighter and more user-friendly"
+      },
+      "localization": {
+        "title": "Localization Advantage",
+        "description": "Deep adaptation to Mexican local business needs and regulatory requirements"
+      },
+      "integration": {
+        "title": "Integrated Innovation",
+        "description": "Integrates multiple business modules including POS, inventory, finance, and marketing"
+      },
+      "aiDriven": {
+        "title": "AI-Driven",
+        "description": "AI-based intelligent recommendation and predictive analytics capabilities"
+      }
+    },
+    "useCases": {
+      "title": "Use Cases",
+      "retailStore": {
+        "title": "Small Retail Store",
+        "scenario": "Small retail store owner in Mexico City",
+        "description": "Use Zicash mobile POS app to check out customers, automatically record sales and inventory changes. Generate Spanish sales reports and official electronic invoices for tax filing with one click at month-end.",
+        "benefits": ["Automatic inventory management", "One-click tax filing", "Digital transformation"]
+      },
+      "wholesaler": {
+        "title": "Wholesaler",
+        "scenario": "Central de Abasto wholesaler",
+        "description": "Serving 50-80 retailers, using Zicash to automatically sync orders and shipments, system automatically calculates inventory alerts and recommends restock quantities.",
+        "benefits": ["Smart restocking", "Order management", "Customer credit scoring"]
+      },
+      "supplier": {
+        "title": "Supplier",
+        "scenario": "Large agricultural wholesale center supplier",
+        "description": "System automatically aggregates downstream merchant orders and sales data, generates intelligent restocking recommendations, supports data-driven supply chain finance services.",
+        "benefits": ["Demand forecasting", "Supply chain finance", "Data insights"]
+      }
+    },
+    "roadmap": {
+      "title": "Development Roadmap",
+      "year1": {
+        "phase": "Year 1",
+        "title": "Core Function Development",
+        "goals": ["Complete advanced system development", "Launch AI inventory alerts", "Acquire 100 seed users"]
+      },
+      "year2": {
+        "phase": "Year 2",
+        "title": "Feature Enhancement",
+        "goals": ["100% electronic invoice pass rate", "Build bilingual customer service team", "Acquire 1000 customers"]
+      },
+      "year3": {
+        "phase": "Year 3",
+        "title": "Business Expansion",
+        "goals": ["Develop supply chain finance", "B2B2C model exploration", "Content community building"]
+      },
+      "year4": {
+        "phase": "Year 4",
+        "title": "Scale Up",
+        "goals": ["Split business lines", "Capture 5% market share", "80%+ customer retention rate"]
+      }
+    }
+  },
+  "business": {
+    "title": "Business Model",
+    "subtitle": "Revenue model and competitive advantage analysis",
+    "revenueStreams": {
+      "title": "Four Revenue Models",
+      "detailsLabel": "Details:",
+      "merchantSubscription": {
+        "title": "Merchant Subscription",
+        "description": "Monthly/annual SaaS subscription fees",
+        "timeline": "Starting Year 1",
+        "details": ["Basic: Free", "Starter: $20/month", "Advanced: $40/month", "Premium: $80/month"]
+      },
+      "aiServices": {
+        "title": "AI Value-added Services",
+        "description": "Advanced AI analytics and prediction services",
+        "timeline": "Launch Year 2",
+        "details": ["Smart inventory alerts", "Sales forecasting", "Customer behavior analysis", "Personalized recommendations"]
+      },
+      "supplyChainFinance": {
+        "title": "Supply Chain Finance",
+        "description": "Financial service commissions and spreads",
+        "timeline": "Launch Year 3",
+        "details": ["Supplier financing services", "Merchant credit products", "Factoring business", "Risk assessment"]
+      },
+      "merchantPlatform": {
+        "title": "Merchant Aggregation Platform",
+        "description": "Platform transaction commissions",
+        "timeline": "Year 3-4",
+        "details": ["B2B procurement platform", "Group buying services", "Logistics delivery", "Marketing promotion"]
+      }
+    },
+    "businessMetrics": {
+      "title": "Key Business Metrics",
+      "arpu": {
+        "metric": "ARPU",
+        "description": "Average revenue per customer per month"
+      },
+      "cac": {
+        "metric": "CAC",
+        "description": "Customer acquisition cost"
+      },
+      "ltv": {
+        "metric": "LTV",
+        "description": "36-month customer lifetime value"
+      },
+      "grossMargin": {
+        "metric": "Gross Margin",
+        "description": "SaaS business gross margin"
+      }
+    },
+    "pricingComparison": {
+      "title": "Pricing Strategy Comparison (USD/month)",
+      "monthlyFee": "Monthly Fee",
+      "product": "Product"
+    },
+    "competitorAnalysis": {
+      "title": "Competitor Analysis",
+      "pricing": "Pricing",
+      "model": "Model",
+      "coreFeatures": "Core Features",
+      "advantages": "Competitive Advantages",
+      "ourProduct": "Our Product",
+      "competitor": "Competitor",
+      "zicash": {
+        "pricing": "Free - $80/month",
+        "features": ["Sales POS", "Inventory management", "Business reports", "AI alerts", "Localization support"],
+        "advantages": ["30% price advantage", "Asset-light SaaS", "Deep localization", "AI-driven"],
+        "model": "Asset-light SaaS model"
+      },
+      "upseller": {
+        "pricing": "$27.5 - $2746/year",
+        "features": ["Order management", "Inventory sync", "Logistics integration", "Financial settlement"],
+        "advantages": ["Freemium model", "Latin America specialist"],
+        "model": "Freemium model"
+      },
+      "bindErp": {
+        "pricing": "$37 - $90/month",
+        "features": ["Sales management", "Procurement management", "Financial accounting", "Multi-currency"],
+        "advantages": ["Localization", "SAT certification"],
+        "model": "SaaS subscription"
+      },
+      "shopifyPos": {
+        "pricing": "$39 - $2300/month",
+        "features": ["Sales POS", "Inventory management", "Payment integration", "Customer management"],
+        "advantages": ["Global brand", "Complete ecosystem"],
+        "model": "Subscription + commission + hardware"
+      }
+    },
+    "pricingData": {
+      "zicashBasic": "Zicash Basic",
+      "zicashStarter": "Zicash Starter",
+      "zicashAdvanced": "Zicash Advanced",
+      "zicashPremium": "Zicash Premium",
+      "upsellerBasic": "UpSeller Basic",
+      "bindErpBasic": "Bind ERP Basic",
+      "shopifyBasic": "Shopify Basic"
+    }
+  }
+}

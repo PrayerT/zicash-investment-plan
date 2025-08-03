@@ -1,6 +1,8 @@
 import { motion } from 'framer-motion'
+import { useTranslation } from 'react-i18next'
 
 const PageHeader = ({ title, subtitle, currentPage, totalPages, onPrevious, onNext, isFirst, isLast }) => {
+  const { t } = useTranslation()
   return (
     <div className="mb-8">
       {/* Page Navigation Header */}
@@ -15,7 +17,7 @@ const PageHeader = ({ title, subtitle, currentPage, totalPages, onPrevious, onNe
           whileTap={{ scale: 0.95 }}
           onClick={onPrevious}
           disabled={isFirst}
-          className={`flex items-center space-x-2 px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 ${
+          className={`flex items-center space-x-1 lg:space-x-2 px-3 lg:px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 ${
             isFirst
               ? 'text-gray-500 cursor-not-allowed'
               : 'text-white hover:bg-accent-500/20 hover:text-accent-300'
@@ -24,13 +26,13 @@ const PageHeader = ({ title, subtitle, currentPage, totalPages, onPrevious, onNe
           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
           </svg>
-          <span className="hidden sm:inline">上一页</span>
+          <span className="hidden sm:inline">{t('common.previous')}</span>
         </motion.button>
 
         {/* Page Indicator */}
         <div className="flex items-center space-x-3">
           <div className="text-center">
-            <div className="text-xs text-gray-400 mb-1">页面</div>
+            <div className="text-xs text-gray-400 mb-1">{t('app.progress.page')}</div>
             <div className="text-sm font-medium text-white">
               {currentPage} / {totalPages}
             </div>
@@ -59,13 +61,13 @@ const PageHeader = ({ title, subtitle, currentPage, totalPages, onPrevious, onNe
           whileTap={{ scale: 0.95 }}
           onClick={onNext}
           disabled={isLast}
-          className={`flex items-center space-x-2 px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 ${
+          className={`flex items-center space-x-1 lg:space-x-2 px-3 lg:px-4 py-2 rounded-lg text-sm font-medium transition-all duration-300 ${
             isLast
               ? 'text-gray-500 cursor-not-allowed'
               : 'text-white hover:bg-accent-500/20 hover:text-accent-300'
           }`}
         >
-          <span className="hidden sm:inline">下一页</span>
+          <span className="hidden sm:inline">{t('common.next')}</span>
           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
           </svg>

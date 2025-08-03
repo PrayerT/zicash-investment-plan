@@ -80,7 +80,7 @@ const CompanyIntroduction = () => {
   ]
 
   return (
-    <div className="space-y-12">
+    <div className="space-y-12 pb-16">
       {/* Header */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}

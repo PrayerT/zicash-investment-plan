@@ -74,29 +74,24 @@ const Sidebar = ({ activeSection, setActiveSection, isAuthenticated }) => {
         animate={{
           x: isMobileMenuOpen ? 0 : (window.innerWidth >= 1024 ? 0 : -250)
         }}
-        className="fixed left-0 top-0 h-full w-64 bg-dark-900/95 backdrop-blur-xl border-r border-accent-500/20 shadow-2xl z-50 lg:z-10"
+        className="fixed left-0 top-0 h-full w-64 bg-dark-900/95 backdrop-blur-xl border-r border-accent-500/20 shadow-2xl z-50 lg:z-10 flex flex-col"
       >
       {/* Logo Section */}
       <div className="p-6 border-b border-accent-500/20">
-        <div className="flex items-center justify-between mb-4">
-          <div className="flex items-center space-x-3">
-            <div className="w-12 h-12 bg-gradient-to-r from-accent-500 to-secondary-500 rounded-xl flex items-center justify-center shadow-glow animate-glow">
-              <Target className="w-7 h-7 text-white" />
-            </div>
-            <div>
-              <h1 className="text-xl font-bold text-white">Zicash</h1>
-              <p className="text-sm text-accent-300">{t('navigation.investmentPlan')}</p>
-            </div>
+        <div className="flex items-center space-x-3 mb-4">
+          <div className="w-12 h-12 bg-gradient-to-r from-accent-500 to-secondary-500 rounded-xl flex items-center justify-center shadow-glow animate-glow">
+            <Target className="w-7 h-7 text-white" />
           </div>
-          <div className="lg:hidden">
-            <LanguageSwitcher />
+          <div>
+            <h1 className="text-xl font-bold text-white">Zicash</h1>
+            <p className="text-sm text-accent-300">{t('navigation.investmentPlan')}</p>
           </div>
         </div>
 
         {/* Progress Bar */}
         <div className="space-y-2">
           <div className="flex justify-between text-xs text-gray-400">
-            <span>进度</span>
+            <span>{t('app.progress.title')}</span>
             <span>{currentIndex + 1}/{totalPages}</span>
           </div>
           <div className="w-full bg-dark-800 rounded-full h-2">
@@ -157,16 +152,24 @@ const Sidebar = ({ activeSection, setActiveSection, isAuthenticated }) => {
 
       {/* Footer */}
       <div className="p-4 border-t border-accent-500/20 mt-auto">
-        <div className="text-center space-y-2">
-          <div className="flex items-center justify-center space-x-2">
-            <div className="w-2 h-2 bg-accent-500 rounded-full animate-pulse"></div>
-            <p className="text-xs text-gray-400">© 2025 Zicash</p>
+        <div className="space-y-3">
+          {/* Language Switcher */}
+          <div className="flex justify-center">
+            <LanguageSwitcher />
           </div>
-          <p className="text-xs text-accent-300">墨西哥智能收银SaaS</p>
-          <div className="flex justify-center space-x-1">
-            <div className="w-1 h-1 bg-accent-500 rounded-full animate-pulse"></div>
-            <div className="w-1 h-1 bg-secondary-500 rounded-full animate-pulse" style={{animationDelay: '0.5s'}}></div>
-            <div className="w-1 h-1 bg-primary-500 rounded-full animate-pulse" style={{animationDelay: '1s'}}></div>
+
+          {/* Company Info */}
+          <div className="text-center space-y-2">
+            <div className="flex items-center justify-center space-x-2">
+              <div className="w-2 h-2 bg-accent-500 rounded-full animate-pulse"></div>
+              <p className="text-xs text-gray-400">© 2025 Zicash</p>
+            </div>
+            <p className="text-xs text-accent-300">{t('app.companyTagline')}</p>
+            <div className="flex justify-center space-x-1">
+              <div className="w-1 h-1 bg-accent-500 rounded-full animate-pulse"></div>
+              <div className="w-1 h-1 bg-secondary-500 rounded-full animate-pulse" style={{animationDelay: '0.5s'}}></div>
+              <div className="w-1 h-1 bg-primary-500 rounded-full animate-pulse" style={{animationDelay: '1s'}}></div>
+            </div>
           </div>
         </div>
       </div>

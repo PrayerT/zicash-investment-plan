@@ -1,12 +1,12 @@
 import { motion } from 'framer-motion'
-import { 
-  LineChart, 
-  Line, 
-  XAxis, 
-  YAxis, 
-  CartesianGrid, 
-  Tooltip, 
-  Legend, 
+import {
+  LineChart,
+  Line,
+  XAxis,
+  YAxis,
+  CartesianGrid,
+  Tooltip,
+  Legend,
   ResponsiveContainer,
   AreaChart,
   Area,
@@ -17,54 +17,56 @@ import {
   Bar
 } from 'recharts'
 import { TrendingUp, DollarSign, Users, Target } from 'lucide-react'
+import { useTranslation } from 'react-i18next'
 
 const FinancialProjection = () => {
+  const { t } = useTranslation()
   // 4年发展计划数据
   const developmentPlan = [
     {
-      year: '第一年',
+      year: t('financial.developmentPlan.year1.year'),
       customers: 100,
       revenue: 50000,
-      goals: ['完成高级系统开发', '错账率下降90%', '获取100个种子用户'],
+      goals: t('financial.developmentPlan.year1.goals', { returnObjects: true }),
       keyMetrics: { errorReduction: 90, customers: 100, features: 'AI库存预警' }
     },
     {
-      year: '第二年', 
+      year: t('financial.developmentPlan.year2.year'),
       customers: 1000,
       revenue: 500000,
-      goals: ['发票报税功能极致化', '生鲜损耗率降至18%', '获取1000个客户'],
+      goals: t('financial.developmentPlan.year2.goals', { returnObjects: true }),
       keyMetrics: { invoiceRate: 100, lossReduction: 12, customers: 1000 }
     },
     {
-      year: '第三年',
-      customers: 5000, 
+      year: t('financial.developmentPlan.year3.year'),
+      customers: 5000,
       revenue: 2500000,
-      goals: ['开辟供应链金融', '利率控制到15%', 'B2B2C模式跑通'],
+      goals: t('financial.developmentPlan.year3.goals', { returnObjects: true }),
       keyMetrics: { financeRate: 15, customers: 5000, businessModel: 'B2B2C' }
     },
     {
-      year: '第四年',
+      year: t('financial.developmentPlan.year4.year'),
       customers: 20000,
-      revenue: 10000000, 
-      goals: ['占据5%市场份额', '客户续费率80%', '业务线拆分'],
+      revenue: 10000000,
+      goals: t('financial.developmentPlan.year4.goals', { returnObjects: true }),
       keyMetrics: { marketShare: 5, renewalRate: 80, customers: 20000 }
     }
   ]
 
   // 投资回报预测
   const returnProjection = [
-    { scenario: '保守', arr: 2.0, valuation: 12, return: 4.8, irr: 48 },
-    { scenario: '中性', arr: 3.0, valuation: 19.5, return: 7.8, irr: 73 },
-    { scenario: '乐观', arr: 5.0, valuation: 35, return: 14, irr: 93 }
+    { scenario: t('financial.returnScenarios.conservative'), arr: 2.0, valuation: 12, return: 4.8, irr: 48 },
+    { scenario: t('financial.returnScenarios.neutral'), arr: 3.0, valuation: 19.5, return: 7.8, irr: 73 },
+    { scenario: t('financial.returnScenarios.optimistic'), arr: 5.0, valuation: 35, return: 14, irr: 93 }
   ]
 
   // 资金用途分配
   const fundingAllocation = [
-    { category: '技术研发', amount: 150000, percentage: 30, color: '#8884d8' },
-    { category: '市场推广', amount: 150000, percentage: 30, color: '#82ca9d' },
-    { category: '团队建设', amount: 100000, percentage: 20, color: '#ffc658' },
-    { category: '本土化合规', amount: 50000, percentage: 10, color: '#ff7300' },
-    { category: '风险储备', amount: 50000, percentage: 10, color: '#00ff88' }
+    { category: t('financial.fundingAllocation.techRD'), amount: 150000, percentage: 30, color: '#8884d8' },
+    { category: t('financial.fundingAllocation.marketing'), amount: 150000, percentage: 30, color: '#82ca9d' },
+    { category: t('financial.fundingAllocation.teamBuilding'), amount: 100000, percentage: 20, color: '#ffc658' },
+    { category: t('financial.fundingAllocation.localization'), amount: 50000, percentage: 10, color: '#ff7300' },
+    { category: t('financial.fundingAllocation.riskReserve'), amount: 50000, percentage: 10, color: '#00ff88' }
   ]
 
   // 收入增长预测
@@ -76,15 +78,15 @@ const FinancialProjection = () => {
   ]
 
   return (
-    <div className="space-y-8">
+    <div className="space-y-8 pb-16">
       {/* Header */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}
         animate={{ opacity: 1, y: 0 }}
         className="text-center"
       >
-        <h1 className="text-4xl font-bold text-gray-800 mb-4">财务预测</h1>
-        <p className="text-xl text-gray-600">4年发展计划与投资回报分析</p>
+        <h1 className="text-4xl font-bold text-gray-800 mb-4">{t('financial.title')}</h1>
+        <p className="text-xl text-gray-600">{t('financial.subtitle')}</p>
       </motion.div>
 
       {/* Key Financial Metrics */}
@@ -96,30 +98,30 @@ const FinancialProjection = () => {
       >
         <div className="bg-gradient-to-r from-green-400 to-green-600 rounded-xl p-6 text-white">
           <DollarSign className="w-8 h-8 mb-3" />
-          <h3 className="text-lg font-bold mb-1">融资需求</h3>
-          <p className="text-2xl font-bold">$50万</p>
-          <p className="text-green-100 text-sm">种子轮融资</p>
+          <h3 className="text-lg font-bold mb-1">{t('financial.keyMetrics.fundingNeed.title')}</h3>
+          <p className="text-2xl font-bold">{t('financial.keyMetrics.fundingNeed.value')}</p>
+          <p className="text-green-100 text-sm">{t('financial.keyMetrics.fundingNeed.description')}</p>
         </div>
-        
+
         <div className="bg-gradient-to-r from-blue-400 to-blue-600 rounded-xl p-6 text-white">
           <TrendingUp className="w-8 h-8 mb-3" />
-          <h3 className="text-lg font-bold mb-1">预期IRR</h3>
-          <p className="text-2xl font-bold">73%</p>
-          <p className="text-blue-100 text-sm">年化收益率</p>
+          <h3 className="text-lg font-bold mb-1">{t('financial.keyMetrics.expectedIRR.title')}</h3>
+          <p className="text-2xl font-bold">{t('financial.keyMetrics.expectedIRR.value')}</p>
+          <p className="text-blue-100 text-sm">{t('financial.keyMetrics.expectedIRR.description')}</p>
         </div>
-        
+
         <div className="bg-gradient-to-r from-purple-400 to-purple-600 rounded-xl p-6 text-white">
           <Users className="w-8 h-8 mb-3" />
-          <h3 className="text-lg font-bold mb-1">4年客户数</h3>
-          <p className="text-2xl font-bold">20,000</p>
-          <p className="text-purple-100 text-sm">付费客户</p>
+          <h3 className="text-lg font-bold mb-1">{t('financial.keyMetrics.fourYearCustomers.title')}</h3>
+          <p className="text-2xl font-bold">{t('financial.keyMetrics.fourYearCustomers.value')}</p>
+          <p className="text-purple-100 text-sm">{t('financial.keyMetrics.fourYearCustomers.description')}</p>
         </div>
-        
+
         <div className="bg-gradient-to-r from-orange-400 to-orange-600 rounded-xl p-6 text-white">
           <Target className="w-8 h-8 mb-3" />
-          <h3 className="text-lg font-bold mb-1">投资回报</h3>
-          <p className="text-2xl font-bold">7.8倍</p>
-          <p className="text-orange-100 text-sm">中性预期</p>
+          <h3 className="text-lg font-bold mb-1">{t('financial.keyMetrics.investmentReturn.title')}</h3>
+          <p className="text-2xl font-bold">{t('financial.keyMetrics.investmentReturn.value')}</p>
+          <p className="text-orange-100 text-sm">{t('financial.keyMetrics.investmentReturn.description')}</p>
         </div>
       </motion.div>
 
@@ -130,7 +132,7 @@ const FinancialProjection = () => {
         transition={{ delay: 0.4 }}
         className="bg-white rounded-xl p-6 shadow-lg"
       >
-        <h3 className="text-2xl font-bold text-gray-800 mb-6">收入增长预测</h3>
+        <h3 className="text-2xl font-bold text-gray-800 mb-6">{t('financial.revenueGrowthTitle')}</h3>
         <ResponsiveContainer width="100%" height={400}>
           <AreaChart data={revenueGrowth}>
             <CartesianGrid strokeDasharray="3 3" />
@@ -139,7 +141,7 @@ const FinancialProjection = () => {
             <Tooltip
               formatter={(value, name) => [
                 name === 'revenue' ? `$${value.toFixed(1)}M` : value.toLocaleString(),
-                name === 'revenue' ? '年收入' : '客户数量'
+                name === 'revenue' ? t('financial.chartLabels.revenue') : t('financial.chartLabels.customers')
               ]}
             />
             <Legend />
@@ -149,7 +151,7 @@ const FinancialProjection = () => {
               stackId="1"
               stroke="#8884d8" 
               fill="#8884d8"
-              name="收入 (百万美元)"
+              name={t('financial.chartLabels.revenueMillions')}
             />
           </AreaChart>
         </ResponsiveContainer>
@@ -164,7 +166,7 @@ const FinancialProjection = () => {
       >
         {/* Funding Allocation */}
         <div className="bg-white rounded-xl p-6 shadow-lg">
-          <h3 className="text-xl font-bold text-gray-800 mb-6">资金用途分配</h3>
+          <h3 className="text-xl font-bold text-gray-800 mb-6">{t('financial.fundingAllocationTitle')}</h3>
           <ResponsiveContainer width="100%" height={300}>
             <PieChart>
               <Pie
@@ -181,14 +183,14 @@ const FinancialProjection = () => {
                   <Cell key={`cell-${index}`} fill={entry.color} />
                 ))}
               </Pie>
-              <Tooltip formatter={(value) => [`$${(value / 1000).toFixed(0)}K`, '金额']} />
+              <Tooltip formatter={(value) => [`$${(value / 1000).toFixed(0)}K`, t('financial.chartLabels.amount')]} />
             </PieChart>
           </ResponsiveContainer>
         </div>
 
         {/* Return Scenarios */}
         <div className="bg-white rounded-xl p-6 shadow-lg">
-          <h3 className="text-xl font-bold text-gray-800 mb-6">投资回报情景分析</h3>
+          <h3 className="text-xl font-bold text-gray-800 mb-6">{t('financial.returnScenariosTitle')}</h3>
           <ResponsiveContainer width="100%" height={300}>
             <BarChart data={returnProjection}>
               <CartesianGrid strokeDasharray="3 3" />
@@ -196,8 +198,8 @@ const FinancialProjection = () => {
               <YAxis />
               <Tooltip />
               <Legend />
-              <Bar dataKey="return" fill="#8884d8" name="投资回报倍数" />
-              <Bar dataKey="irr" fill="#82ca9d" name="年化IRR %" />
+              <Bar dataKey="return" fill="#8884d8" name={t('financial.chartLabels.returnMultiple')} />
+              <Bar dataKey="irr" fill="#82ca9d" name={t('financial.chartLabels.annualIRR')} />
             </BarChart>
           </ResponsiveContainer>
         </div>
@@ -210,7 +212,7 @@ const FinancialProjection = () => {
         transition={{ delay: 0.8 }}
         className="bg-white rounded-xl p-6 shadow-lg"
       >
-        <h3 className="text-2xl font-bold text-gray-800 mb-6">4年发展时间线</h3>
+        <h3 className="text-2xl font-bold text-gray-800 mb-6">{t('financial.developmentTimelineTitle')}</h3>
         <div className="space-y-6">
           {developmentPlan.map((phase, index) => (
             <motion.div
@@ -223,11 +225,11 @@ const FinancialProjection = () => {
                   <h4 className="text-xl font-bold text-gray-800 mb-2">{phase.year}</h4>
                   <div className="grid grid-cols-1 md:grid-cols-2 gap-4 mb-3">
                     <div>
-                      <p className="text-sm text-gray-600">目标客户数</p>
+                      <p className="text-sm text-gray-600">{t('financial.targetCustomersLabel')}</p>
                       <p className="text-lg font-semibold text-blue-600">{phase.customers.toLocaleString()}</p>
                     </div>
                     <div>
-                      <p className="text-sm text-gray-600">预期收入</p>
+                      <p className="text-sm text-gray-600">{t('financial.expectedRevenueLabel')}</p>
                       <p className="text-lg font-semibold text-green-600">${(phase.revenue / 1000000).toFixed(1)}M</p>
                     </div>
                   </div>

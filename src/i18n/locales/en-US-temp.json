@@ -1,0 +1,1498 @@
+{
+  "common": {
+    "currency": "$",
+    "continue": "Continue",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "close": "Close",
+    "submit": "Submit",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success"
+  },
+  "app": {
+    "navigating": "Navigating...",
+    "progress": {
+      "page": "Page",
+      "title": "Progress"
+    },
+    "hints": {
+      "title": "Navigation",
+      "keyboard": "Keyboard",
+      "touch": "Touch",
+      "space": "Space",
+      "swipeRight": "Swipe right →",
+      "swipeLeft": "← Swipe left"
+    },
+    "backToTop": "Back to top",
+    "companyTagline": "Mexico Smart POS SaaS"
+  },
+  "navigation": {
+    "cover": "Cover",
+    "summary": "Project Summary",
+    "company": "Company Introduction",
+    "market": "Market Analysis",
+    "product": "Product & Service",
+    "business": "Business Model",
+    "marketing": "Marketing Strategy",
+    "operation": "Operation Plan",
+    "team": "Team Introduction",
+    "financial": "Financial Projection",
+    "risk": "Risk Analysis",
+    "appendix": "Appendix",
+    "investmentPlan": "Investment Plan"
+  },
+  "cover": {
+    "title": "Zicash",
+    "subtitle": "Mexico Smart POS SaaS Platform",
+    "description": "Next-generation AI-powered POS system designed for Mexican SMEs",
+    "highlights": {
+      "funding": {
+        "title": "$500K",
+        "subtitle": "Funding Required"
+      },
+      "market": {
+        "title": "Mexico Market",
+        "subtitle": "$8.795B SaaS Market Size"
+      },
+      "returns": {
+        "title": "32x Returns",
+        "subtitle": "4-Year Expected ROI"
+      },
+      "technology": {
+        "title": "AI-Powered",
+        "subtitle": "Smart POS SaaS"
+      }
+    },
+    "companyInfo": {
+      "date": "Date",
+      "dateValue": "August 3, 2025",
+      "contact": "Contact",
+      "contactValue": "Tang Zhiyuan - Founder",
+      "confidential": "Confidentiality",
+      "confidentialValue": "Investors Only"
+    },
+    "disclaimer": "This investment plan is confidential and intended solely for designated investors. Distribution without written permission is prohibited.",
+    "startExploring": "Start Exploring Project Details",
+    "continueReading": "Continue Reading Project Details"
+  },
+  "auth": {
+    "title": "Access Verification",
+    "subtitle": "Please enter the access password to view investment plan details",
+    "passwordLabel": "Access Password",
+    "passwordPlaceholder": "Enter access password",
+    "showPassword": "Show Password",
+    "hidePassword": "Hide Password",
+    "verify": "Verify Access",
+    "verifying": "Verifying...",
+    "wrongPassword": "Wrong password, {{attempts}} attempts remaining",
+    "tooManyAttempts": "Too many attempts, please try again later",
+    "contactAdmin": "Too many attempts, please contact administrator",
+    "securityNote": "Password verification required to protect business confidentiality",
+    "attemptsInfo": "Attempts {{attempts}} / {{max}}",
+    "protectedInfo": "This document is password protected and for authorized personnel only"
+  },
+  "summary": {
+    "title": "Project Summary",
+    "pageSubtitle": "Lightweight smart POS SaaS for Mexico—solving inventory accuracy issues, low digitalization among SMEs, and limited management efficiency. Provides decision support for domestic suppliers and micro-merchants through an AI-driven smart POS system to enable digital transformation and supply chain optimization.",
+    "keyMetrics": {
+      "funding": {
+        "title": "Funding Required",
+        "value": "$500K",
+        "subtitle": "Seed Round"
+      },
+      "marketSize": {
+        "title": "Market Size",
+        "value": "$8.795B",
+        "subtitle": "SaaS Market Size"
+      },
+      "targetCustomers": {
+        "title": "Target Customers",
+        "value": "400K-1.2M",
+        "subtitle": "Mexican Retailers"
+      },
+      "expectedReturns": {
+        "title": "Expected Returns",
+        "value": "32x",
+        "subtitle": "4-Year ROI"
+      },
+      "growthRate": {
+        "title": "Growth Rate",
+        "value": "13.9%",
+        "subtitle": "SaaS Market CAGR"
+      },
+      "marketShare": {
+        "title": "Market Share",
+        "value": "0.5%",
+        "subtitle": "Target Market Share"
+      }
+    },
+    "overview": {
+      "title": "Project Overview",
+      "description": "Zicash is a smart POS SaaS platform designed for Mexican SMEs, leveraging AI technology and localized services to help merchants improve operational efficiency and reduce costs."
+    },
+    "problemSolution": {
+      "title": "Problem & Solution",
+      "problem": "Mexican SMEs face challenges with outdated POS systems, chaotic inventory management, and opaque financial data",
+      "solution": "Provide integrated smart POS solutions combining payment, inventory, finance, and marketing functions"
+    },
+    "businessModel": {
+      "title": "Business Model",
+      "description": "SaaS subscription + transaction commission + value-added services, diversified revenue structure ensures sustainable growth"
+    },
+    "competitiveAdvantage": {
+      "title": "Competitive Advantage",
+      "advantages": [
+        "Deep localization design",
+        "AI intelligent analysis",
+        "Integrated solution",
+        "Flexible pricing strategy"
+      ]
+    },
+    "valuePropositions": [
+      {
+        "title": "Best Value",
+        "description": "At least 30% cheaper than similar products"
+      },
+      {
+        "title": "Easy Deployment",
+        "description": "No hardware required, illiterate clerks can learn in 3-5 minutes"
+      },
+      {
+        "title": "Secure and Reliable",
+        "description": "Data is securely encrypted in the cloud with layered disclosure"
+      },
+      {
+        "title": "AI Driven",
+        "description": "AI market analysis and intelligent inventory alerts"
+      }
+    ],
+    "valuePropositionsTitle": "Core Value Proposition",
+    "businessModels": [
+      {
+        "name": "Merchant Subscription",
+        "description": "SaaS subscription fee"
+      },
+      {
+        "name": "AI Value-added Service",
+        "description": "Intelligent analytics service"
+      },
+      {
+        "name": "Supply Chain Finance",
+        "description": "Financial service commission"
+      },
+      {
+        "name": "Merchant Aggregation Platform",
+        "description": "Platform transaction fee"
+      }
+    ],
+    "businessModelsTitle": "Revenue Model",
+    "marketOpportunity": {
+      "title": "Market Opportunity",
+      "marketSize": {
+        "title": "Market Size",
+        "saas": "SaaS: $8.795B",
+        "erp": "ERP: $511M"
+      },
+      "growthRate": {
+        "title": "Growth Rate",
+        "saas": "SaaS: 13.9%",
+        "erp": "ERP: 4.3%"
+      },
+      "forecast": {
+        "title": "2030 Forecast",
+        "saas": "SaaS: $19.99B",
+        "erp": "ERP: $1.236B"
+      }
+    }
+  },
+  "company": {
+    "title": "Company Introduction",
+    "subtitle": "Founding team of experienced tech and business experts dedicated to providing innovative digital solutions for the Latin American market",
+    "founders": {
+      "title": "Core Founding Team",
+      "tangzhiyuan": {
+        "name": "Tang Zhiyuan",
+        "role": "Founder & CEO",
+        "title": "Technology Strategy & Cross-border Architecture Expert",
+        "description": "Former Senior Technical Manager at Black Shark, responsible for building underlying frameworks supporting millions of devices globally, improving system concurrency by 150%"
+      },
+      "sunbowen": {
+        "name": "Sun Bowen",
+        "role": "Co-founder & Product Manager",
+        "title": "Commercial Product & Scale Growth Expert",
+        "description": "Built internet platform with monthly GMV of 150M, achieved break-even in 90 days. Led multiple 0-1 product builds and company product system construction"
+      }
+    },
+    "values": {
+      "mission": {
+        "title": "Mission",
+        "description": "Become the intelligent hub of Latin American business ecosystem, making every transaction ignite growth engines"
+      },
+      "vision": {
+        "title": "Vision",
+        "description": "Through extremely localized digital tools, enable Mexican SMEs to access global trade networks with zero barriers"
+      },
+      "values": {
+        "title": "Values",
+        "description": "Innovation-driven, Customer-first, Data-empowered, Win-win Cooperation"
+      }
+    },
+    "achievements": {
+      "title": "Team Achievements",
+      "devices": {
+        "metric": "Million+",
+        "description": "Device stable operation experience"
+      },
+      "revenue": {
+        "metric": "150M",
+        "description": "Monthly GMV platform built"
+      },
+      "profitability": {
+        "metric": "90 days",
+        "description": "Achieved break-even"
+      },
+      "experience": {
+        "metric": "Multiple",
+        "description": "Well-known enterprise service experience"
+      }
+    },
+    "status": {
+      "title": "Company Status",
+      "companyName": "Company Name: not yet established",
+      "description": "We are seeking suitable investment partners and will formally establish the company after financing"
+    }
+  },
+  "market": {
+    "title": "Market Analysis",
+    "subtitle": "In-depth analysis of Mexico SaaS and ERP market opportunities",
+    "marketSize": {
+      "tam": {
+        "label": "Total Addressable Market",
+        "description": "$8.795B"
+      },
+      "sam": {
+        "label": "Serviceable Addressable Market",
+        "description": "$400-500M"
+      },
+      "som": {
+        "label": "Serviceable Obtainable Market",
+        "description": "$1.28M-15.48M"
+      }
+    },
+    "growthTrend": {
+      "title": "Market Growth Trends (2023-2030)",
+      "saasMarket": "SaaS Market (Billion USD)",
+      "erpMarket": "ERP Market (Billion USD)"
+    },
+    "customerSegments": {
+      "title": "Target Customer Distribution",
+      "segments": {
+        "retailStores": "Retail Stores",
+        "freshMarkets": "Fresh Markets",
+        "restaurants": "Restaurants",
+        "wholesaleStores": "Wholesale Stores",
+        "suppliers": "Suppliers",
+        "others": "Others"
+      },
+      "unit": " stores",
+      "percentage": "percentage"
+    },
+    "painPoints": {
+      "sme": {
+        "category": "SME Pain Points",
+        "points": {
+          "cashOnly": {
+            "issue": "Cash-dominant, digitally disconnected",
+            "impact": "Over 83% of traditional convenience stores don't accept electronic payments"
+          },
+          "highInventoryLoss": {
+            "issue": "High inventory shrinkage",
+            "impact": "Global inventory shrinkage rate has risen to 1.6%"
+          },
+          "manualInventory": {
+            "issue": "Manual inventory with low efficiency and high errors",
+            "impact": "Mainly rely on Excel/paper for inventory management"
+          },
+          "creditIssues": {
+            "issue": "Weak credit profile, difficult to get loans",
+            "impact": "SME loan application failure rate as high as 80%"
+          }
+        }
+      },
+      "wholesale": {
+        "category": "Wholesaler/Supplier Pain Points",
+        "points": {
+          "cashSettlement": {
+            "issue": "Long cash settlement cycles, difficult bad debt control",
+            "impact": "Customers often delay payments for 30-120 days"
+          },
+          "noDataGuidance": {
+            "issue": "No data guidance for ordering",
+            "impact": "Retailers lack planning for restocking, difficult to predict demand fluctuations"
+          },
+          "customerAcquisition": {
+            "issue": "Difficult customer acquisition, loose market relationships",
+            "impact": "Hundreds of retail endpoints without stable contracts"
+          },
+          "digitalGap": {
+            "issue": "Weak digital foundation",
+            "impact": "Mostly offline warehouses, phone, WhatsApp communication"
+          }
+        }
+      }
+    },
+    "insights": {
+      "saasGrowth": {
+        "title": "SaaS Growth Rate",
+        "value": "13.9%",
+        "description": "Compound Annual Growth Rate"
+      },
+      "erpGrowth": {
+        "title": "ERP Growth Rate",
+        "value": "4.3%",
+        "description": "Compound Annual Growth Rate"
+      },
+      "targetConversion": {
+        "title": "Target Conversion Rate",
+        "value": "5-10%",
+        "description": "Expected Market Penetration"
+      }
+    }
+  },
+  "product": {
+    "title": "Product & Service Introduction",
+    "subtitle": "Cloud-based lightweight smart POS SaaS system, integrating AI technology to provide comprehensive digital solutions for Mexican SMEs",
+    "coreFeatures": {
+      "title": "Core Features",
+      "mobileFirst": {
+        "title": "Mobile-First Design",
+        "description": "POS interface optimized for mobile devices, supporting tablet and smartphone operations"
+      },
+      "cloudDeployment": {
+        "title": "Cloud Deployment",
+        "description": "No hardware investment required, ready-to-use cloud SaaS service"
+      },
+      "aiAnalytics": {
+        "title": "AI Smart Analytics",
+        "description": "Machine learning-based inventory alerts and sales forecasting"
+      },
+      "dataSecurity": {
+        "title": "Data Security",
+        "description": "Enterprise-grade encryption, compliant with Mexican data protection regulations"
+      },
+      "multiPayment": {
+        "title": "Multiple Payment Methods",
+        "description": "Support for cash, bank cards, mobile payments and other payment methods"
+      },
+      "realTimeReports": {
+        "title": "Real-time Reports",
+        "description": "Real-time sales data analysis and visualization reports"
+      }
+    },
+    "technicalAdvantages": {
+      "title": "Technical Advantages",
+      "lightweight": {
+        "title": "Lightweight Architecture",
+        "description": "Compared to traditional ERP systems, our solution is lighter and more user-friendly"
+      },
+      "localization": {
+        "title": "Localization Advantage",
+        "description": "Deep adaptation to Mexican local business needs and regulatory requirements"
+      },
+      "integration": {
+        "title": "Integrated Innovation",
+        "description": "Integrates multiple business modules including POS, inventory, finance, and marketing"
+      },
+      "aiDriven": {
+        "title": "AI-Driven",
+        "description": "AI-based intelligent recommendation and predictive analytics capabilities"
+      }
+    },
+    "useCases": {
+      "title": "Use Cases",
+      "retailStore": {
+        "title": "Small Retail Store",
+        "scenario": "Small retail store owner in Mexico City",
+        "description": "Use Zicash mobile POS app to check out customers, automatically record sales and inventory changes. Generate Spanish sales reports and official electronic invoices for tax filing with one click at month-end.",
+        "benefits": [
+          "Automatic inventory management",
+          "One-click tax filing",
+          "Digital transformation"
+        ]
+      },
+      "wholesaler": {
+        "title": "Wholesaler",
+        "scenario": "Central de Abasto wholesaler",
+        "description": "Serving 50-80 retailers, using Zicash to automatically sync orders and shipments, system automatically calculates inventory alerts and recommends restock quantities.",
+        "benefits": [
+          "Smart restocking",
+          "Order management",
+          "Customer credit scoring"
+        ]
+      },
+      "supplier": {
+        "title": "Supplier",
+        "scenario": "Large agricultural wholesale center supplier",
+        "description": "System automatically aggregates downstream merchant orders and sales data, generates intelligent restocking recommendations, supports data-driven supply chain finance services.",
+        "benefits": [
+          "Demand forecasting",
+          "Supply chain finance",
+          "Data insights"
+        ]
+      }
+    },
+    "roadmap": {
+      "title": "Development Roadmap",
+      "year1": {
+        "phase": "Year 1",
+        "title": "Core Function Development",
+        "goals": [
+          "Complete advanced system development",
+          "Launch AI inventory alerts",
+          "Acquire 100 seed users"
+        ]
+      },
+      "year2": {
+        "phase": "Year 2",
+        "title": "Feature Enhancement",
+        "goals": [
+          "100% electronic invoice pass rate",
+          "Build bilingual customer service team",
+          "Acquire 1000 customers"
+        ]
+      },
+      "year3": {
+        "phase": "Year 3",
+        "title": "Business Expansion",
+        "goals": [
+          "Develop supply chain finance",
+          "B2B2C model exploration",
+          "Content community building"
+        ]
+      },
+      "year4": {
+        "phase": "Year 4",
+        "title": "Scale Up",
+        "goals": [
+          "Split business lines",
+          "Capture 5% market share",
+          "80%+ customer retention rate"
+        ]
+      }
+    }
+  },
+  "business": {
+    "title": "Business Model",
+    "subtitle": "Revenue model and competitive advantage analysis",
+    "revenueStreams": {
+      "title": "Four Revenue Models",
+      "detailsLabel": "Details:",
+      "merchantSubscription": {
+        "title": "Merchant Subscription",
+        "description": "Monthly/annual SaaS subscription fees",
+        "timeline": "Starting Year 1",
+        "details": [
+          "Basic: Free",
+          "Starter: $20/month",
+          "Advanced: $40/month",
+          "Premium: $80/month"
+        ]
+      },
+      "aiServices": {
+        "title": "AI Value-added Services",
+        "description": "Advanced AI analytics and prediction services",
+        "timeline": "Launch Year 2",
+        "details": [
+          "Smart inventory alerts",
+          "Sales forecasting",
+          "Customer behavior analysis",
+          "Personalized recommendations"
+        ]
+      },
+      "supplyChainFinance": {
+        "title": "Supply Chain Finance",
+        "description": "Financial service commissions and spreads",
+        "timeline": "Launch Year 3",
+        "details": [
+          "Supplier financing services",
+          "Merchant credit products",
+          "Factoring business",
+          "Risk assessment"
+        ]
+      },
+      "merchantPlatform": {
+        "title": "Merchant Aggregation Platform",
+        "description": "Platform transaction commissions",
+        "timeline": "Year 3-4",
+        "details": [
+          "B2B procurement platform",
+          "Group buying services",
+          "Logistics delivery",
+          "Marketing promotion"
+        ]
+      }
+    },
+    "businessMetrics": {
+      "title": "Key Business Metrics",
+      "arpu": {
+        "metric": "ARPU",
+        "description": "Average revenue per customer per month"
+      },
+      "cac": {
+        "metric": "CAC",
+        "description": "Customer acquisition cost"
+      },
+      "ltv": {
+        "metric": "LTV",
+        "description": "36-month customer lifetime value"
+      },
+      "grossMargin": {
+        "metric": "Gross Margin",
+        "description": "SaaS business gross margin"
+      }
+    },
+    "pricingComparison": {
+      "title": "Pricing Strategy Comparison (USD/month)",
+      "monthlyFee": "Monthly Fee",
+      "product": "Product"
+    },
+    "competitorAnalysis": {
+      "title": "Competitor Analysis",
+      "pricing": "Pricing",
+      "model": "Model",
+      "coreFeatures": "Core Features",
+      "advantages": "Competitive Advantages",
+      "ourProduct": "Our Product",
+      "competitor": "Competitor",
+      "zicash": {
+        "pricing": "Free - $80/month",
+        "features": [
+          "Sales POS",
+          "Inventory management",
+          "Business reports",
+          "AI alerts",
+          "Localization support"
+        ],
+        "advantages": [
+          "30% price advantage",
+          "Asset-light SaaS",
+          "Deep localization",
+          "AI-driven"
+        ],
+        "model": "Asset-light SaaS model"
+      },
+      "upseller": {
+        "pricing": "$27.5 - $2746/year",
+        "features": [
+          "Order management",
+          "Inventory sync",
+          "Logistics integration",
+          "Financial settlement"
+        ],
+        "advantages": [
+          "Freemium model",
+          "Latin America specialist"
+        ],
+        "model": "Freemium model"
+      },
+      "bindErp": {
+        "pricing": "$37 - $90/month",
+        "features": [
+          "Sales management",
+          "Procurement management",
+          "Financial accounting",
+          "Multi-currency"
+        ],
+        "advantages": [
+          "Localization",
+          "SAT certification"
+        ],
+        "model": "SaaS subscription"
+      },
+      "shopifyPos": {
+        "pricing": "$39 - $2300/month",
+        "features": [
+          "Sales POS",
+          "Inventory management",
+          "Payment integration",
+          "Customer management"
+        ],
+        "advantages": [
+          "Global brand",
+          "Complete ecosystem"
+        ],
+        "model": "Subscription + commission + hardware"
+      }
+    },
+    "pricingData": {
+      "zicashBasic": "Zicash Basic",
+      "zicashStarter": "Zicash Starter",
+      "zicashAdvanced": "Zicash Advanced",
+      "zicashPremium": "Zicash Premium",
+      "upsellerBasic": "UpSeller Basic",
+      "bindErpBasic": "Bind ERP Basic",
+      "shopifyBasic": "Shopify Basic"
+    }
+  },
+  "marketing": {
+    "title": "Marketing and Sales Strategy",
+    "subtitle": "Based on the characteristics of the local Mexican market, develop multi-channel and localized marketing strategies to achieve rapid market penetration and user growth",
+    "entryStrategy": {
+      "title": "market entry strategy",
+      "priority": {
+        "high": "HIGH",
+        "medium": "medium priority",
+        "low": "Low priority"
+      },
+      "chineseBusinessArea": {
+        "title": "Chinese Supermarket Cluster Area",
+        "description": "Prioritize entering areas where Chinese merchants are concentrated, utilizing cultural identity and trust foundations"
+      },
+      "mexicanSME": {
+        "title": "Mexican small and micro merchants",
+        "description": "Focus on fresh food supermarkets and retail stores to address their digital pain points"
+      },
+      "verticalPenetration": {
+        "title": "Vertical market penetration",
+        "description": "Starting from specific industries and regions, gradually expanding to a wider market"
+      }
+    },
+    "channelStrategy": {
+      "title": "Channel strategy",
+      "chineseChamber": {
+        "title": "Chinese Chamber of Commerce Cooperation",
+        "description": "Establish cooperative relationships with local Chinese chambers of commerce and promote through trust networks",
+        "tactics": [
+          "商会活动参与",
+          "会员推荐计划",
+          "联合营销活动"
+        ]
+      },
+      "industryEvents": {
+        "title": "Industry activity participation",
+        "description": "Participate in retail, catering and other industry exhibitions and conferences to establish brand awareness",
+        "tactics": [
+          "展会参展",
+          "行业论坛演讲",
+          "案例分享"
+        ]
+      },
+      "onlineMarketing": {
+        "title": "ONLINE MARKETING",
+        "description": "Obtaining online traffic through digital marketing methods such as SEO/SEM",
+        "tactics": [
+          "搜索引擎优化",
+          "付费广告投放",
+          "内容营销"
+        ]
+      },
+      "fieldMarketing": {
+        "title": "Earth Push Combination Fist",
+        "description": "Establish a localized team for precise offline promotion",
+        "tactics": [
+          "门店拜访",
+          "产品演示",
+          "试用推广"
+        ]
+      }
+    },
+    "socialMedia": {
+      "title": "Social media promotion",
+      "whatsapp": {
+        "platform": "WhatsApp Business",
+        "usage": "48% merchant usage rate",
+        "strategy": "Establish B2B community groups to provide replenishment reminders and micro training"
+      },
+      "shortVideo": {
+        "platform": "Instagram Reels / TikTok",
+        "usage": "Frontiers of Social E-commerce",
+        "strategy": "Publish fast-paced case videos to showcase the effectiveness of product usage"
+      },
+      "facebook": {
+        "platform": "Facebook Groups",
+        "usage": "90% of enterprises use it",
+        "strategy": "Establish a merchant communication group to share experiences and best practices"
+      },
+      "professional": {
+        "platform": "LinkedIn / YouTube",
+        "usage": "B2B professional platform",
+        "strategy": "Publish white papers, industry reports, and instructional videos"
+      }
+    },
+    "brandStrategy": {
+      "title": "Brand differentiation strategy",
+      "labels": {
+        "dimension": "Dimension",
+        "current": "Mainstream products",
+        "solution": "Our plan",
+        "advantage": "competitive edge"
+      },
+      "localization": {
+        "dimension": "Local integration",
+        "current": "General tool, SAT template",
+        "solution": "Deep Localization (CXP, Business Association Joint Access)",
+        "advantage": "More in line with local needs"
+      },
+      "supplyChainFinance": {
+        "dimension": "Embedded in supply chain finance",
+        "current": "External loan resources of banks",
+        "solution": "Credit purchase limit is available immediately, with operational data and credit closed loop",
+        "advantage": "One stop financial services"
+      },
+      "customerEducation": {
+        "dimension": "Customer awareness",
+        "current": "Online lecture/system documentation",
+        "solution": "Ground push+WhatsApp video teaching+local pilot farm",
+        "advantage": "More intuitive user education"
+      },
+      "pricing": {
+        "dimension": "Pricing vs cost-effectiveness of features",
+        "current": "Relatively high, in line with the corporate structure of the legal entity",
+        "solution": "Targeting small shops, multi-level discounts for user base, high cost-effectiveness",
+        "advantage": "More suitable for small and micro merchants"
+      }
+    },
+    "customerLifecycle": {
+      "title": "Customer Lifecycle Management",
+      "acquisition": {
+        "stage": "Customer acquisition",
+        "description": "Acquiring potential customers through multi-channel marketing",
+        "metrics": [
+          "获客成本",
+          "转化率",
+          "渠道效果"
+        ]
+      },
+      "activation": {
+        "stage": "activation",
+        "description": "Help new users quickly get started and experience value",
+        "metrics": [
+          "激活率",
+          "首次使用时间",
+          "功能采用率"
+        ]
+      },
+      "retention": {
+        "stage": "keep",
+        "description": "Provide sustained value and maintain user engagement",
+        "metrics": [
+          "月活跃率",
+          "功能使用深度",
+          "客户满意度"
+        ]
+      },
+      "growth": {
+        "stage": "increase",
+        "description": "Drive user upgrades and recommend new customers",
+        "metrics": [
+          "升级率",
+          "推荐率",
+          "NPS得分"
+        ]
+      }
+    }
+  },
+  "operation": {
+    "title": "Operation and Development Plan",
+    "subtitle": "Four year development plan, gradually building a complete commercial ecosystem from infrastructure construction to market leadership",
+    "yearlyPlans": {
+      "year1": {
+        "year": "The first year",
+        "theme": "Infrastructure and Seed Users",
+        "goals": {
+          "productDevelopment": {
+            "category": "product development ",
+            "target": "Complete advanced level system development and fully tackle cash automation",
+            "result": "The error rate has decreased by 90%"
+          },
+          "aiFeatures": {
+            "category": "AI functionality",
+            "target": "Launch AI inventory warning system",
+            "result": "The process of running through from identifying loss rate to warning"
+          },
+          "customerAcquisition": {
+            "category": "customer acquisition",
+            "target": "Vertical targeting of seed customers and initiation of market promotion",
+            "result": "Get the top 100 seed users"
+          }
+        }
+      },
+      "year2": {
+        "year": "second year",
+        "theme": "Functional perfection and scale expansion",
+        "goals": {
+          "localization": {
+            "category": "localization",
+            "target": "Achieve the ultimate in invoice, tax reporting and other functions",
+            "result": "The pass rate of electronic invoices is 100%; The loss rate of fresh produce has decreased from 30% to 18%"
+          },
+          "customerService": {
+            "category": "Customer Service System",
+            "target": "Build a bilingual customer service team to provide 7 * 24-hour online support",
+            "result": "Building an online support team to provide services that far exceed those of competitors in the same industry"
+          },
+          "userGrowth": {
+            "category": "User growth",
+            "target": "Business scale expansion, content community construction",
+            "result": "Get the top 1000 customers and activate the content community feature"
+          }
+        }
+      },
+      "year3": {
+        "year": "The third year",
+        "theme": "Business expansion and ecological construction",
+        "goals": {
+          "supplyChainFinance": {
+            "category": "supply chain finance",
+            "target": "Open up supply chain finance and leverage excellent business data and inventory pledge loans",
+            "result": "Run the supply chain finance process; Binding financial institutions to launch joint loan products"
+          },
+          "b2b2cModel": {
+            "category": "B2B2C model",
+            "target": "B2B2C model attempts to integrate the entire process from merchants to C-end users",
+            "result": "Running B2B2C business model (users place orders online, make appointments, and pick up goods in store)"
+          },
+          "communityOperation": {
+            "category": "Community Operations",
+            "target": "Content community continues to be active",
+            "result": "More than 2 merchant posts per month; Monthly participation rate for group buying is around 35%"
+          }
+        }
+      },
+      "year4": {
+        "year": "The fourth year",
+        "theme": "Market leadership and business separation",
+        "goals": {
+          "businessSeparation": {
+            "category": "Business spin off",
+            "target": "Split business lines",
+            "result": "Separation of supply chain finance business to avoid risks"
+          },
+          "marketShare": {
+            "category": "market share",
+            "target": "Occupying a considerable share of the small merchant checkout market in Mexico",
+            "result": "Occupy over 5% of the market share"
+          },
+          "customerRetention": {
+            "category": "Customer retention",
+            "target": "Renewal rate reaches a new breakthrough",
+            "result": "Customer renewal rate of over 80%"
+          }
+        }
+      },
+      "expectedResult": "Expected results:"
+    },
+    "businessLines": {
+      "title": "Four major business line planning",
+      "status": {
+        "active": "in progress",
+        "development": "developing",
+        "planning": "Planning in progress"
+      },
+      "labels": {
+        "timeline": "Timeline:",
+        "revenue": "Income model:"
+      },
+      "saasSystem": {
+        "name": "SaaS cash register system",
+        "description": "Core intelligent cashier and ERP functions",
+        "timeline": "Launched in the first year",
+        "revenue": "subscription fee"
+      },
+      "aiServices": {
+        "name": "AI value-added services",
+        "description": "Intelligent analysis, prediction, and recommendation services",
+        "timeline": "Complete in the second year",
+        "revenue": "SERVICE FEE"
+      },
+      "supplyChainFinance": {
+        "name": "supply chain finance",
+        "description": "Data based financial services",
+        "timeline": "Launched in the third year",
+        "revenue": "Commission commission commission"
+      },
+      "merchantPlatform": {
+        "name": "Merchant aggregation platform",
+        "description": "B2B2C e-commerce and community platforms",
+        "timeline": "Year 3-4",
+        "revenue": "Platform commission"
+      }
+    },
+    "keyMetrics": {
+      "title": "Key indicator prediction",
+      "tableHeaders": {
+        "metric": "index",
+        "year1": "year 1",
+        "year2": "year 2",
+        "year3": "Year 3",
+        "year4": "Year 4"
+      },
+      "customerCount": {
+        "metric": "Number of Customers",
+        "unit": "family"
+      },
+      "monthlyRevenue": {
+        "metric": "monthly income"
+      },
+      "marketShare": {
+        "metric": "market share"
+      },
+      "teamSize": {
+        "metric": "team size"
+      }
+    },
+    "milestones": {
+      "title": "Key milestones",
+      "monthUnit": "Month",
+      "items": {
+        "seedFunding": "Complete seed round financing",
+        "mvpLaunch": "Product MVP launched",
+        "firstCustomers": "Get the top 10 paying customers",
+        "hundredCustomers": "Achieve 100 customer milestones",
+        "seriesA": "Initiate Series A financing",
+        "breakEven": "Realize breakeven",
+        "supplyChainFinance": "Launch supply chain finance services",
+        "exit": "Consider IPO or M&A exit"
+      }
+    }
+  },
+  "team": {
+    "title": "Team Introduction",
+    "subtitle": "Experienced entrepreneurial team focused on technological innovation and business growth",
+    "coreTeamTitle": "Core team Members",
+    "workExperienceTitle": "Work experience and achievements",
+    "organizationPlanTitle": "Team building plan",
+    "contactTitle": "Contact Us",
+    "coreSkillsLabel": "Core Skills:",
+    "personUnit": "people",
+    "members": {
+      "tangzhiyuan": {
+        "name": "Tang Zhiyuan",
+        "role": "Founder and CEO",
+        "title": "Expert in Technology Strategy and Cross border Architecture",
+        "experience": [
+          "曾任黑鲨团队高级技术经理",
+          "负责搭建底层框架，支撑全球百万设备稳定运行",
+          "系统并发能力提升150%",
+          "跨境电商创业团队技术负责人/全栈工程师",
+          "主导电商底层框架0-1搭建并迭代"
+        ],
+        "skills": [
+          "技术架构",
+          "团队管理",
+          "跨境业务",
+          "系统优化"
+        ]
+      },
+      "sunbowen": {
+        "name": "Sun Bowen",
+        "role": "Co founder and Product Manager",
+        "title": "Expert in Commercial Products and Scale Growth",
+        "experience": [
+          "打造月流水1.5亿级别互联网平台",
+          "上线90天实现盈亏平衡",
+          "主导多形态产品0-1搭建与公司产品体系构建",
+          "多次产品矩阵搭建→核心系统设计与商业模式跑通",
+          "独立完成多个央企、国企的ERP系统建设"
+        ],
+        "skills": [
+          "产品设计",
+          "商业模式",
+          "ERP系统",
+          "项目管理"
+        ]
+      }
+    },
+    "companyValues": {
+      "mission": {
+        "title": "mission",
+        "description": "Becoming the intelligent hub of the Latin American business ecosystem, igniting growth engines with every transaction"
+      },
+      "vision": {
+        "title": "Vision",
+        "description": "By utilizing highly localized digital tools, Mexican small and medium-sized merchants can access the global trade network with zero barriers to entry"
+      },
+      "values": {
+        "title": "values",
+        "description": "Putting customers at the center, creating value through technology, and making business simpler"
+      }
+    },
+    "organizationPlan": {
+      "developmentTeam": {
+        "role": "the development team",
+        "count": 3,
+        "description": "Responsible for product technology development and system architecture",
+        "skills": [
+          "React/Node.js",
+          "AI/ML",
+          "云架构",
+          "移动开发"
+        ]
+      },
+      "productManager": {
+        "role": "Product Manager",
+        "count": 1,
+        "description": "Responsible for product planning and user experience design",
+        "skills": [
+          "产品设计",
+          "用户研究",
+          "数据分析",
+          "项目管理"
+        ]
+      },
+      "mexicoConsultant": {
+        "role": "Mexican consultant",
+        "count": 1,
+        "description": "Responsible for local chemical regulations and market expansion",
+        "skills": [
+          "本地法规",
+          "商务拓展",
+          "文化适配",
+          "政府关系"
+        ]
+      },
+      "financeOutsourcing": {
+        "role": "Financial Outsourcing",
+        "count": 1,
+        "description": "Entrust a professional accounting firm to handle financial affairs",
+        "skills": [
+          "财务管理",
+          "税务筹划",
+          "合规审计",
+          "成本控制"
+        ]
+      }
+    },
+    "contact": {
+      "founder": "Tang Zhiyuan - Founder",
+      "email": "Contact email to be supplemented",
+      "project": "Zicash SaaS Project"
+    }
+  },
+  "financial": {
+    "title": "financial forecast",
+    "subtitle": "4-Year Development Plan and Investment Return Analysis",
+    "keyMetrics": {
+      "fundingNeed": {
+        "title": "Financing needs",
+        "value": "$500000",
+        "description": "Seed round financing"
+      },
+      "expectedIRR": {
+        "title": "Expected IRR",
+        "value": "73%",
+        "description": "annualized return"
+      },
+      "fourYearCustomers": {
+        "title": "Number of customers in 4 years",
+        "value": "20,000",
+        "description": "Paying Client"
+      },
+      "investmentReturn": {
+        "title": "return on investment",
+        "value": "7.8 times",
+        "description": "Neutral Expectations"
+      }
+    },
+    "revenueGrowthTitle": "Revenue growth forecast",
+    "fundingAllocationTitle": "Allocation of fund usage",
+    "returnScenariosTitle": "Analysis of Investment Return Scenarios",
+    "developmentTimelineTitle": "4-Year Development Timeline",
+    "targetCustomersLabel": "Number of target customers",
+    "expectedRevenueLabel": "expected income",
+    "chartLabels": {
+      "revenue": "annual income",
+      "customers": "Number of Customers",
+      "revenueMillions": "Revenue (in millions of US dollars)",
+      "amount": "amount of money",
+      "returnMultiple": "Investment return multiple",
+      "annualIRR": "Annual IRR%"
+    },
+    "developmentPlan": {
+      "year1": {
+        "year": "The first year",
+        "goals": [
+          "完成高级系统开发",
+          "错账率下降90%",
+          "获取100个种子用户"
+        ]
+      },
+      "year2": {
+        "year": "second year",
+        "goals": [
+          "发票报税功能极致化",
+          "生鲜损耗率降至18%",
+          "获取1000个客户"
+        ]
+      },
+      "year3": {
+        "year": "The third year",
+        "goals": [
+          "开辟供应链金融",
+          "利率控制到15%",
+          "B2B2C模式跑通"
+        ]
+      },
+      "year4": {
+        "year": "The fourth year",
+        "goals": [
+          "占据5%市场份额",
+          "客户续费率80%",
+          "业务线拆分"
+        ]
+      }
+    },
+    "fundingAllocation": {
+      "techRD": "Technical research and development",
+      "marketing": "Market promotion",
+      "teamBuilding": "team building",
+      "localization": "Local chemical regulations",
+      "riskReserve": "risk reserve"
+    },
+    "returnScenarios": {
+      "conservative": "conservative",
+      "neutral": "neutral",
+      "optimistic": "optimistic"
+    }
+  },
+  "risk": {
+    "title": "Risk analysis and exit mechanism",
+    "subtitle": "Fully identify project risks, develop corresponding mitigation measures, and plan diversified investment exit strategies",
+    "exitStrategiesTitle": "exit strategy",
+    "investmentReturnsTitle": "Investment return calculation",
+    "mitigationLabel": "Mitigation measures:",
+    "impactLabel": "Degree of impact",
+    "probabilityLabel": "Probability of occurrence",
+    "triggerConditionsLabel": "Trigger condition:",
+    "exitStructureLabel": "Exit structure:",
+    "expectedReturnsLabel": "Expected return:",
+    "caseReferenceLabel": "Case reference:",
+    "basicAssumptionsLabel": "Basic assumption:",
+    "basicAssumptionsText": "Seed round valuation: $2.5M, investment of $0.5M, holding 20%. Based on SaaS industry standard valuation multiples and expected growth in the Mexican market.",
+    "riskLevels": {
+      "high": "high risk",
+      "mediumHigh": "Medium to high risk",
+      "medium": "Medium risk",
+      "low": "Low risk"
+    },
+    "impactLevels": {
+      "high": "tall",
+      "medium": "centre",
+      "low": "low"
+    },
+    "probabilityLevels": {
+      "high": "tall",
+      "medium": "centre",
+      "low": "low"
+    },
+    "tableHeaders": {
+      "scenario": "Forecast situation",
+      "arr4year": "ARR in 4 years",
+      "multiple": "Valuation multiplier",
+      "valuation": "Corporate Valuation",
+      "shareholderValue": "20% equity value",
+      "returnMultiple": "Investment return multiple",
+      "annualIRR": "Annualized IRR"
+    },
+    "riskCategories": {
+      "marketRisk": {
+        "category": "market risk",
+        "risks": {
+          "lowSaasPenetration": {
+            "risk": "SaaS has a low penetration rate among small and medium-sized enterprises in Mexico",
+            "mitigation": "Lock in the vertical track (cashier/catering/small supermarket) and form an upgrade path from \"free payment+AI suggestion\" to advanced alternative solutions"
+          },
+          "intenseCompetition": {
+            "risk": "The competition within the same category is quite fierce",
+            "mitigation": "Form sales cooperation with existing local ERP/hardware manufacturers (channel+technology complementarity)"
+          }
+        }
+      },
+      "operationalRisk": {
+        "category": "Operational risk",
+        "risks": {
+          "taxCompliance": {
+            "risk": "The Mexican tax bureau enforces electronic invoice standards, with annual fines exceeding $20000 for violations",
+            "mitigation": "Pre installed tax templates, localized data architecture, quarterly updates of audit modules by local tax consultants in Mexico"
+          },
+          "dataLocalization": {
+            "risk": "Require enterprise data to be stored locally in Mexico",
+            "mitigation": "Establish a local data center in Mexico to ensure data compliance"
+          }
+        }
+      },
+      "supplierFinancialRisk": {
+        "category": "Suppliers and Financial Risks",
+        "risks": {
+          "loanRejection": {
+            "risk": "The rejection rate of supplier/merchant loan applications is as high as 80% (lack of information/collateral)",
+            "mitigation": "The platform combines SCF (Supply Chain Financing) and early warning models to establish a supplier credit scoring system using e-invoicing data"
+          },
+          "paymentDelays": {
+            "risk": "Payment delays and fraud risks are common, affecting cash flow",
+            "mitigation": "Set up a fair dispute window and introduce digital identities (RFC, electronic invoice matching)"
+          }
+        }
+      },
+      "technicalRisk": {
+        "category": "Technical implementation risks",
+        "risks": {
+          "fakeAI": {
+            "risk": "'Fake intelligence' algorithm recommendations can mislead users and increase return costs",
+            "mitigation": "Make the recommendation tag system transparent, open to user input/active updates, and allow users to display the AI logic source throughout the entire process"
+          },
+          "dataPrivacy": {
+            "risk": "Regarding important customer data, Mexico's Federal Personal Data Protection Act requires strict compliance requirements",
+            "mitigation": "Advance filing of data privacy policies and development of Consent Protocol that complies with local laws"
+          }
+        }
+      },
+      "channelMonopoly": {
+        "category": "Monopoly of cross-border player channels",
+        "risks": {
+          "hardwareBundling": {
+            "risk": "Shangmi accounts for 25% of the POS market share and is forced to bundle hardware",
+            "mitigation": "Focusing on zero hardware cost, launching a free basic version: Giant Device Compatibility Package, harvesting giant hardware users"
+          }
+        }
+      }
+    },
+    "exitStrategies": {
+      "strategicAcquisition": {
+        "strategy": "Strategic Acquisition/Merger (M&A)",
+        "timeline": "3-5 years",
+        "conditions": "Achieving collaborative scale; Reaching the monthly ARR threshold; Establish business linkage with industry giants",
+        "structure": "Acquiring all/most of the equity by the acquiring party in cash or equity",
+        "returns": "Multiple exit (common SaaS EV/ARR=5-7 x)",
+        "examples": "Paystand acquires Yaydoo, Visa acquires Brazilian payment SaaS Pismo"
+      },
+      "structuredExit": {
+        "strategy": "Structured Exit",
+        "timeline": "4-5 years",
+        "conditions": "ARR reaches platform level stability; Redemption milestones defined in financing contracts",
+        "structure": "Investors have the right to redeem their equity in accordance with the agreed upon ratio, based on mechanisms such as ARR repurchase and premium discount",
+        "returns": "The average 3 x return period is 4.4 years, with an annualized IRR of approximately 40-60%",
+        "examples": "The \"Flexible VC\" model is widely used in SaaS enterprises"
+      },
+      "ipo": {
+        "strategy": "IPO/Listed",
+        "timeline": "5-7 years",
+        "conditions": "ARR > $200M； Revenue coverage across multiple countries; Preparing to disclose financial and regulatory information",
+        "structure": "Publicly issue stocks through OTC in the United States or MBC/IPC sector in Mexico",
+        "returns": "The public offering valuation is ARR × 5-10 ×; Can gradually release shares for early investors",
+        "examples": "Rappi rumored to be planning a listing in Latin America"
+      },
+      "secondaryMarket": {
+        "strategy": "Secondary equity market/management buyback",
+        "timeline": "3-4 years",
+        "conditions": "The company has not been publicly listed but its commercial value has increased; Founder or senior management with financial structure capability",
+        "structure": "Investors can sell their shares to internal teams or secondary institutions",
+        "returns": "Provide partial liquidity; Valuation is determined based on internal negotiation mechanisms",
+        "examples": "Partial local VC repurchases original investor shares in the early stages of Latin America"
+      }
+    },
+    "investmentReturns": {
+      "conservative": {
+        "scenario": "conservative"
+      },
+      "neutral": {
+        "scenario": "neutral"
+      },
+      "optimistic": {
+        "scenario": "optimistic"
+      }
+    }
+  },
+  "appendix": {
+    "title": "appendix",
+    "subtitle": "Supporting materials, data sources, partner information, and related documents",
+    "dataSourcesTitle": "Data sources and reference materials",
+    "chartsTitle": "Charts and Data Visualization",
+    "partnershipsTitle": "Partners and Letter of Intent",
+    "contactTitle": "contact information",
+    "contactNote": "If you need to obtain a complete financial model, technical documentation, or arrange a product demonstration, please contact our team",
+    "statusLabels": {
+      "completed": "Completed",
+      "inProgress": "in progress",
+      "developing": "developing",
+      "negotiating": "In negotiations",
+      "planning": "Planning in progress",
+      "pending": "To be established",
+      "applying": "applying",
+      "evaluating": "Under evaluation",
+      "confirmed": "Confirmed"
+    },
+    "documents": {
+      "legal": {
+        "category": "legal document",
+        "businessLicense": {
+          "name": "business license",
+          "status": "To be established",
+          "description": "Provided after the establishment of the company entity"
+        },
+        "intellectualProperty": {
+          "name": "Intellectual Property Certificate",
+          "status": "applying",
+          "description": "Trademark and Patent Application Materials"
+        },
+        "compliance": {
+          "name": "Compliance certificate",
+          "status": "Planning in progress",
+          "description": "Local compliance certification in Mexico"
+        }
+      },
+      "financial": {
+        "category": "Financial documents",
+        "forecastModel": {
+          "name": "Financial forecasting model",
+          "status": "Completed",
+          "description": "Detailed 4-year financial forecast table"
+        },
+        "fundingPlan": {
+          "name": "Fund utilization plan",
+          "status": "Completed",
+          "description": "Details of Fund Allocation for $500000"
+        },
+        "returnAnalysis": {
+          "name": "Investment return analysis",
+          "status": "Completed",
+          "description": "Return calculation under multiple scenarios"
+        }
+      },
+      "market": {
+        "category": "marketing research",
+        "marketReport": {
+          "name": "Mexican SaaS Market Report",
+          "status": "Completed",
+          "description": "Based on authoritative data sources such as Statista"
+        },
+        "competitorAnalysis": {
+          "name": "Competitor analysis",
+          "status": "Completed",
+          "description": "Detailed comparison of major competitors"
+        },
+        "customerResearch": {
+          "name": "Customer Research Report",
+          "status": "in progress",
+          "description": "Research on target customer needs and pain points"
+        }
+      },
+      "technical": {
+        "category": "Technical documentation",
+        "architecture": {
+          "name": "Technical architecture diagram",
+          "status": "Completed",
+          "description": "Overall system architecture design"
+        },
+        "prototype": {
+          "name": "Product prototype",
+          "status": "developing",
+          "description": "MVP Version Product Demonstration"
+        },
+        "apiDocs": {
+          "name": "API documentation",
+          "status": "Planning in progress",
+          "description": "Third party integration interface document"
+        }
+      }
+    },
+    "references": {
+      "digitalPayments": {
+        "title": "Why don't more Mexican small businesses take digital payments?",
+        "source": "IUPana",
+        "description": "Analysis of the adoption of digital payments by small businesses in Mexico",
+        "category": "marketing research"
+      },
+      "posAdoption": {
+        "title": "Assessing adoption of point-of-sale technology in corner stores in Mexico",
+        "source": "Poverty Action",
+        "description": "Evaluation of POS Technology Adoption in Mexican Convenience Stores",
+        "category": "Technical application"
+      },
+      "retailTheft": {
+        "title": "Retail theft surges in Mexico, costing billions annually",
+        "source": "Mexico Business News",
+        "description": "Analysis of Retail Theft Issues and Costs in Mexico",
+        "category": "Industry pain points"
+      },
+      "supplyChainFinance": {
+        "title": "Supply chain financing programs help build relationships",
+        "source": "Mexico Business News",
+        "description": "Application of Supply Chain Finance Projects in Mexico",
+        "category": "financial service"
+      },
+      "convenienceStores": {
+        "title": "Mexican convenience stores income drops 70% in five years",
+        "source": "Mexico Business News",
+        "description": "Analysis of the declining trend of revenue in Mexican convenience stores",
+        "category": "market environment"
+      }
+    },
+    "charts": {
+      "saasGrowth": {
+        "title": "The SaaS market in Mexico is growing in size",
+        "description": "Market size forecast from 2023 to 2030",
+        "type": "Trend Chart",
+        "data": "8.795 billion US dollars → 19.99 billion US dollars"
+      },
+      "customerDistribution": {
+        "title": "Target customer distribution",
+        "description": "Customer Profile Classified by Industry and Scale",
+        "type": "pie chart",
+        "data": "Retail sales of 400000 to 1.2 million, catering of 100000"
+      },
+      "pricingComparison": {
+        "title": "Competitor pricing comparison",
+        "description": "Comparison of main competitive product prices",
+        "type": "bar chart",
+        "data": "We are 30% cheaper than our competitors+"
+      },
+      "financialForecast": {
+        "title": "Financial forecasting model",
+        "description": "4-Year Revenue, Cost, and Profit Forecast",
+        "type": "Combination diagram",
+        "data": "Expected ARR to reach 5M in the fourth year"
+      }
+    },
+    "partnerships": {
+      "chineseChamber": {
+        "name": "Mexican Chinese Chamber of Commerce",
+        "type": "strategic cooperation",
+        "status": "In negotiations",
+        "description": "Promote products through the Chamber of Commerce network and establish a foundation of trust"
+      },
+      "taxAdvisor": {
+        "name": "Local tax advisor",
+        "type": "professional services",
+        "status": "Confirmed",
+        "description": "Ensure that the product complies with Mexican tax regulations"
+      },
+      "cloudProvider": {
+        "name": "Cloud Service Provider",
+        "type": "technical cooperation",
+        "status": "Under evaluation",
+        "description": "Local data centers and cloud services in Mexico"
+      },
+      "paymentProvider": {
+        "name": "Payment service provider",
+        "type": "business cooperation",
+        "status": "Planning in progress",
+        "description": "Integrate local mainstream payment methods"
+      }
+    },
+    "founders": {
+      "tangzhiyuan": {
+        "name": "Tang Zhiyuan",
+        "role": "Founder and CEO",
+        "title": "Expert in Technology Strategy and Cross border Architecture"
+      },
+      "sunbowen": {
+        "name": "Sun Bowen",
+        "role": "Co founder and Product Manager",
+        "title": "Expert in Commercial Products and Scale Growth"
+      }
+    }
+  }
+}

@@ -1,0 +1,1496 @@
+{
+  "common": {
+    "currency": "$",
+    "continue": "Continuar",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "close": "Cerrar",
+    "submit": "Enviar",
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito"
+  },
+  "app": {
+    "navigating": "Navegando...",
+    "progress": {
+      "page": "Página"
+    },
+    "hints": {
+      "title": "Métodos de navegación",
+      "keyboard": "Teclado",
+      "touch": "Táctil",
+      "space": "Espacio",
+      "swipeRight": "Desliza a la derecha →",
+      "swipeLeft": "← Desliza a la izquierda"
+    },
+    "backToTop": "Volver arriba"
+  },
+  "navigation": {
+    "cover": "Portada",
+    "summary": "Resumen del Proyecto",
+    "company": "Introducción de la Empresa",
+    "market": "Análisis de Mercado",
+    "product": "Producto y Servicio",
+    "business": "Modelo de Negocio",
+    "marketing": "Estrategia de Marketing",
+    "operation": "Plan de Operaciones",
+    "team": "Introducción del Equipo",
+    "financial": "Proyección Financiera",
+    "risk": "Análisis de Riesgos",
+    "appendix": "Apéndice",
+    "investmentPlan": "Plan de Inversión"
+  },
+  "cover": {
+    "title": "Zicash",
+    "subtitle": "Plataforma SaaS de POS Inteligente para México",
+    "description": "Sistema POS de nueva generación impulsado por IA diseñado para PyMEs mexicanas",
+    "highlights": {
+      "funding": {
+        "title": "$500K",
+        "subtitle": "Financiamiento Requerido"
+      },
+      "market": {
+        "title": "Mercado Mexicano",
+        "subtitle": "$8.795B Tamaño del Mercado SaaS"
+      },
+      "returns": {
+        "title": "32x Retornos",
+        "subtitle": "ROI Esperado a 4 Años"
+      },
+      "technology": {
+        "title": "Impulsado por IA",
+        "subtitle": "POS SaaS Inteligente"
+      }
+    },
+    "companyInfo": {
+      "date": "Fecha",
+      "dateValue": "3 de Agosto, 2025",
+      "contact": "Contacto",
+      "contactValue": "Tang Zhiyuan - Fundador",
+      "confidential": "Confidencialidad",
+      "confidentialValue": "Solo Inversores"
+    },
+    "disclaimer": "Este plan de inversión es confidencial y está destinado únicamente a inversores designados. La distribución sin permiso por escrito está prohibida.",
+    "startExploring": "Comenzar a Explorar Detalles del Proyecto",
+    "continueReading": "Continuar Leyendo Detalles del Proyecto"
+  },
+  "auth": {
+    "title": "Verificación de Acceso",
+    "subtitle": "Por favor ingrese la contraseña de acceso para ver los detalles del plan de inversión",
+    "passwordLabel": "Contraseña de Acceso",
+    "passwordPlaceholder": "Ingrese la contraseña de acceso",
+    "showPassword": "Mostrar Contraseña",
+    "hidePassword": "Ocultar Contraseña",
+    "verify": "Verificar Acceso",
+    "verifying": "Verificando...",
+    "wrongPassword": "Contraseña incorrecta, {{attempts}} intentos restantes",
+    "tooManyAttempts": "Demasiados intentos, por favor intente más tarde",
+    "contactAdmin": "Demasiados intentos, por favor contacte al administrador",
+    "securityNote": "Verificación de contraseña requerida para proteger la confidencialidad comercial",
+    "attemptsInfo": "Intentos {{attempts}} / {{max}}",
+    "protectedInfo": "Este documento está protegido por contraseña y es solo para personal autorizado"
+  },
+  "summary": {
+    "title": "Resumen del Proyecto",
+    "pageSubtitle": "Plataforma SaaS de POS ligera para México: resuelve problemas de precisión de inventario, baja digitalización de las PyMEs y eficiencia de gestión limitada. Proporciona soporte de decisión para proveedores nacionales y microcomerciantes mediante un sistema POS inteligente impulsado por IA que permite la transformación digital y la optimización de la cadena de suministro.",
+    "keyMetrics": {
+      "funding": {
+        "title": "Financiamiento Requerido",
+        "value": "$500K",
+        "subtitle": "Ronda Semilla"
+      },
+      "marketSize": {
+        "title": "Tamaño del Mercado",
+        "value": "$8.795B",
+        "subtitle": "Tamaño del Mercado SaaS"
+      },
+      "targetCustomers": {
+        "title": "Clientes Objetivo",
+        "value": "400K-1.2M",
+        "subtitle": "Minoristas Mexicanos"
+      },
+      "expectedReturns": {
+        "title": "Retornos Esperados",
+        "value": "32x",
+        "subtitle": "ROI a 4 Años"
+      },
+      "growthRate": {
+        "title": "Tasa de Crecimiento",
+        "value": "13.9%",
+        "subtitle": "CAGR del Mercado SaaS"
+      },
+      "marketShare": {
+        "title": "Participación de Mercado",
+        "value": "0.5%",
+        "subtitle": "Participación de Mercado Objetivo"
+      }
+    },
+    "overview": {
+      "title": "Resumen del Proyecto",
+      "description": "Zicash es una plataforma SaaS de POS inteligente diseñada para PyMEs mexicanas, aprovechando la tecnología IA y servicios localizados para ayudar a los comerciantes a mejorar la eficiencia operativa y reducir costos."
+    },
+    "problemSolution": {
+      "title": "Problema y Solución",
+      "problem": "Las PyMEs mexicanas enfrentan desafíos con sistemas POS obsoletos, gestión de inventario caótica y datos financieros opacos",
+      "solution": "Proporcionar soluciones POS inteligentes integradas que combinan funciones de pago, inventario, finanzas y marketing"
+    },
+    "businessModel": {
+      "title": "Modelo de Negocio",
+      "description": "Suscripción SaaS + comisión por transacción + servicios de valor agregado, estructura de ingresos diversificada asegura crecimiento sostenible"
+    },
+    "competitiveAdvantage": {
+      "title": "Ventaja Competitiva",
+      "advantages": [
+        "Diseño de localización profunda",
+        "Análisis inteligente con IA",
+        "Solución integrada",
+        "Estrategia de precios flexible"
+      ]
+    },
+    "valuePropositions": [
+      {
+        "title": "Mejor Valor",
+        "description": "Al menos un 30% más económico que productos similares"
+      },
+      {
+        "title": "Despliegue Fácil",
+        "description": "Sin hardware; dependientes analfabetos pueden aprender en 3-5 minutos"
+      },
+      {
+        "title": "Seguro y Confiable",
+        "description": "Los datos se cifran de forma segura en la nube con divulgación por niveles"
+      },
+      {
+        "title": "Impulsado por IA",
+        "description": "Análisis de mercado con IA y alertas inteligentes de inventario"
+      }
+    ],
+    "valuePropositionsTitle": "Propuesta de Valor Central",
+    "businessModels": [
+      {
+        "name": "Suscripción de Comerciantes",
+        "description": "Tarifa de suscripción SaaS"
+      },
+      {
+        "name": "Servicio de Valor Añadido IA",
+        "description": "Servicio de análisis inteligente"
+      },
+      {
+        "name": "Finanzas de la Cadena de Suministro",
+        "description": "Comisión de servicios financieros"
+      },
+      {
+        "name": "Plataforma de Agregación de Comerciantes",
+        "description": "Comisión por transacciones de la plataforma"
+      }
+    ],
+    "businessModelsTitle": "Modelo de Ingresos",
+    "marketOpportunity": {
+      "title": "Oportunidad de Mercado",
+      "marketSize": {
+        "title": "Tamaño de Mercado",
+        "saas": "SaaS: $8.795B",
+        "erp": "ERP: $511M"
+      },
+      "growthRate": {
+        "title": "Tasa de Crecimiento",
+        "saas": "SaaS: 13.9%",
+        "erp": "ERP: 4.3%"
+      },
+      "forecast": {
+        "title": "Pronóstico 2030",
+        "saas": "SaaS: $19.99B",
+        "erp": "ERP: $1.236B"
+      }
+    }
+  },
+  "company": {
+    "title": "Introducción de la Empresa",
+    "subtitle": "Equipo fundador de expertos en tecnología y negocios dedicado a ofrecer soluciones digitales innovadoras para el mercado latinoamericano",
+    "founders": {
+      "title": "Equipo Fundador Principal",
+      "tangzhiyuan": {
+        "name": "Tang Zhiyuan",
+        "role": "Fundador y CEO",
+        "title": "Experto en Estrategia Tecnológica y Arquitectura Transfronteriza",
+        "description": "Ex Gerente Técnico Senior en Black Shark, responsable de construir marcos subyacentes que soportan millones de dispositivos globalmente, mejorando la concurrencia del sistema en 150%"
+      },
+      "sunbowen": {
+        "name": "Sun Bowen",
+        "role": "Co-fundador y Gerente de Producto",
+        "title": "Experto en Producto Comercial y Crecimiento a Escala",
+        "description": "Construyó plataforma de internet con GMV mensual de 150M, logró equilibrio en 90 días. Lideró múltiples construcciones de productos 0-1 y construcción del sistema de productos de la empresa"
+      }
+    },
+    "values": {
+      "mission": {
+        "title": "Misión",
+        "description": "Convertirse en el centro inteligente del ecosistema empresarial latinoamericano, haciendo que cada transacción encienda motores de crecimiento"
+      },
+      "vision": {
+        "title": "Visión",
+        "description": "A través de herramientas digitales extremadamente localizadas, permitir que las PyMEs mexicanas accedan a redes comerciales globales sin barreras"
+      },
+      "values": {
+        "title": "Valores",
+        "description": "Impulsado por la innovación, Cliente primero, Empoderado por datos, Cooperación ganar-ganar"
+      }
+    },
+    "achievements": {
+      "title": "Logros del Equipo",
+      "devices": {
+        "metric": "Millón+",
+        "description": "Experiencia en operación estable de dispositivos"
+      },
+      "revenue": {
+        "metric": "150M",
+        "description": "Plataforma GMV mensual construida"
+      },
+      "profitability": {
+        "metric": "90 días",
+        "description": "Logró equilibrio"
+      },
+      "experience": {
+        "metric": "Múltiples",
+        "description": "Experiencia en servicios empresariales reconocidos"
+      }
+    },
+    "status": {
+      "title": "Estado de la Empresa",
+      "companyName": "Nombre de la empresa: aún no establecido",
+      "description": "Estamos buscando socios de inversión adecuados y estableceremos formalmente la empresa después de la financiación"
+    }
+  },
+  "market": {
+    "title": "Análisis de mercado",
+    "subtitle": "Análisis en profundidad de las oportunidades de mercado de SaaS y ERP en México",
+    "marketSize": {
+      "tam": {
+        "label": "Capacidad total del mercado",
+        "description": "8.795 millones de dólares"
+      },
+      "sam": {
+        "label": "Mercado servible",
+        "description": "Entre 400 y 500 millones de dólares"
+      },
+      "som": {
+        "label": "Acceso al mercado",
+        "description": "Entre 1,28 y 15,48 millones de dólares"
+      }
+    },
+    "growthTrend": {
+      "title": "Tendencia de crecimiento del mercado (2023 - 2030)",
+      "saasMarket": "Mercado SaaS (100 millones de dólares)",
+      "erpMarket": "Mercado ERP (100 millones de dólares)"
+    },
+    "customerSegments": {
+      "title": "Distribución de clientes objetivo",
+      "segments": {
+        "retailStores": "Pequeñas tiendas minoristas",
+        "freshMarkets": "Supermercados frescos",
+        "restaurants": "Restaurantes",
+        "wholesaleStores": "Tiendas mayoristas",
+        "suppliers": "Proveedores",
+        "others": "Otros"
+      },
+      "unit": "Casa",
+      "percentage": "Proporción"
+    },
+    "painPoints": {
+      "sme": {
+        "category": "Puntos dolorosos para pequeños y microcomerciantes",
+        "points": {
+          "cashOnly": {
+            "issue": "El efectivo es el principal, las cifras están desconectadas",
+            "impact": "Más del 83% de las tiendas de conveniencia tradicionales no reciben pagos electrónicos"
+          },
+          "highInventoryLoss": {
+            "issue": "Alta pérdida de inventario",
+            "impact": "La tasa de pérdida de inventario ha aumentado al 1,6% en todo el mundo."
+          },
+          "manualInventory": {
+            "issue": "Inventario manual, baja eficiencia, errores y fugas altas",
+            "impact": "Depende principalmente de Microsoft / papel de pluma para gestionar el inventario"
+          },
+          "creditIssues": {
+            "issue": "Crédito débil y préstamos difíciles",
+            "impact": "La tasa de fracaso de las solicitudes de préstamos para pequeñas y microempresas es tan alta como 80%"
+          }
+        }
+      },
+      "wholesale": {
+        "category": "Puntos dolorosos para mayoristas / proveedores",
+        "points": {
+          "cashSettlement": {
+            "issue": "Ciclo de liquidación en efectivo largo y deudas incobrables difíciles de controlar",
+            "impact": "Los clientes a menudo retrasan el pago a 30 - 120 días"
+          },
+          "noDataGuidance": {
+            "issue": "Pedidos sin orientación de datos",
+            "impact": "Plan de reposición y escasez de minoristas, difícil de predecir la volatilidad de la demanda"
+          },
+          "customerAcquisition": {
+            "issue": "Dificultades para obtener clientes y relaciones de mercado laxas",
+            "impact": "Cientos de contratos inestables en el lado minorista"
+          },
+          "digitalGap": {
+            "issue": "La base digital es débil",
+            "impact": "La mayoría de ellos son almacenes fuera de línea, llamadas telefónicas, comunicación WhatsApp"
+          }
+        }
+      }
+    },
+    "insights": {
+      "saasGrowth": {
+        "title": "Tasa de crecimiento de SaaS",
+        "value": "13,9%",
+        "description": "Tasa de crecimiento anual compuesta"
+      },
+      "erpGrowth": {
+        "title": "Tasa de crecimiento de ERP",
+        "value": "4,3%",
+        "description": "Tasa de crecimiento anual compuesta"
+      },
+      "targetConversion": {
+        "title": "Tasa de conversión objetivo",
+        "value": "5 - 10%",
+        "description": "Penetración esperada en el mercado"
+      }
+    }
+  },
+  "product": {
+    "title": "Introducción de productos y servicios",
+    "subtitle": "El sistema SaaS de caja registradora inteligente ligera basado en la nube, que integra tecnología de ia, ofrece soluciones digitales integrales para pequeños y medianos comerciantes mexicanos",
+    "coreFeatures": {
+      "title": "Funciones básicas",
+      "mobileFirst": {
+        "title": "Diseño de prioridad móvil",
+        "description": "Interfaz de caja registradora optimizada para dispositivos móviles, soporte para operaciones de tabletas y teléfonos móviles"
+      },
+      "cloudDeployment": {
+        "title": "Despliegue en la nube",
+        "description": "Servicios SaaS en la nube abiertos y listos para usar sin inversión en hardware"
+      },
+      "aiAnalytics": {
+        "title": "Análisis inteligente de Ia",
+        "description": "Alerta temprana de inventario y pronóstico de ventas basado en el aprendizaje automático"
+      },
+      "dataSecurity": {
+        "title": "Seguridad de los datos",
+        "description": "Cifrado a nivel empresarial, en línea con las regulaciones mexicanas de protección de datos"
+      },
+      "multiPayment": {
+        "title": "Método de pago múltiple",
+        "description": "Apoya una variedad de métodos de pago, como efectivo, tarjetas bancarias y pagos móviles."
+      },
+      "realTimeReports": {
+        "title": "Informes en tiempo real",
+        "description": "Análisis de datos de ventas en tiempo real e informes visuales"
+      }
+    },
+    "technicalAdvantages": {
+      "title": "Ventajas tecnológicas",
+      "lightweight": {
+        "title": "Arquitectura ligera",
+        "description": "En comparación con los sistemas ERP tradicionales, nuestra solución es más ligera y fácil de usar."
+      },
+      "localization": {
+        "title": "Ventajas de localización",
+        "description": "Adaptación profunda a las necesidades empresariales locales y los requisitos regulatorios de México"
+      },
+      "integration": {
+        "title": "Integración e innovación",
+        "description": "Integración de varios módulos de negocio, como caja registradora, inventario, finanzas y Marketing"
+      },
+      "aiDriven": {
+        "title": "Impulsado por Ia",
+        "description": "Capacidad inteligente de recomendación y análisis predictivo basada en la Ia"
+      }
+    },
+    "useCases": {
+      "title": "Escenarios de aplicación",
+      "retailStore": {
+        "title": "Pequeñas tiendas minoristas",
+        "scenario": "Dueño de una pequeña tienda minorista en Ciudad de México",
+        "description": "Utilice la aplicación zicash Mobile pos para pagar a los clientes y registrar automáticamente las ventas y los cambios de inventario. El último clic de cada mes genera el informe de ventas en español y la factura electrónica oficial para la Declaración de impuestos.",
+        "benefits": [
+          "Gestión automática del inventario",
+          "Declaración de impuestos con un solo clic",
+          "Transformación digital"
+        ]
+      },
+      "wholesaler": {
+        "title": "Mayorista",
+        "scenario": "Mayorista central de Abasto",
+        "description": "Sirve a 50 - 80 minoristas, utiliza zicash para sincronizar automáticamente pedidos y envíos, y el sistema calcula automáticamente la alerta de inventario y la reposición recomendada.",
+        "benefits": [
+          "Reposición inteligente",
+          "Gestión de pedidos",
+          "Puntuación de crédito del cliente"
+        ]
+      },
+      "supplier": {
+        "title": "Proveedores",
+        "scenario": "Proveedores de grandes centros mayoristas agrícolas",
+        "description": "El sistema agrega automáticamente los datos de pedidos y ventas de los comerciantes aguas abajo, genera recomendaciones inteligentes de reposición y admite servicios financieros de la cadena de suministro impulsados por datos.",
+        "benefits": [
+          "Previsión de la demanda",
+          "Financiación de la cadena de suministro",
+          "Visión de datos"
+        ]
+      }
+    },
+    "roadmap": {
+      "title": "Hoja de ruta para el desarrollo",
+      "year1": {
+        "phase": "Primer año",
+        "title": "Funciones básicas perfectas",
+        "goals": [
+          "Completar el desarrollo de sistemas avanzados",
+          "Alerta de inventario de Ia en línea",
+          "Obtener 100 usuarios de semillas"
+        ]
+      },
+      "year2": {
+        "phase": "Segundo año",
+        "title": "Profundización funcional",
+        "goals": [
+          "Tasa de aprobación del 100% de las facturas electrónicas",
+          "Construir un equipo bilingüe de servicio al cliente",
+          "Obtener 1000 clientes"
+        ]
+      },
+      "year3": {
+        "phase": "Tercer año",
+        "title": "Expansión de Negocios",
+        "goals": [
+          "Abrir la financiación de la cadena de suministro",
+          "Intento de modelo b2b2c",
+          "Construcción de comunidades de contenido"
+        ]
+      },
+      "year4": {
+        "phase": "Cuarto año",
+        "title": "Escala",
+        "goals": [
+          "Dividir la línea de negocio",
+          "Cuota de mercado del 5%",
+          "Tasa de renovación del cliente 80%"
+        ]
+      }
+    }
+  },
+  "business": {
+    "title": "Modelo de negocio",
+    "subtitle": "Análisis del modelo de rentabilidad y la ventaja competitiva",
+    "revenueStreams": {
+      "title": "Cuatro modelos de rentabilidad",
+      "detailsLabel": "Contenido específico:",
+      "merchantSubscription": {
+        "title": "Suscripción del comerciante",
+        "description": "Cobro mensual / anual de suscripciones SaaS",
+        "timeline": "Comienza el primer año",
+        "details": [
+          "Edición básica: gratuita",
+          "Versión primaria: $20 / mes",
+          "Versión avanzada: $40 / mes",
+          "Versión avanzada: $80 / mes"
+        ]
+      },
+      "aiServices": {
+        "title": "Servicios de valor agregado de Ia",
+        "description": "Servicios avanzados de análisis y predicción de Ia",
+        "timeline": "Lanzamiento del segundo año",
+        "details": [
+          "Alerta temprana de inventario inteligente",
+          "Análisis de previsión de ventas",
+          "Análisis del comportamiento del cliente",
+          "Recomendaciones personalizadas"
+        ]
+      },
+      "supplyChainFinance": {
+        "title": "Financiación de la cadena de suministro",
+        "description": "Comisiones y diferenciales de servicios financieros",
+        "timeline": "Lanzamiento del tercer año",
+        "details": [
+          "Servicios de financiación de proveedores",
+          "Productos de crédito para comerciantes",
+          "Negocio de factoraje",
+          "Evaluación de riesgos"
+        ]
+      },
+      "merchantPlatform": {
+        "title": "Plataforma de agregación de comerciantes",
+        "description": "Comisión de transacciones de la plataforma",
+        "timeline": "Año 3 - 4",
+        "details": [
+          "Plataforma de compras B2B",
+          "Servicios de compra grupal",
+          "Distribución logística",
+          "Promoción de marketing"
+        ]
+      }
+    },
+    "businessMetrics": {
+      "title": "Indicadores comerciales clave",
+      "arpu": {
+        "metric": "Precio unitario del cliente",
+        "description": "Ingresos mensuales medios por cliente"
+      },
+      "cac": {
+        "metric": "Costo de adquisición de clientes",
+        "description": "Costo medio de adquisición del cliente"
+      },
+      "ltv": {
+        "metric": "Valor del ciclo de vida del cliente",
+        "description": "LTV de 36 meses"
+      },
+      "grossMargin": {
+        "metric": "Margen bruto",
+        "description": "Margen bruto del negocio SaaS"
+      }
+    },
+    "pricingComparison": {
+      "title": "Comparación de estrategias de precios (dólares / mes)",
+      "monthlyFee": "Cuota mensual",
+      "product": "Productos"
+    },
+    "competitorAnalysis": {
+      "title": "Análisis de competidores",
+      "pricing": "Precios",
+      "model": "Modo",
+      "coreFeatures": "Funciones básicas",
+      "advantages": "Ventaja competitiva",
+      "ourProduct": "Nuestros productos",
+      "competitor": "Competidores",
+      "zicash": {
+        "pricing": "Gratis - $80 / mes",
+        "features": [
+          "Caja registradora de ventas",
+          "Gestión de inventarios",
+          "Estado de Operaciones",
+          "Alerta temprana de Ia",
+          "Soporte localizado"
+        ],
+        "advantages": [
+          "Ventaja de precio 30%",
+          "Activos ligeros SaaS",
+          "Profundidad de localización",
+          "Impulsado por Ia"
+        ],
+        "model": "Modelo SaaS de activos ligeros"
+      },
+      "upseller": {
+        "pricing": "27,5 dólares - 2.746 dólares por año",
+        "features": [
+          "Gestión de pedidos",
+          "Sincronización de inventario",
+          "Acoplamiento logístico",
+          "Liquidación financiera"
+        ],
+        "advantages": [
+          "Modelo de valor agregado gratuito",
+          "Especialidad latinoamericana"
+        ],
+        "model": "Modo freemium"
+      },
+      "bindErp": {
+        "pricing": "$37 - $90 / mes",
+        "features": [
+          "Gestión de ventas",
+          "Gestión de compras",
+          "Contabilidad Financiera",
+          "Moneda múltiple"
+        ],
+        "advantages": [
+          "Localización",
+          "Certificación SAT"
+        ],
+        "model": "Tarifas de suscripción SaaS"
+      },
+      "shopifyPos": {
+        "pricing": "39 dólares - 2.300 dólares por mes",
+        "features": [
+          "Caja registradora de ventas",
+          "Gestión de inventarios",
+          "Integración de pagos",
+          "Gestión de clientes"
+        ],
+        "advantages": [
+          "Marca global",
+          "Integridad ecológica"
+        ],
+        "model": "Suscripción + Comisión + hardware"
+      }
+    },
+    "pricingData": {
+      "zicashBasic": "Introducción a zicash",
+      "zicashStarter": "Zicash Junior Edition",
+      "zicashAdvanced": "La versión avanzada de zicash",
+      "zicashPremium": "Zicash Advanced Edition",
+      "upsellerBasic": "Introducción a upseller",
+      "bindErpBasic": "Introducción a Bind ERP",
+      "shopifyBasic": "La versión básica de shopify"
+    }
+  },
+  "marketing": {
+    "title": "Estrategia de marketing y ventas",
+    "subtitle": "Desarrollar estrategias de marketing multicanal y localizadas basadas en las características del mercado local mexicano para lograr una rápida penetración en el mercado y el crecimiento de los usuarios",
+    "entryStrategy": {
+      "title": "Estrategia de entrada en el mercado",
+      "priority": {
+        "high": "Alta prioridad",
+        "medium": "Prioridad media",
+        "low": "Baja prioridad"
+      },
+      "chineseBusinessArea": {
+        "title": "Zona de reunión de supermercados chinos",
+        "description": "Dar prioridad a las áreas donde se concentran los comerciantes chinos y aprovechar la identidad cultural y la base de confianza"
+      },
+      "mexicanSME": {
+        "title": "Pequeños y microcomerciantes mexicanos",
+        "description": "Centrarse en los supermercados frescos y las pequeñas tiendas minoristas para resolver sus puntos dolorosos digitales"
+      },
+      "verticalPenetration": {
+        "title": "Penetración vertical en el mercado",
+        "description": "A partir de industrias y regiones específicas, se expandirá gradualmente a un mercado más amplio."
+      }
+    },
+    "channelStrategy": {
+      "title": "Estrategia de canal",
+      "chineseChamber": {
+        "title": "Cooperación de la Cámara de Comercio China",
+        "description": "Establecer relaciones de cooperación con la Cámara de Comercio China local y promoverlas a través de la red de confianza",
+        "tactics": [
+          "Participación en las actividades de la Cámara de Comercio",
+          "Programa de recomendación de miembros",
+          "Actividades conjuntas de marketing"
+        ]
+      },
+      "industryEvents": {
+        "title": "Participación en actividades industriales",
+        "description": "Participar en exposiciones y conferencias en comercio minorista, restauración y otras industrias para establecer el conocimiento de la marca",
+        "tactics": [
+          "Exposición",
+          "Discurso del Foro de la industria",
+          "Intercambio de casos"
+        ]
+      },
+      "onlineMarketing": {
+        "title": "Marketing en línea",
+        "description": "Obtener tráfico en línea a través de métodos de marketing digital como SEO / SEM",
+        "tactics": [
+          "Optimización del motor de búsqueda",
+          "Publicidad de pago",
+          "Comercialización de contenidos"
+        ]
+      },
+      "fieldMarketing": {
+        "title": "Boxeo combinado de empuje de tierra",
+        "description": "Formar un equipo de localización para una promoción precisa fuera de línea",
+        "tactics": [
+          "Visita a la tienda",
+          "Presentación del producto",
+          "Promoción de prueba"
+        ]
+      }
+    },
+    "socialMedia": {
+      "title": "Promoción de las redes sociales",
+      "whatsapp": {
+        "platform": "WhatsApp Business",
+        "usage": "48% tasa de utilización de los comerciantes",
+        "strategy": "Establecer grupos comunitarios B2B para proporcionar recordatorios de reposición y capacitación micro"
+      },
+      "shortVideo": {
+        "platform": "Instagram Reels / TikTok",
+        "usage": "La vanguardia del comercio electrónico Social",
+        "strategy": "Publicar un video de caso de ritmo rápido para mostrar el efecto de uso del producto"
+      },
+      "facebook": {
+        "platform": "Facebook Groups",
+        "usage": "El 90% de las empresas lo utilizan",
+        "strategy": "Establecer un grupo de intercambio de comerciantes para compartir experiencias y mejores prácticas"
+      },
+      "professional": {
+        "platform": "LinkedIn / YouTube",
+        "usage": "Plataforma profesional B2B",
+        "strategy": "Publicación de libros blancos, informes de la industria y vídeos didácticos"
+      }
+    },
+    "brandStrategy": {
+      "title": "Estrategia de diferenciación de marca",
+      "labels": {
+        "dimension": "Dimensión",
+        "current": "Productos principales",
+        "solution": "Nuestro programa",
+        "advantage": "Ventaja competitiva"
+      },
+      "localization": {
+        "dimension": "Integración local",
+        "current": "Herramientas comunes, plantillas SAT",
+        "solution": "Localización profunda (cxp, acceso conjunto de asociaciones empresariales)",
+        "advantage": "Más cerca de la demanda local"
+      },
+      "supplyChainFinance": {
+        "dimension": "Integración financiera de la cadena de suministro",
+        "current": "Recursos de préstamos externos bancarios",
+        "solution": "La cuota de compra a crédito está lista para abrir y usar, datos operativos + circuito cerrado de crédito",
+        "advantage": "Servicios financieros de ventanilla única"
+      },
+      "customerEducation": {
+        "dimension": "Percepción del cliente",
+        "current": "Conferencias en línea / documentos del sistema",
+        "solution": "Empuje de Tierra + enseñanza de video de WhatsApp + campo piloto local",
+        "advantage": "Educación de usuarios más intuitiva"
+      },
+      "pricing": {
+        "dimension": "Precio vs función rentable",
+        "current": "Relativamente alto, en línea con la estructura empresarial de las personas jurídicas",
+        "solution": "Para pequeñas tiendas, descuentos Multinivel en el tamaño de los usuarios, alta relación calidad - precio",
+        "advantage": "Más adecuado para pequeños y microcomerciantes"
+      }
+    },
+    "customerLifecycle": {
+      "title": "Gestión del ciclo de vida del cliente",
+      "acquisition": {
+        "stage": "Recibir clientes",
+        "description": "Obtener clientes potenciales a través del marketing multicanal",
+        "metrics": [
+          "Costo de adquisición de clientes",
+          "Tasa de conversión",
+          "Efecto del canal"
+        ]
+      },
+      "activation": {
+        "stage": "Activar",
+        "description": "Ayudar a los nuevos usuarios a empezar rápidamente y experimentar el valor",
+        "metrics": [
+          "Tasa de activación",
+          "Tiempo de uso por primera vez",
+          "Tasa de adopción de funciones"
+        ]
+      },
+      "retention": {
+        "stage": "Retención",
+        "description": "Proporcionar valor continuo y mantener la actividad del usuario",
+        "metrics": [
+          "Tasa de actividad mensual",
+          "Profundidad de uso de la función",
+          "Satisfacción del cliente"
+        ]
+      },
+      "growth": {
+        "stage": "Crecimiento",
+        "description": "Impulsar a los usuarios a actualizar y recomendar nuevos clientes",
+        "metrics": [
+          "Tasa de actualización",
+          "Tasa de recomendación",
+          "Puntuación NPS"
+        ]
+      }
+    }
+  },
+  "operation": {
+    "title": "Plan de operaciones y desarrollo",
+    "subtitle": "Plan de desarrollo cuatrienal, desde la infraestructura hasta el liderazgo del mercado, para construir gradualmente un ecosistema empresarial completo",
+    "yearlyPlans": {
+      "year1": {
+        "year": "Primer año",
+        "theme": "Infraestructura y usuarios de semillas",
+        "goals": {
+          "productDevelopment": {
+            "category": "Desarrollo de productos",
+            "target": "Completar el desarrollo de sistemas de alto nivel y hacer todo lo posible para superar la automatización del efectivo",
+            "result": "La tasa de errores contables cae un 90%"
+          },
+          "aiFeatures": {
+            "category": "Función de Ia",
+            "target": "Alerta de inventario de Ia en línea",
+            "result": "Ejecutar el proceso desde la identificación de la tasa de pérdida hasta la alerta temprana"
+          },
+          "customerAcquisition": {
+            "category": "Acceso del cliente",
+            "target": "Los clientes de semillas se bloquean verticalmente para iniciar la comercialización",
+            "result": "Obtener los primeros 100 usuarios de semillas"
+          }
+        }
+      },
+      "year2": {
+        "year": "Segundo año",
+        "theme": "Mejora funcional y expansión de escala",
+        "goals": {
+          "localization": {
+            "category": "Localización",
+            "target": "Maximizar las funciones de facturación e impuestos",
+            "result": "La tasa de aprobación de la factura electrónica es del 100%; La tasa de pérdida de productos frescos cayó del 30% al 18%"
+          },
+          "customerService": {
+            "category": "Sistema de servicio al cliente",
+            "target": "Construir un equipo bilingüe de servicio al cliente para proporcionar soporte en línea las 7 * 24 horas",
+            "result": "Construir un equipo de apoyo en línea para que el nivel de servicio supere con creces a los competidores de la misma industria"
+          },
+          "userGrowth": {
+            "category": "Crecimiento de los usuarios",
+            "target": "Expansión de la escala de operación y construcción de comunidades de contenido",
+            "result": "Obtener los primeros 1000 clientes y ejecutar la función comunitaria de contenido"
+          }
+        }
+      },
+      "year3": {
+        "year": "Tercer año",
+        "theme": "Expansión empresarial y construcción ecológica",
+        "goals": {
+          "supplyChainFinance": {
+            "category": "Financiación de la cadena de suministro",
+            "target": "Abrir la financiación de la cadena de suministro a través de excelentes datos operativos y préstamos de pignoración de inventario",
+            "result": "Ejecutar el proceso financiero de la cadena de suministro; Las instituciones financieras vinculadas lanzan productos de préstamos conjuntos"
+          },
+          "b2b2cModel": {
+            "category": "Modelo b2b2b2c",
+            "target": "Intento de modelo b2b2b2c, todo el proceso de integración de los comerciantes a los usuarios del lado C",
+            "result": "Ejecutar el modelo de negocio b2b2c (los usuarios hacen pedidos en línea para reservar y recoger productos en la tienda)"
+          },
+          "communityOperation": {
+            "category": "Operaciones comunitarias",
+            "target": "La comunidad de contenidos continúa activa",
+            "result": "El promedio mensual de comerciantes publica más de 2 artículos; La tasa de participación mensual del Grupo es de alrededor del 35%."
+          }
+        }
+      },
+      "year4": {
+        "year": "Cuarto año",
+        "theme": "Liderazgo en el mercado y separación de Negocios",
+        "goals": {
+          "businessSeparation": {
+            "category": "Separación de Negocios",
+            "target": "Dividir la línea de negocio",
+            "result": "Desinversión del negocio financiero de la cadena de suministro para evitar riesgos"
+          },
+          "marketShare": {
+            "category": "Cuota de mercado",
+            "target": "Ocupa una cuota considerable en el mercado de caja registradora de pequeños comerciantes mexicanos",
+            "result": "Ocupar más del 5% de la cuota de mercado"
+          },
+          "customerRetention": {
+            "category": "Retención de clientes",
+            "target": "La tasa de renovación alcanza un nuevo avance",
+            "result": "La tasa de renovación del cliente alcanza más del 80%"
+          }
+        }
+      },
+      "expectedResult": "Resultados esperados:"
+    },
+    "businessLines": {
+      "title": "Planificación de las cuatro principales líneas de negocio",
+      "status": {
+        "active": "En curso",
+        "development": "En desarrollo",
+        "planning": "En planificación"
+      },
+      "labels": {
+        "timeline": "Línea de tiempo:",
+        "revenue": "Modelo de ingresos:"
+      },
+      "saasSystem": {
+        "name": "Sistema de caja registradora SaaS",
+        "description": "Funciones básicas de caja registradora inteligente y ERP",
+        "timeline": "En línea el primer año",
+        "revenue": "Tarifas de suscripción"
+      },
+      "aiServices": {
+        "name": "Servicios de valor agregado de Ia",
+        "description": "Servicios inteligentes de análisis, predicción y Recomendación",
+        "timeline": "Mejora del segundo año",
+        "revenue": "Gastos de servicio"
+      },
+      "supplyChainFinance": {
+        "name": "Financiación de la cadena de suministro",
+        "description": "Servicios financieros basados en datos",
+        "timeline": "Lanzamiento del tercer año",
+        "revenue": "Comisión retirada"
+      },
+      "merchantPlatform": {
+        "name": "Plataforma de agregación de comerciantes",
+        "description": "Comercio electrónico b2b2c y plataformas comunitarias",
+        "timeline": "Año 3 - 4",
+        "revenue": "La Plataforma se extrae"
+      }
+    },
+    "keyMetrics": {
+      "title": "Previsión de indicadores clave",
+      "tableHeaders": {
+        "metric": "Indicadores",
+        "year1": "Primer año",
+        "year2": "Año 2",
+        "year3": "Año 3",
+        "year4": "Año 4"
+      },
+      "customerCount": {
+        "metric": "Número de clientes",
+        "unit": "Casa"
+      },
+      "monthlyRevenue": {
+        "metric": "Ingresos mensuales"
+      },
+      "marketShare": {
+        "metric": "Cuota de mercado"
+      },
+      "teamSize": {
+        "metric": "Tamaño del equipo"
+      }
+    },
+    "milestones": {
+      "title": "Hitos clave",
+      "monthUnit": "Mes",
+      "items": {
+        "seedFunding": "Completar la Ronda de financiación de semillas",
+        "mvpLaunch": "El MVP del producto está en línea",
+        "firstCustomers": "Obtener los 10 principales clientes de pago",
+        "hundredCustomers": "Alcanzar 100 hitos de clientes",
+        "seriesA": "Iniciar la Ronda a de financiación",
+        "breakEven": "Lograr el equilibrio de ganancias y pérdidas",
+        "supplyChainFinance": "Lanzamiento de servicios financieros de la cadena de suministro",
+        "exit": "Considerar la salida a bolsa o la salida de fusiones y adquisiciones"
+      }
+    }
+  },
+  "team": {
+    "title": "Presentación del equipo",
+    "subtitle": "Equipo empresarial experimentado, centrado en la innovación tecnológica y el crecimiento empresarial",
+    "coreTeamTitle": "Miembros del equipo central",
+    "workExperienceTitle": "Experiencia laboral y logros",
+    "organizationPlanTitle": "Plan de formación de equipos",
+    "contactTitle": "Contáctanos",
+    "coreSkillsLabel": "Habilidades básicas:",
+    "personUnit": "Hombre",
+    "members": {
+      "tangzhiyuan": {
+        "name": "Tang Zhiyuan",
+        "role": "Fundador y CEO",
+        "title": "Experto en estrategia tecnológica y arquitectura transfronteriza",
+        "experience": [
+          "Fue gerente técnico Senior del equipo Black shark.",
+          "Responsable de construir el marco inferior y apoyar el funcionamiento estable de millones de equipos en todo el mundo.",
+          "La capacidad de concurrencia del sistema aumentó en un 150%",
+          "Jefe técnico del equipo de emprendimiento de comercio electrónico transfronterizo / ingeniero de pila completa",
+          "Liderando la construcción e iteración del marco subyacente del comercio electrónico 0 - 1"
+        ],
+        "skills": [
+          "Arquitectura técnica",
+          "Gestión de equipos",
+          "Negocios transfronterizos",
+          "Optimización del sistema"
+        ]
+      },
+      "sunbowen": {
+        "name": "Sun Bowen",
+        "role": "Cofundador y Gerente de productos",
+        "title": "Expertos en productos comercializados y crecimiento a gran escala",
+        "experience": [
+          "Construir una plataforma de Internet de 150 millones de niveles de flujo mensual",
+          "90 días en línea para lograr el equilibrio de ganancias y pérdidas",
+          "Liderando la construcción de productos multiformes 0 - 1 y la construcción del sistema de productos de la empresa",
+          "Construcción de matriz de productos múltiples → diseño del sistema central y operación del modelo de negocio",
+          "Completar de forma independiente la construcción de sistemas ERP en varias empresas centrales y estatales"
+        ],
+        "skills": [
+          "Diseño del producto",
+          "Modelo de negocio",
+          "Sistema ERP",
+          "Gestión de proyectos"
+        ]
+      }
+    },
+    "companyValues": {
+      "mission": {
+        "title": "Misión",
+        "description": "Convertirse en un centro inteligente de la ecología empresarial latinoamericana permite que cada transacción encienda el motor del crecimiento"
+      },
+      "vision": {
+        "title": "Visión",
+        "description": "Acceso de umbral cero a la red comercial global para pequeños y medianos comerciantes mexicanos a través de herramientas digitales extremadamente localizadas"
+      },
+      "values": {
+        "title": "Valores",
+        "description": "Centrarse en el cliente, crear valor con la tecnología y hacer que el negocio sea más simple"
+      }
+    },
+    "organizationPlan": {
+      "developmentTeam": {
+        "role": "Equipo de desarrollo",
+        "count": 3,
+        "description": "Responsable del desarrollo tecnológico de productos y la arquitectura de sistemas",
+        "skills": [
+          "React/Node.js",
+          "AI/ML",
+          "Arquitectura en la nube",
+          "Desarrollo móvil"
+        ]
+      },
+      "productManager": {
+        "role": "Gerente de productos",
+        "count": 1,
+        "description": "Responsable de la planificación del producto y el diseño de la experiencia del usuario",
+        "skills": [
+          "Diseño del producto",
+          "Investigación de usuarios",
+          "Análisis de datos",
+          "Gestión de proyectos"
+        ]
+      },
+      "mexicoConsultant": {
+        "role": "Asesor mexicano",
+        "count": 1,
+        "description": "Responsable del cumplimiento de la localización y la expansión del mercado",
+        "skills": [
+          "Regulación local",
+          "Expansión empresarial",
+          "Adaptación cultural",
+          "Relaciones gubernamentales"
+        ]
+      },
+      "financeOutsourcing": {
+        "role": "Externalización financiera",
+        "count": 1,
+        "description": "Encomendar a las empresas de contabilidad profesionales que se ocupen de los asuntos financieros",
+        "skills": [
+          "Gestión financiera",
+          "Planificación fiscal",
+          "Auditoría de cumplimiento",
+          "Control de costos"
+        ]
+      }
+    },
+    "contact": {
+      "founder": "Tang Zhiyuan - Fundador",
+      "email": "El buzón de Contacto debe complementarse",
+      "project": "Proyecto zicash SaaS"
+    }
+  },
+  "financial": {
+    "title": "Previsiones financieras",
+    "subtitle": "Plan de desarrollo de 4 años y análisis del retorno de la inversión",
+    "keyMetrics": {
+      "fundingNeed": {
+        "title": "Necesidades de financiación",
+        "value": "500.000 dólares",
+        "description": "Financiación de la Ronda de semillas"
+      },
+      "expectedIRR": {
+        "title": "IRR esperada",
+        "value": "73%",
+        "description": "Rendimiento anual"
+      },
+      "fourYearCustomers": {
+        "title": "Número de clientes en 4 años",
+        "value": "20.000",
+        "description": "Clientes pagados"
+      },
+      "investmentReturn": {
+        "title": "Retorno de la inversión",
+        "value": "7,8 veces",
+        "description": "Expectativas neutrales"
+      }
+    },
+    "revenueGrowthTitle": "Previsión de crecimiento de los ingresos",
+    "fundingAllocationTitle": "Asignación del uso de los fondos",
+    "returnScenariosTitle": "Análisis de escenarios del retorno de la inversión",
+    "developmentTimelineTitle": "Línea de tiempo de desarrollo de 4 años",
+    "targetCustomersLabel": "Número de clientes objetivo",
+    "expectedRevenueLabel": "Ingresos previstos",
+    "chartLabels": {
+      "revenue": "Ingresos anuales",
+      "customers": "Número de clientes",
+      "revenueMillions": "Ingresos (millones de dólares)",
+      "amount": "Importe",
+      "returnMultiple": "Múltiplo del retorno de la inversión",
+      "annualIRR": "IRR anual%"
+    },
+    "developmentPlan": {
+      "year1": {
+        "year": "Primer año",
+        "goals": [
+          "Completar el desarrollo de sistemas avanzados",
+          "La tasa de errores contables cae un 90%",
+          "Obtener 100 usuarios de semillas"
+        ]
+      },
+      "year2": {
+        "year": "Segundo año",
+        "goals": [
+          "Maximizar la función de declaración de impuestos de la factura",
+          "La tasa de pérdida de productos frescos cae al 18%",
+          "Obtener 1000 clientes"
+        ]
+      },
+      "year3": {
+        "year": "Tercer año",
+        "goals": [
+          "Abrir la financiación de la cadena de suministro",
+          "Los tipos de interés se controlan al 15%",
+          "El modo b2b2b2c funciona"
+        ]
+      },
+      "year4": {
+        "year": "Cuarto año",
+        "goals": [
+          "Cuota de mercado del 5%",
+          "Tasa de renovación del cliente 80%",
+          "División de líneas de negocio"
+        ]
+      }
+    },
+    "fundingAllocation": {
+      "techRD": "Investigación y desarrollo tecnológico",
+      "marketing": "Comercialización",
+      "teamBuilding": "Formación de equipos",
+      "localization": "Cumplimiento localizado",
+      "riskReserve": "Reserva de riesgo"
+    },
+    "returnScenarios": {
+      "conservative": "Conservador",
+      "neutral": "Neutral",
+      "optimistic": "Optimista"
+    }
+  },
+  "risk": {
+    "title": "Análisis de riesgos y mecanismos de salida",
+    "subtitle": "Identificar completamente los riesgos del proyecto, formular las medidas de mitigación correspondientes y planificar estrategias diversificadas de salida de inversiones",
+    "exitStrategiesTitle": "Estrategia de salida",
+    "investmentReturnsTitle": "Cálculo del retorno de la inversión",
+    "mitigationLabel": "Medidas de mitigación:",
+    "impactLabel": "Grado de impacto",
+    "probabilityLabel": "Probabilidad de ocurrencia",
+    "triggerConditionsLabel": "Condiciones de activación:",
+    "exitStructureLabel": "Estructura de salida:",
+    "expectedReturnsLabel": "Rendimiento esperado:",
+    "caseReferenceLabel": "Referencia del caso:",
+    "basicAssumptionsLabel": "Hipótesis básicas:",
+    "basicAssumptionsText": "Valoración de la Ronda de semillas: $2.5m, inversión $0.5m, participación del 20%. Basado en el múltiplo de valoración estándar de la industria SaaS y las expectativas de crecimiento del mercado mexicano.",
+    "riskLevels": {
+      "high": "Alto riesgo",
+      "mediumHigh": "Riesgo medio y alto",
+      "medium": "Riesgo medio",
+      "low": "Bajo riesgo"
+    },
+    "impactLevels": {
+      "high": "Alto",
+      "medium": "Medio",
+      "low": "Bajo"
+    },
+    "probabilityLevels": {
+      "high": "Alto",
+      "medium": "Medio",
+      "low": "Bajo"
+    },
+    "tableHeaders": {
+      "scenario": "Situación prevista",
+      "arr4year": "ARR 4 años después",
+      "multiple": "Múltiplo de valoración",
+      "valuation": "Valoración de la empresa",
+      "shareholderValue": "20% del valor del capital",
+      "returnMultiple": "Múltiplo del retorno de la inversión",
+      "annualIRR": "IRR anualizada"
+    },
+    "riskCategories": {
+      "marketRisk": {
+        "category": "Riesgo de mercado",
+        "risks": {
+          "lowSaasPenetration": {
+            "risk": "SaaS baja penetración en PYMES en México",
+            "mitigation": "Bloquear la pista vertical (caja registradora / restauración / pequeño supermercado) para formar una ruta de actualización desde \"pago gratuito + recomendaciones de ia\" hasta alternativas avanzadas"
+          },
+          "intenseCompetition": {
+            "risk": "La competencia similar es más feroz.",
+            "mitigation": "Formar una cooperación de ventas con los fabricantes locales de ERP / hardware existentes (canal + tecnología complementaria)"
+          }
+        }
+      },
+      "operationalRisk": {
+        "category": "Riesgos operativos",
+        "risks": {
+          "taxCompliance": {
+            "risk": "La Agencia Tributaria de México impone estándares de facturación electrónica con multas anuales por infracciones superiores a $20000",
+            "mitigation": "Plantilla fiscal preinstalada, arquitectura de datos localizada, módulo de auditoría de actualización trimestral del asesor fiscal local de México"
+          },
+          "dataLocalization": {
+            "risk": "Requiere que los datos corporativos se almacenen localmente en México",
+            "mitigation": "Creación de un centro de datos local en México para garantizar el cumplimiento de los datos"
+          }
+        }
+      },
+      "supplierFinancialRisk": {
+        "category": "Proveedores y riesgos financieros",
+        "risks": {
+          "loanRejection": {
+            "risk": "La tasa de rechazo de las solicitudes de préstamos de proveedores / comerciantes es tan alta como 80% (falta de información / hipotecas)",
+            "mitigation": "La plataforma combina SCF (financiación de la cadena de suministro) y modelos de alerta temprana para establecer un sistema de puntuación de crédito de proveedores utilizando datos de e - facturación"
+          },
+          "paymentDelays": {
+            "risk": "Los retrasos en los reembolsos y los riesgos de fraude son comunes, lo que afecta el flujo de Caja.",
+            "mitigation": "Establecer una ventana de distribución justa e introducir identidad digital (rfc, coincidencia de facturas electrónicas)"
+          }
+        }
+      },
+      "technicalRisk": {
+        "category": "Riesgos de implementación técnica",
+        "risks": {
+          "fakeAI": {
+            "risk": "La recomendación de algoritmos de \"inteligencia falsa\" engañará a los usuarios y aumentará los costos de devolución.",
+            "mitigation": "Transparencia del sistema de etiquetas de recomendación, apertura de la entrada del usuario / actualización activa, los usuarios muestran las fuentes lógicas de Ia durante todo el proceso"
+          },
+          "dataPrivacy": {
+            "risk": "Involucrando datos importantes de clientes, la Ley Federal de protección de datos personales de México cumple con estrictos requisitos",
+            "mitigation": "Registrar la política de privacidad de datos con antelación y desarrollar un protocolo consent que cumpla con las leyes locales"
+          }
+        }
+      },
+      "channelMonopoly": {
+        "category": "Monopolio de canales de jugadores multinacionales",
+        "risks": {
+          "hardwareBundling": {
+            "risk": "El arroz comercial representa el 25% del mercado pos y obliga a agrupar el hardware",
+            "mitigation": "Se centra en el costo cero del hardware y lanza una versión básica gratuita: paquetes compatibles con dispositivos gigantes, cosechando usuarios de hardware gigantes"
+          }
+        }
+      }
+    },
+    "exitStrategies": {
+      "strategicAcquisition": {
+        "strategy": "Adquisiciones / fusiones y adquisiciones estratégicas (m & a)",
+        "timeline": "3 - 5 años",
+        "conditions": "Lograr una escala coordinada; Alcanzar el umbral de la ARR mensual; Establecer vínculos comerciales con gigantes de la industria",
+        "structure": "Adquisición total / mayoritaria de acciones por parte del adquirente en efectivo o capital",
+        "returns": "Salida múltiple (común SaaS EV / ARR = 5 - 7 ×)",
+        "examples": "Paystad compra yaydoo, visa compra pago brasileño SaaS Pismo"
+      },
+      "structuredExit": {
+        "strategy": "Salida estructurada",
+        "timeline": "4 - 5 años",
+        "conditions": "La ARR alcanza el nivel de plataforma de manera estable; Definir hitos de rescate en los contratos de financiación",
+        "structure": "Los inversores tienen derecho a redimir el capital en la proporción acordada, basada en mecanismos como recompras de ARR y descuentos de primas.",
+        "returns": "El ciclo medio de retorno de 3 × es de 4,4 años, con un IRR anual ¿ 40 - 60%",
+        "examples": "El modelo \"flexible vc\" se utiliza ampliamente en las empresas SaaS"
+      },
+      "ipo": {
+        "strategy": "IPO / cotización",
+        "timeline": "5 - 7 años",
+        "conditions": "ARR > $200M； Cobertura multinacional de ingresos; Preparación para divulgar finanzas y regulaciones",
+        "structure": "Oferta pública de acciones a través del sector estadounidense OTC o mexicano MBC / IPC",
+        "returns": "La valoración de la oferta pública es ARR × 5 - 10 ×; Puede liberar gradualmente acciones para los primeros inversores.",
+        "examples": "Rappi ha difundido que planea un plan de cotización en Latinoamérica"
+      },
+      "secondaryMarket": {
+        "strategy": "Mercado de acciones secundarias / recompra de gestión",
+        "timeline": "3 - 4 años",
+        "conditions": "La compañía no cotiza públicamente, pero su valor comercial aumenta; Fundador o alto nivel con capacidad de estructura financiera",
+        "structure": "Los inversores pueden vender acciones a equipos internos o instituciones secundarias",
+        "returns": "Proporcionar liquidez parcial; Las valoraciones se formulan de acuerdo con los negociadores internos",
+        "examples": "Algunos VC locales recompran acciones de inversores originales en las primeras etapas de América Latina"
+      }
+    },
+    "investmentReturns": {
+      "conservative": {
+        "scenario": "Conservador"
+      },
+      "neutral": {
+        "scenario": "Neutral"
+      },
+      "optimistic": {
+        "scenario": "Optimista"
+      }
+    }
+  },
+  "appendix": {
+    "title": "Apéndice",
+    "subtitle": "Materiales de apoyo, fuentes de datos, información de los socios y documentos relacionados",
+    "dataSourcesTitle": "Fuentes de datos y Referencias",
+    "chartsTitle": "Gráficos y visualización de datos",
+    "partnershipsTitle": "Socios y cartas de intención",
+    "contactTitle": "Datos de contacto",
+    "contactNote": "Para obtener el modelo financiero completo, la documentación técnica o organizar la presentación del producto, Póngase en contacto con nuestro equipo.",
+    "statusLabels": {
+      "completed": "Completado",
+      "inProgress": "En curso",
+      "developing": "En desarrollo",
+      "negotiating": "En negociación",
+      "planning": "En planificación",
+      "pending": "Pendiente de establecimiento",
+      "applying": "En la solicitud",
+      "evaluating": "En evaluación",
+      "confirmed": "Se ha determinado"
+    },
+    "documents": {
+      "legal": {
+        "category": "Documentos legales",
+        "businessLicense": {
+          "name": "Licencia comercial",
+          "status": "Pendiente de establecimiento",
+          "description": "Proporcionado después del establecimiento del cuerpo principal de la empresa"
+        },
+        "intellectualProperty": {
+          "name": "Certificado de propiedad intelectual",
+          "status": "En la solicitud",
+          "description": "Marcas comerciales y materiales de solicitud de patentes"
+        },
+        "compliance": {
+          "name": "Certificado de cumplimiento",
+          "status": "En planificación",
+          "description": "Certificación local de cumplimiento en México"
+        }
+      },
+      "financial": {
+        "category": "Documentos financieros",
+        "forecastModel": {
+          "name": "Modelo de previsión financiera",
+          "status": "Completado",
+          "description": "Formulario detallado de previsión financiera de 4 años"
+        },
+        "fundingPlan": {
+          "name": "Plan de uso de fondos",
+          "status": "Completado",
+          "description": "Detalles de la asignación de fondos de 500.000 dólares"
+        },
+        "returnAnalysis": {
+          "name": "Análisis del retorno de la inversión",
+          "status": "Completado",
+          "description": "Medición de la rentabilidad en un paisaje afectuoso"
+        }
+      },
+      "market": {
+        "category": "Investigación de mercado",
+        "marketReport": {
+          "name": "Informe de mercado SaaS de México",
+          "status": "Completado",
+          "description": "Basado en fuentes de datos autorizadas como statista"
+        },
+        "competitorAnalysis": {
+          "name": "Análisis de competidores",
+          "status": "Completado",
+          "description": "Comparación detallada de los principales competidores"
+        },
+        "customerResearch": {
+          "name": "Informe de investigación del cliente",
+          "status": "En curso",
+          "description": "Encuesta sobre las necesidades de los clientes objetivo y los puntos dolorosos"
+        }
+      },
+      "technical": {
+        "category": "Documentos técnicos",
+        "architecture": {
+          "name": "Mapa de arquitectura técnica",
+          "status": "Completado",
+          "description": "Diseño de la arquitectura general del sistema"
+        },
+        "prototype": {
+          "name": "Prototipo de producto",
+          "status": "En desarrollo",
+          "description": "Presentación del producto de la versión MVP"
+        },
+        "apiDocs": {
+          "name": "Documentos API",
+          "status": "En planificación",
+          "description": "Documentos de interfaz integrados de terceros"
+        }
+      }
+    },
+    "references": {
+      "digitalPayments": {
+        "title": "Why don't more Mexican small businesses take digital payments?",
+        "source": "IUPana",
+        "description": "Análisis de la adopción de pagos digitales en pequeñas empresas mexicanas",
+        "category": "Investigación de mercado"
+      },
+      "posAdoption": {
+        "title": "Assessing adoption of point-of-sale technology in corner stores in Mexico",
+        "source": "Poverty Action",
+        "description": "Evaluación de la adopción de la tecnología pos en tiendas de conveniencia mexicanas",
+        "category": "Aplicaciones tecnológicas"
+      },
+      "retailTheft": {
+        "title": "Retail theft surges in Mexico, costing billions annually",
+        "source": "Mexico Business News",
+        "description": "El problema del robo al por menor y el análisis de costos en México",
+        "category": "Puntos dolorosos de la industria"
+      },
+      "supplyChainFinance": {
+        "title": "Supply chain financing programs help build relationships",
+        "source": "Mexico Business News",
+        "description": "Aplicación del proyecto financiero de la cadena de suministro en México",
+        "category": "Servicios financieros"
+      },
+      "convenienceStores": {
+        "title": "Mexican convenience stores income drops 70% in five years",
+        "source": "Mexico Business News",
+        "description": "Análisis de la tendencia a la baja de los ingresos de las tiendas de conveniencia en México",
+        "category": "Entorno del mercado"
+      }
+    },
+    "charts": {
+      "saasGrowth": {
+        "title": "El tamaño del mercado mexicano SaaS crece",
+        "description": "Previsión de tamaño del mercado 2023 - 2030",
+        "type": "Mapa de tendencias",
+        "data": "8.795 millones de dólares → 19.990 millones de dólares"
+      },
+      "customerDistribution": {
+        "title": "Distribución de clientes objetivo",
+        "description": "Retratos de clientes clasificados por industria y tamaño",
+        "type": "Mapa de pasteles",
+        "data": "400.000 a 1,2 millones al por menor y 100.000 restaurantes"
+      },
+      "pricingComparison": {
+        "title": "Comparación de precios de los competidores",
+        "description": "Comparación de precios de los principales productos competitivos",
+        "type": "Gráfico de columnas",
+        "data": "Somos un 30% más baratos que los productos competidores."
+      },
+      "financialForecast": {
+        "title": "Modelo de previsión financiera",
+        "description": "Previsión de ingresos, costes y beneficios a 4 años",
+        "type": "Mapa combinado",
+        "data": "Se espera que el ARR alcance el 5m en el cuarto año"
+      }
+    },
+    "partnerships": {
+      "chineseChamber": {
+        "name": "Cámara de Comercio China de México",
+        "type": "Cooperación estratégica",
+        "status": "En negociación",
+        "description": "Promover productos a través de la red de cámaras de Comercio y construir una base de confianza"
+      },
+      "taxAdvisor": {
+        "name": "Asesor fiscal local",
+        "type": "Servicios profesionales",
+        "status": "Se ha determinado",
+        "description": "Asegúrese de que los productos cumplan con los requisitos de la normativa fiscal mexicana"
+      },
+      "cloudProvider": {
+        "name": "Proveedores de servicios en la nube",
+        "type": "Cooperación técnica",
+        "status": "En evaluación",
+        "description": "Centros de datos locales y servicios en la nube en México"
+      },
+      "paymentProvider": {
+        "name": "Proveedor de servicios de pago",
+        "type": "Cooperación empresarial",
+        "status": "En planificación",
+        "description": "Integrar los principales métodos de pago locales"
+      }
+    },
+    "founders": {
+      "tangzhiyuan": {
+        "name": "Tang Zhiyuan",
+        "role": "Fundador y CEO",
+        "title": "Experto en estrategia tecnológica y arquitectura transfronteriza"
+      },
+      "sunbowen": {
+        "name": "Sun Bowen",
+        "role": "Cofundador y Gerente de productos",
+        "title": "Expertos en productos comercializados y crecimiento a gran escala"
+      }
+    }
+  }
+}

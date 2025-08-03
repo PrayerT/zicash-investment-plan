@@ -99,77 +99,9 @@ function App() {
     setActiveSection(section)
   }
 
-  // 键盘快捷键支持
-  useEffect(() => {
-    const handleKeyPress = (event) => {
-      // 防止在输入框中触发
-      if (event.target.tagName === 'INPUT' || event.target.tagName === 'TEXTAREA') {
-        return
-      }
 
-      switch (event.key) {
-        case 'ArrowLeft':
-        case 'ArrowUp':
-          event.preventDefault()
-          goToPreviousPage()
-          break
-        case 'ArrowRight':
-        case 'ArrowDown':
-        case ' ': // 空格键
-          event.preventDefault()
-          goToNextPage()
-          break
-        default:
-          break
-      }
-    }
 
-    window.addEventListener('keydown', handleKeyPress)
-    return () => window.removeEventListener('keydown', handleKeyPress)
-  }, [activeSection])
 
-  // 触摸滑动支持
-  useEffect(() => {
-    let touchStartX = 0
-    let touchStartY = 0
-
-    const handleTouchStart = (event) => {
-      touchStartX = event.touches[0].clientX
-      touchStartY = event.touches[0].clientY
-    }
-
-    const handleTouchEnd = (event) => {
-      if (!touchStartX || !touchStartY) return
-
-      const touchEndX = event.changedTouches[0].clientX
-      const touchEndY = event.changedTouches[0].clientY
-
-      const deltaX = touchStartX - touchEndX
-      const deltaY = touchStartY - touchEndY
-
-      // 确保是水平滑动且滑动距离足够
-      if (Math.abs(deltaX) > Math.abs(deltaY) && Math.abs(deltaX) > 50) {
-        if (deltaX > 0) {
-          // 向左滑动 - 下一页
-          goToNextPage()
-        } else {
-          // 向右滑动 - 上一页
-          goToPreviousPage()
-        }
-      }
-
-      touchStartX = 0
-      touchStartY = 0
-    }
-
-    window.addEventListener('touchstart', handleTouchStart)
-    window.addEventListener('touchend', handleTouchEnd)
-
-    return () => {
-      window.removeEventListener('touchstart', handleTouchStart)
-      window.removeEventListener('touchend', handleTouchEnd)
-    }
-  }, [activeSection])
 
   // 监听页面切换，自动滚动到顶部
   useEffect(() => {
@@ -265,14 +197,14 @@ function App() {
         isAuthenticated={isAuthenticated}
       />
 
-      <main className="flex-1 lg:ml-64 p-4 lg:p-8 overflow-y-auto pt-16 lg:pt-8 relative z-10">
+      <main className="flex-1 lg:ml-64 p-4 lg:p-8 pb-40 overflow-y-auto pt-16 lg:pt-8 relative z-10">
         {/* Page Progress Indicator */}
         <motion.div
           initial={{ opacity: 0, y: -20 }}
           animate={{ opacity: 1, y: 0 }}
-          className="fixed top-4 right-4 lg:right-8 z-40 bg-dark-800/90 backdrop-blur-sm border border-accent-500/30 rounded-full px-4 py-2 shadow-glow"
+          className="fixed top-4 right-16 lg:top-4 lg:right-8 z-40 bg-dark-800/90 backdrop-blur-sm border border-accent-500/30 rounded-full px-3 lg:px-4 py-2 shadow-glow"
         >
-          <span className="text-white text-sm font-medium">
+          <span className="text-white text-xs lg:text-sm font-medium">
             {pageInfo.current} / {pageInfo.total}
           </span>
         </motion.div>
@@ -316,12 +248,12 @@ function App() {
         </AnimatePresence>
 
         {/* Navigation Controls */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.5 }}
-          className="fixed bottom-6 left-1/2 transform -translate-x-1/2 z-40"
-        >
+        <div className="fixed bottom-6 left-0 lg:left-64 right-0 z-40 flex justify-center">
+          <motion.div
+            initial={{ opacity: 0, y: 20 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.5 }}
+          >
           <div className="bg-dark-800/95 backdrop-blur-xl border border-accent-500/30 rounded-2xl p-3 shadow-2xl">
             <div className="flex items-center space-x-3">
               {/* Previous Button */}
@@ -335,7 +267,7 @@ function App() {
                     ? 'text-gray-500 cursor-not-allowed opacity-50'
                     : 'text-white hover:bg-accent-500/20 hover:text-accent-300'
                 }`}
-                title={`${t('common.previous')} (←)`}
+                title={t('common.previous')}
               >
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
@@ -383,7 +315,7 @@ function App() {
                     ? 'text-gray-500 cursor-not-allowed opacity-50'
                     : 'text-white hover:bg-accent-500/20 hover:text-accent-300'
                 }`}
-                title={`${t('common.next')} (→)`}
+                title={t('common.next')}
               >
                 <span className="hidden sm:inline text-sm">{t('common.next')}</span>
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -392,57 +324,8 @@ function App() {
               </motion.button>
             </div>
           </div>
-        </motion.div>
-
-        {/* Navigation Hints */}
-        <motion.div
-          initial={{ opacity: 0, scale: 0.8 }}
-          animate={{ opacity: 1, scale: 1 }}
-          transition={{ delay: 3, duration: 0.5 }}
-          className="fixed bottom-20 right-4 lg:right-8 bg-dark-800/90 backdrop-blur-sm border border-accent-500/20 rounded-xl px-4 py-3 text-xs text-gray-300 shadow-lg"
-        >
-          <div className="text-center">
-            <div className="text-accent-400 font-medium mb-2">{t('app.hints.title')}</div>
-            <div className="space-y-2">
-              {/* 键盘快捷键 */}
-              <div>
-                <div className="text-gray-400 mb-1">{t('app.hints.keyboard')}:</div>
-                <div className="space-y-1">
-                  <div className="flex items-center justify-between space-x-3">
-                    <span>{t('common.previous')}:</span>
-                    <div className="flex space-x-1">
-                      <kbd className="px-1.5 py-0.5 bg-dark-700 border border-accent-500/30 rounded text-xs">←</kbd>
-                      <kbd className="px-1.5 py-0.5 bg-dark-700 border border-accent-500/30 rounded text-xs">↑</kbd>
-                    </div>
-                  </div>
-                  <div className="flex items-center justify-between space-x-3">
-                    <span>{t('common.next')}:</span>
-                    <div className="flex space-x-1">
-                      <kbd className="px-1.5 py-0.5 bg-dark-700 border border-accent-500/30 rounded text-xs">→</kbd>
-                      <kbd className="px-1.5 py-0.5 bg-dark-700 border border-accent-500/30 rounded text-xs">↓</kbd>
-                      <kbd className="px-1.5 py-0.5 bg-dark-700 border border-accent-500/30 rounded text-xs">{t('app.hints.space')}</kbd>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              {/* 触摸手势 */}
-              <div className="border-t border-accent-500/20 pt-2">
-                <div className="text-gray-400 mb-1">{t('app.hints.touch')}:</div>
-                <div className="space-y-1">
-                  <div className="flex items-center justify-between space-x-3">
-                    <span>{t('common.previous')}:</span>
-                    <span className="text-accent-300">{t('app.hints.swipeRight')}</span>
-                  </div>
-                  <div className="flex items-center justify-between space-x-3">
-                    <span>{t('common.next')}:</span>
-                    <span className="text-accent-300">{t('app.hints.swipeLeft')}</span>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </motion.div>
+          </motion.div>
+        </div>
       </main>
 
       {/* Floating Action Button - Scroll to Top */}
@@ -450,16 +333,16 @@ function App() {
         initial={{ scale: 0 }}
         animate={{ scale: 1 }}
         transition={{ delay: 1, type: "spring" }}
-        className="fixed top-20 right-4 lg:right-8 z-40"
+        className="fixed top-20 right-4 lg:top-24 lg:right-8 z-40"
       >
         <motion.button
           whileHover={{ scale: 1.1, boxShadow: "0 0 30px rgba(0, 212, 255, 0.6)" }}
           whileTap={{ scale: 0.9 }}
-          className="bg-gradient-to-r from-accent-500 to-accent-600 text-white p-3 rounded-full shadow-glow hover:shadow-glow-lg transition-all duration-300 border border-accent-400/30"
+          className="bg-gradient-to-r from-accent-500 to-accent-600 text-white p-2.5 lg:p-3 rounded-full shadow-glow hover:shadow-glow-lg transition-all duration-300 border border-accent-400/30"
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           title={t('app.backToTop')}
         >
-          <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <svg className="w-4 h-4 lg:w-5 lg:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 10l7-7m0 0l7 7m-7-7v18" />
           </svg>
         </motion.button>

@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion'
-import { 
+import {
   Smartphone,
   Cloud,
   Brain,
@@ -13,123 +13,125 @@ import {
   Globe,
   CheckCircle
 } from 'lucide-react'
+import { useTranslation } from 'react-i18next'
 
 const ProductService = () => {
+  const { t } = useTranslation()
   const coreFeatures = [
     {
       icon: Smartphone,
-      title: '移动优先设计',
-      description: '专为移动设备优化的收银界面，支持平板和手机操作',
+      title: t('product.coreFeatures.mobileFirst.title'),
+      description: t('product.coreFeatures.mobileFirst.description'),
       color: 'from-accent-400 to-accent-600'
     },
     {
       icon: Cloud,
-      title: '云端部署',
-      description: '无需硬件投资，即开即用的云端SaaS服务',
+      title: t('product.coreFeatures.cloudDeployment.title'),
+      description: t('product.coreFeatures.cloudDeployment.description'),
       color: 'from-primary-400 to-primary-600'
     },
     {
       icon: Brain,
-      title: 'AI智能分析',
-      description: '基于机器学习的库存预警和销售预测',
+      title: t('product.coreFeatures.aiAnalytics.title'),
+      description: t('product.coreFeatures.aiAnalytics.description'),
       color: 'from-secondary-400 to-secondary-600'
     },
     {
       icon: Shield,
-      title: '数据安全',
-      description: '企业级加密，符合墨西哥数据保护法规',
+      title: t('product.coreFeatures.dataSecurity.title'),
+      description: t('product.coreFeatures.dataSecurity.description'),
       color: 'from-success-400 to-success-600'
     },
     {
       icon: CreditCard,
-      title: '多支付方式',
-      description: '支持现金、银行卡、移动支付等多种支付方式',
+      title: t('product.coreFeatures.multiPayment.title'),
+      description: t('product.coreFeatures.multiPayment.description'),
       color: 'from-warning-400 to-warning-600'
     },
     {
       icon: BarChart3,
-      title: '实时报表',
-      description: '实时销售数据分析和可视化报表',
+      title: t('product.coreFeatures.realTimeReports.title'),
+      description: t('product.coreFeatures.realTimeReports.description'),
       color: 'from-danger-400 to-danger-600'
     }
   ]
 
   const technicalAdvantages = [
     {
-      title: '轻量化架构',
-      description: '相比传统ERP系统，我们的解决方案更轻便、更易用',
+      title: t('product.technicalAdvantages.lightweight.title'),
+      description: t('product.technicalAdvantages.lightweight.description'),
       icon: '⚡'
     },
     {
-      title: '本地化优势',
-      description: '深度适配墨西哥本地业务需求和法规要求',
+      title: t('product.technicalAdvantages.localization.title'),
+      description: t('product.technicalAdvantages.localization.description'),
       icon: '🇲🇽'
     },
     {
-      title: '融合创新',
-      description: '融合收银、库存、财务、营销等多个业务模块',
+      title: t('product.technicalAdvantages.integration.title'),
+      description: t('product.technicalAdvantages.integration.description'),
       icon: '🔗'
     },
     {
-      title: 'AI驱动',
-      description: '基于AI的智能推荐和预测分析能力',
+      title: t('product.technicalAdvantages.aiDriven.title'),
+      description: t('product.technicalAdvantages.aiDriven.description'),
       icon: '🤖'
     }
   ]
 
   const useCases = [
     {
-      title: '小型零售店',
-      scenario: '墨西哥城小型零售店店主',
-      description: '使用Zicash移动POS应用为顾客结账，自动记录销售额和库存变动。每月末一键生成西班牙语销售报表和官方电子发票用于报税。',
-      benefits: ['自动库存管理', '一键报税', '数字化转型'],
+      title: t('product.useCases.retailStore.title'),
+      scenario: t('product.useCases.retailStore.scenario'),
+      description: t('product.useCases.retailStore.description'),
+      benefits: t('product.useCases.retailStore.benefits', { returnObjects: true }),
       icon: '🏪'
     },
     {
-      title: '批发商',
-      scenario: 'Central de Abasto批发商',
-      description: '服务50-80家零售商，使用Zicash自动同步订单和出货量，系统自动计算库存预警和推荐补货量。',
-      benefits: ['智能补货', '订单管理', '客户信用评分'],
+      title: t('product.useCases.wholesaler.title'),
+      scenario: t('product.useCases.wholesaler.scenario'),
+      description: t('product.useCases.wholesaler.description'),
+      benefits: t('product.useCases.wholesaler.benefits', { returnObjects: true }),
       icon: '📦'
     },
     {
-      title: '供应商',
-      scenario: '大型农贸批发中心供应商',
-      description: '系统自动聚合下游商户订单和销售数据，生成智能补货建议，支持数据驱动的供应链金融服务。',
-      benefits: ['需求预测', '供应链金融', '数据洞察'],
+      title: t('product.useCases.supplier.title'),
+      scenario: t('product.useCases.supplier.scenario'),
+      description: t('product.useCases.supplier.description'),
+      benefits: t('product.useCases.supplier.benefits', { returnObjects: true }),
       icon: '🚛'
     }
   ]
 
   const roadmap = [
     {
-      phase: '第一年',
-      title: '基础功能完善',
-      goals: ['完成高级系统开发', '上线AI库存预警', '获取100个种子用户'],
+      phase: t('product.roadmap.year1.phase'),
+      title: t('product.roadmap.year1.title'),
+      goals: t('product.roadmap.year1.goals', { returnObjects: true }),
       status: 'planning'
     },
     {
-      phase: '第二年',
-      title: '功能深化',
-      goals: ['电子发票100%通过率', '建设双语客服团队', '获取1000个客户'],
+      phase: t('product.roadmap.year2.phase'),
+      title: t('product.roadmap.year2.title'),
+      goals: t('product.roadmap.year2.goals', { returnObjects: true }),
       status: 'future'
     },
     {
-      phase: '第三年',
-      title: '业务拓展',
-      goals: ['开辟供应链金融', 'B2B2C模式尝试', '内容社区建设'],
+      phase: t('product.roadmap.year3.phase'),
+      title: t('product.roadmap.year3.title'),
+      goals: t('product.roadmap.year3.goals', { returnObjects: true }),
       status: 'future'
     },
     {
-      phase: '第四年',
-      title: '规模化',
-      goals: ['拆分业务线', '占据5%市场份额', '客户续费率80%+'],
+      phase: t('product.roadmap.year4.phase'),
+      title: t('product.roadmap.year4.title'),
+      goals: t('product.roadmap.year4.goals', { returnObjects: true }),
       status: 'future'
     }
   ]
 
   return (
-    <div className="space-y-12">
+    <div className="space-y-12 pb-16">
       {/* Header */}
       <motion.div
         initial={{ opacity: 0, y: 20 }}
@@ -137,10 +139,10 @@ const ProductService = () => {
         className="text-center"
       >
         <h1 className="text-4xl font-bold text-white mb-4">
-          产品与服务介绍
+          {t('product.title')}
         </h1>
         <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-          基于云端的轻量化智能收银SaaS系统，融合AI技术，为墨西哥中小商户提供全方位数字化解决方案
+          {t('product.subtitle')}
         </p>
       </motion.div>
 
@@ -151,7 +153,7 @@ const ProductService = () => {
         transition={{ delay: 0.2 }}
         className="bg-dark-800/30 backdrop-blur-sm border border-accent-500/20 rounded-xl p-8"
       >
-        <h2 className="text-2xl font-bold text-white mb-8 text-center">核心功能</h2>
+        <h2 className="text-2xl font-bold text-white mb-8 text-center">{t('product.coreFeatures.title')}</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {coreFeatures.map((feature, index) => {
             const Icon = feature.icon
@@ -182,7 +184,7 @@ const ProductService = () => {
         transition={{ delay: 0.8 }}
         className="bg-gradient-to-r from-accent-500/10 to-secondary-500/10 backdrop-blur-sm border border-accent-500/20 rounded-xl p-8"
       >
-        <h2 className="text-2xl font-bold text-white mb-8 text-center">技术优势</h2>
+        <h2 className="text-2xl font-bold text-white mb-8 text-center">{t('product.technicalAdvantages.title')}</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {technicalAdvantages.map((advantage, index) => (
             <motion.div
@@ -208,7 +210,7 @@ const ProductService = () => {
         transition={{ delay: 1.2 }}
         className="bg-dark-800/50 backdrop-blur-sm border border-accent-500/20 rounded-xl p-8"
       >
-        <h2 className="text-2xl font-bold text-white mb-8 text-center">应用场景</h2>
+        <h2 className="text-2xl font-bold text-white mb-8 text-center">{t('product.useCases.title')}</h2>
         <div className="space-y-8">
           {useCases.map((useCase, index) => (
             <motion.div
@@ -248,7 +250,7 @@ const ProductService = () => {
         transition={{ delay: 1.8 }}
         className="bg-dark-800/30 backdrop-blur-sm border border-accent-500/20 rounded-xl p-8"
       >
-        <h2 className="text-2xl font-bold text-white mb-8 text-center">发展路线图</h2>
+        <h2 className="text-2xl font-bold text-white mb-8 text-center">{t('product.roadmap.title')}</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {roadmap.map((phase, index) => (
             <motion.div

@@ -120,3 +120,8 @@ body {
 .backdrop-blur-xl {
   backdrop-filter: blur(24px);
 }
+
+/* Smooth scrolling for better UX */
+html {
+  scroll-behavior: smooth;
+}

@@ -101,7 +101,7 @@ const ProjectSummary = ({ currentPage, totalPages, onPrevious, onNext, isFirst, 
   ]
 
   return (
-    <div className="space-y-12">
+    <div className="space-y-12 pb-16">
       {/* Page Header with Navigation */}
       <PageHeader
         title={t('summary.title')}
