@@ -88,10 +88,10 @@ const CompanyIntroduction = () => {
         className="text-center"
       >
         <h1 className="text-4xl font-bold text-white mb-4">
-          公司介绍
+          {t('company.title')}
         </h1>
         <p className="text-xl text-gray-300 max-w-3xl mx-auto">
-          由经验丰富的技术和商业专家组成的创始团队，致力于为拉美市场提供创新的数字化解决方案
+          {t('company.subtitle')}
         </p>
       </motion.div>
 
@@ -127,7 +127,7 @@ const CompanyIntroduction = () => {
         transition={{ delay: 0.4 }}
         className="bg-dark-800/30 backdrop-blur-sm border border-accent-500/20 rounded-xl p-8"
       >
-        <h2 className="text-2xl font-bold text-white mb-8 text-center">核心创始团队</h2>
+        <h2 className="text-2xl font-bold text-white mb-8 text-center">{t('company.founders.title')}</h2>
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {founders.map((founder, index) => (
             <motion.div
@@ -159,7 +159,7 @@ const CompanyIntroduction = () => {
         transition={{ delay: 0.8 }}
         className="bg-gradient-to-r from-accent-500/10 to-secondary-500/10 backdrop-blur-sm border border-accent-500/20 rounded-xl p-8"
       >
-        <h2 className="text-2xl font-bold text-white mb-8 text-center">团队成就</h2>
+        <h2 className="text-2xl font-bold text-white mb-8 text-center">{t('company.achievements.title')}</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {achievements.map((achievement, index) => {
             const Icon = achievement.icon
@@ -191,13 +191,9 @@ const CompanyIntroduction = () => {
         className="bg-dark-800/50 backdrop-blur-sm border border-accent-500/20 rounded-xl p-8 text-center"
       >
         <Globe className="w-16 h-16 mx-auto mb-6 text-accent-400" />
-        <h2 className="text-2xl font-bold text-white mb-4">公司状态</h2>
-        <p className="text-gray-300 mb-4">
-          企业名称：暂时未成立主体
-        </p>
-        <p className="text-sm text-gray-400">
-          我们正在为项目寻找合适的投资伙伴，并将在融资完成后正式成立公司主体
-        </p>
+        <h2 className="text-2xl font-bold text-white mb-4">{t('company.status.title')}</h2>
+        <p className="text-gray-300 mb-4">{t('company.status.companyName')}</p>
+        <p className="text-sm text-gray-400">{t('company.status.description')}</p>
       </motion.div>
     </div>
   )

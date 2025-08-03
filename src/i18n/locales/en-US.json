@@ -76,6 +76,7 @@
   },
   "summary": {
     "title": "Project Summary",
+    "pageSubtitle": "Lightweight smart POS SaaS for Mexico—solving inventory accuracy issues, low digitalization among SMEs, and limited management efficiency. Provides decision support for domestic suppliers and micro-merchants through an AI-driven smart POS system to enable digital transformation and supply chain optimization.",
     "keyMetrics": {
       "funding": {
         "title": "Funding Required",
@@ -129,11 +130,57 @@
         "Integrated solution",
         "Flexible pricing strategy"
       ]
+    },
+    "valuePropositions": [
+      {
+        "title": "Best Value",
+        "description": "At least 30% cheaper than similar products"
+      },
+      {
+        "title": "Easy Deployment",
+        "description": "No hardware required, illiterate clerks can learn in 3-5 minutes"
+      },
+      {
+        "title": "Secure and Reliable",
+        "description": "Data is securely encrypted in the cloud with layered disclosure"
+      },
+      {
+        "title": "AI Driven",
+        "description": "AI market analysis and intelligent inventory alerts"
+      }
+    ],
+    "valuePropositionsTitle": "Core Value Proposition",
+    "businessModels": [
+      { "name": "Merchant Subscription", "description": "SaaS subscription fee" },
+      { "name": "AI Value-added Service", "description": "Intelligent analytics service" },
+      { "name": "Supply Chain Finance", "description": "Financial service commission" },
+      { "name": "Merchant Aggregation Platform", "description": "Platform transaction fee" }
+    ],
+    "businessModelsTitle": "Revenue Model",
+    "marketOpportunity": {
+      "title": "Market Opportunity",
+      "marketSize": {
+        "title": "Market Size",
+        "saas": "SaaS: $8.795B",
+        "erp": "ERP: $511M"
+      },
+      "growthRate": {
+        "title": "Growth Rate",
+        "saas": "SaaS: 13.9%",
+        "erp": "ERP: 4.3%"
+      },
+      "forecast": {
+        "title": "2030 Forecast",
+        "saas": "SaaS: $19.99B",
+        "erp": "ERP: $1.236B"
+      }
     }
   },
   "company": {
     "title": "Company Introduction",
+    "subtitle": "Founding team of experienced tech and business experts dedicated to providing innovative digital solutions for the Latin American market",
     "founders": {
+      "title": "Core Founding Team",
       "tangzhiyuan": {
         "name": "Tang Zhiyuan",
         "role": "Founder & CEO",
@@ -162,6 +209,7 @@
       }
     },
     "achievements": {
+      "title": "Team Achievements",
       "devices": {
         "metric": "Million+",
         "description": "Device stable operation experience"
@@ -178,6 +226,11 @@
         "metric": "Multiple",
         "description": "Well-known enterprise service experience"
       }
+    },
+    "status": {
+      "title": "Company Status",
+      "companyName": "Company Name: not yet established",
+      "description": "We are seeking suitable investment partners and will formally establish the company after financing"
     }
   }
 }

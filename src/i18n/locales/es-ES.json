@@ -76,6 +76,7 @@
   },
   "summary": {
     "title": "Resumen del Proyecto",
+    "pageSubtitle": "Plataforma SaaS de POS ligera para México: resuelve problemas de precisión de inventario, baja digitalización de las PyMEs y eficiencia de gestión limitada. Proporciona soporte de decisión para proveedores nacionales y microcomerciantes mediante un sistema POS inteligente impulsado por IA que permite la transformación digital y la optimización de la cadena de suministro.",
     "keyMetrics": {
       "funding": {
         "title": "Financiamiento Requerido",
@@ -129,11 +130,57 @@
         "Solución integrada",
         "Estrategia de precios flexible"
       ]
+    },
+    "valuePropositions": [
+      {
+        "title": "Mejor Valor",
+        "description": "Al menos un 30% más económico que productos similares"
+      },
+      {
+        "title": "Despliegue Fácil",
+        "description": "Sin hardware; dependientes analfabetos pueden aprender en 3-5 minutos"
+      },
+      {
+        "title": "Seguro y Confiable",
+        "description": "Los datos se cifran de forma segura en la nube con divulgación por niveles"
+      },
+      {
+        "title": "Impulsado por IA",
+        "description": "Análisis de mercado con IA y alertas inteligentes de inventario"
+      }
+    ],
+    "valuePropositionsTitle": "Propuesta de Valor Central",
+    "businessModels": [
+      { "name": "Suscripción de Comerciantes", "description": "Tarifa de suscripción SaaS" },
+      { "name": "Servicio de Valor Añadido IA", "description": "Servicio de análisis inteligente" },
+      { "name": "Finanzas de la Cadena de Suministro", "description": "Comisión de servicios financieros" },
+      { "name": "Plataforma de Agregación de Comerciantes", "description": "Comisión por transacciones de la plataforma" }
+    ],
+    "businessModelsTitle": "Modelo de Ingresos",
+    "marketOpportunity": {
+      "title": "Oportunidad de Mercado",
+      "marketSize": {
+        "title": "Tamaño de Mercado",
+        "saas": "SaaS: $8.795B",
+        "erp": "ERP: $511M"
+      },
+      "growthRate": {
+        "title": "Tasa de Crecimiento",
+        "saas": "SaaS: 13.9%",
+        "erp": "ERP: 4.3%"
+      },
+      "forecast": {
+        "title": "Pronóstico 2030",
+        "saas": "SaaS: $19.99B",
+        "erp": "ERP: $1.236B"
+      }
     }
   },
   "company": {
     "title": "Introducción de la Empresa",
+    "subtitle": "Equipo fundador de expertos en tecnología y negocios dedicado a ofrecer soluciones digitales innovadoras para el mercado latinoamericano",
     "founders": {
+      "title": "Equipo Fundador Principal",
       "tangzhiyuan": {
         "name": "Tang Zhiyuan",
         "role": "Fundador y CEO",
@@ -162,6 +209,7 @@
       }
     },
     "achievements": {
+      "title": "Logros del Equipo",
       "devices": {
         "metric": "Millón+",
         "description": "Experiencia en operación estable de dispositivos"
@@ -178,6 +226,11 @@
         "metric": "Múltiples",
         "description": "Experiencia en servicios empresariales reconocidos"
       }
+    },
+    "status": {
+      "title": "Estado de la Empresa",
+      "companyName": "Nombre de la empresa: aún no establecido",
+      "description": "Estamos buscando socios de inversión adecuados y estableceremos formalmente la empresa después de la financiación"
     }
   }
 }
