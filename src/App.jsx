@@ -16,6 +16,7 @@ import Appendix from './components/Appendix'
 
 function App() {
   const [activeSection, setActiveSection] = useState('cover')
+  const [isScrolling, setIsScrolling] = useState(false)
 
   // 页面顺序定义
   const pageOrder = [
@@ -25,6 +26,14 @@ function App() {
 
   // 获取当前页面索引
   const getCurrentPageIndex = () => pageOrder.indexOf(activeSection)
+
+  // 滚动到顶部的函数
+  const scrollToTop = () => {
+    window.scrollTo({
+      top: 0,
+      behavior: 'smooth'
+    })
+  }
 
   // 导航到上一页
   const goToPreviousPage = () => {
@@ -114,6 +123,26 @@ function App() {
     }
   }, [activeSection])
 
+  // 监听页面切换，自动滚动到顶部
+  useEffect(() => {
+    setIsScrolling(true)
+
+    // 延迟滚动，确保页面内容已经渲染
+    const timer = setTimeout(() => {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      })
+
+      // 滚动完成后隐藏指示器
+      setTimeout(() => {
+        setIsScrolling(false)
+      }, 500)
+    }, 150)
+
+    return () => clearTimeout(timer)
+  }, [activeSection])
+
   // 获取页面信息
   const getPageInfo = () => {
     const currentIndex = getCurrentPageIndex()
@@ -193,6 +222,27 @@ function App() {
             {pageInfo.current} / {pageInfo.total}
           </span>
         </motion.div>
+
+        {/* Scroll to Top Indicator */}
+        <AnimatePresence>
+          {isScrolling && (
+            <motion.div
+              initial={{ opacity: 0, scale: 0.8 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={{ opacity: 0, scale: 0.8 }}
+              className="fixed top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-50 bg-dark-800/95 backdrop-blur-sm border border-accent-500/50 rounded-xl px-6 py-4 shadow-glow"
+            >
+              <div className="flex items-center space-x-3">
+                <motion.div
+                  animate={{ rotate: 360 }}
+                  transition={{ duration: 1, repeat: Infinity, ease: "linear" }}
+                  className="w-5 h-5 border-2 border-accent-500 border-t-transparent rounded-full"
+                />
+                <span className="text-white text-sm font-medium">正在跳转...</span>
+              </div>
+            </motion.div>
+          )}
+        </AnimatePresence>
 
         <AnimatePresence mode="wait">
           <motion.div
