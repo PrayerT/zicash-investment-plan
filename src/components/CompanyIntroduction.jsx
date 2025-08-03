@@ -1,0 +1,203 @@
+import { motion } from 'framer-motion'
+import { 
+  Target,
+  Heart,
+  Users,
+  Award,
+  Globe,
+  Zap,
+  TrendingUp,
+  Building2
+} from 'lucide-react'
+
+const CompanyIntroduction = () => {
+  const founders = [
+    {
+      name: '汤致远',
+      role: '创始人兼CEO',
+      title: '技术战略与跨境架构专家',
+      description: '曾任黑鲨团队高级技术经理，负责帮助团队搭建底层框架，支撑全球百万设备稳定运行，系统并发能力提升150%',
+      avatar: '🚀'
+    },
+    {
+      name: '孙博文',
+      role: '联合创始人兼产品经理',
+      title: '商业化产品与规模化增长专家',
+      description: '打造月流水1.5亿级别互联网平台，上线90天实现盈亏平衡。曾主导多形态产品0-1搭建与公司产品体系构建',
+      avatar: '💼'
+    }
+  ]
+
+  const values = [
+    {
+      icon: Target,
+      title: '使命',
+      description: '成为拉美商业生态的智能中枢，让每一笔交易都点燃增长引擎',
+      color: 'from-accent-400 to-accent-600'
+    },
+    {
+      icon: Heart,
+      title: '愿景',
+      description: '通过极致本土化的数字工具，让墨西哥中小商户零门槛接入全球贸易网络',
+      color: 'from-secondary-400 to-secondary-600'
+    },
+    {
+      icon: Zap,
+      title: '价值观',
+      description: '创新驱动、客户至上、数据赋能、合作共赢',
+      color: 'from-warning-400 to-warning-600'
+    }
+  ]
+
+  const achievements = [
+    {
+      icon: Users,
+      metric: '百万级',
+      description: '设备稳定运行经验',
+      color: 'text-accent-400'
+    },
+    {
+      icon: TrendingUp,
+      metric: '1.5亿',
+      description: '月流水平台打造',
+      color: 'text-success-400'
+    },
+    {
+      icon: Award,
+      metric: '90天',
+      description: '实现盈亏平衡',
+      color: 'text-warning-400'
+    },
+    {
+      icon: Building2,
+      metric: '多家',
+      description: '知名企业服务经验',
+      color: 'text-secondary-400'
+    }
+  ]
+
+  return (
+    <div className="space-y-12">
+      {/* Header */}
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        className="text-center"
+      >
+        <h1 className="text-4xl font-bold text-white mb-4">
+          公司介绍
+        </h1>
+        <p className="text-xl text-gray-300 max-w-3xl mx-auto">
+          由经验丰富的技术和商业专家组成的创始团队，致力于为拉美市场提供创新的数字化解决方案
+        </p>
+      </motion.div>
+
+      {/* Mission & Vision */}
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.2 }}
+        className="grid grid-cols-1 lg:grid-cols-3 gap-6"
+      >
+        {values.map((value, index) => {
+          const Icon = value.icon
+          return (
+            <motion.div
+              key={index}
+              whileHover={{ scale: 1.02, y: -5 }}
+              className="bg-dark-800/50 backdrop-blur-sm border border-accent-500/20 rounded-xl p-8 text-center hover:border-accent-500/40 transition-all duration-300"
+            >
+              <div className={`w-16 h-16 mx-auto mb-6 bg-gradient-to-r ${value.color} rounded-xl flex items-center justify-center shadow-glow`}>
+                <Icon className="w-8 h-8 text-white" />
+              </div>
+              <h3 className="text-xl font-bold text-white mb-4">{value.title}</h3>
+              <p className="text-gray-300 leading-relaxed">{value.description}</p>
+            </motion.div>
+          )
+        })}
+      </motion.div>
+
+      {/* Founders */}
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.4 }}
+        className="bg-dark-800/30 backdrop-blur-sm border border-accent-500/20 rounded-xl p-8"
+      >
+        <h2 className="text-2xl font-bold text-white mb-8 text-center">核心创始团队</h2>
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+          {founders.map((founder, index) => (
+            <motion.div
+              key={index}
+              initial={{ opacity: 0, x: index % 2 === 0 ? -20 : 20 }}
+              animate={{ opacity: 1, x: 0 }}
+              transition={{ delay: 0.6 + index * 0.2 }}
+              whileHover={{ scale: 1.02 }}
+              className="bg-dark-900/50 border border-accent-500/10 rounded-xl p-6 hover:border-accent-500/30 transition-all duration-300"
+            >
+              <div className="flex items-start space-x-4">
+                <div className="text-4xl">{founder.avatar}</div>
+                <div className="flex-1">
+                  <h3 className="text-xl font-bold text-white mb-1">{founder.name}</h3>
+                  <p className="text-accent-400 font-medium mb-2">{founder.role}</p>
+                  <p className="text-secondary-400 text-sm font-medium mb-3">{founder.title}</p>
+                  <p className="text-gray-300 text-sm leading-relaxed">{founder.description}</p>
+                </div>
+              </div>
+            </motion.div>
+          ))}
+        </div>
+      </motion.div>
+
+      {/* Achievements */}
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.8 }}
+        className="bg-gradient-to-r from-accent-500/10 to-secondary-500/10 backdrop-blur-sm border border-accent-500/20 rounded-xl p-8"
+      >
+        <h2 className="text-2xl font-bold text-white mb-8 text-center">团队成就</h2>
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          {achievements.map((achievement, index) => {
+            const Icon = achievement.icon
+            return (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, scale: 0.8 }}
+                animate={{ opacity: 1, scale: 1 }}
+                transition={{ delay: 1 + index * 0.1 }}
+                whileHover={{ scale: 1.05 }}
+                className="text-center"
+              >
+                <div className="mb-4">
+                  <Icon className={`w-12 h-12 mx-auto ${achievement.color}`} />
+                </div>
+                <h3 className="text-2xl font-bold text-white mb-2">{achievement.metric}</h3>
+                <p className="text-gray-300 text-sm">{achievement.description}</p>
+              </motion.div>
+            )
+          })}
+        </div>
+      </motion.div>
+
+      {/* Company Status */}
+      <motion.div
+        initial={{ opacity: 0, y: 20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 1.2 }}
+        className="bg-dark-800/50 backdrop-blur-sm border border-accent-500/20 rounded-xl p-8 text-center"
+      >
+        <Globe className="w-16 h-16 mx-auto mb-6 text-accent-400" />
+        <h2 className="text-2xl font-bold text-white mb-4">公司状态</h2>
+        <p className="text-gray-300 mb-4">
+          企业名称：暂时未成立主体
+        </p>
+        <p className="text-sm text-gray-400">
+          我们正在为项目寻找合适的投资伙伴，并将在融资完成后正式成立公司主体
+        </p>
+      </motion.div>
+    </div>
+  )
+}
+
+export default CompanyIntroduction
