@@ -74,6 +74,51 @@ npm run build
 npm run preview
 ```
 
+## 🚀 快速部署到 Vercel
+
+### 方法一：使用部署脚本（推荐）
+
+#### Windows 用户
+```bash
+deploy.bat
+```
+
+#### Mac/Linux 用户
+```bash
+chmod +x deploy.sh
+./deploy.sh
+```
+
+### 方法二：手动部署
+
+#### 1. 安装 Vercel CLI
+```bash
+npm install -g vercel
+```
+
+#### 2. 登录 Vercel
+```bash
+vercel login
+```
+
+#### 3. 部署项目
+```bash
+vercel
+```
+
+#### 4. 生产部署
+```bash
+vercel --prod
+```
+
+### 方法三：通过 GitHub 自动部署
+
+1. 将代码推送到 GitHub
+2. 在 [vercel.com](https://vercel.com) 连接您的 GitHub 仓库
+3. Vercel 会自动检测 Vite 项目并部署
+
+详细部署指南请查看 [DEPLOYMENT.md](./DEPLOYMENT.md)
+
 ## 导航功能
 
 ### 🎯 多种导航方式
