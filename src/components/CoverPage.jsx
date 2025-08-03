@@ -12,7 +12,7 @@ import {
 
 // 封面页不需要PageHeader，保持原有的全屏设计
 
-const CoverPage = () => {
+const CoverPage = ({ onAuthRequired, isAuthenticated }) => {
   const keyHighlights = [
     {
       icon: DollarSign,
@@ -168,15 +168,38 @@ const CoverPage = () => {
           <p className="text-gray-400 mb-6">
             本投资计划书为机密文件，仅供指定投资人参考，未经书面许可不得传播
           </p>
-          <motion.div
+          <motion.button
             whileHover={{ scale: 1.05 }}
             whileTap={{ scale: 0.95 }}
-            className="inline-block"
+            onClick={() => {
+              if (!isAuthenticated) {
+                onAuthRequired()
+              }
+            }}
+            className="bg-gradient-to-r from-accent-500 to-secondary-500 text-white px-8 py-3 rounded-full font-semibold shadow-glow hover:shadow-glow-lg transition-all duration-300 cursor-pointer border-none outline-none"
           >
-            <div className="bg-gradient-to-r from-accent-500 to-secondary-500 text-white px-8 py-3 rounded-full font-semibold shadow-glow hover:shadow-glow-lg transition-all duration-300 cursor-pointer">
-              开始探索项目详情
-            </div>
-          </motion.div>
+            {isAuthenticated ? '继续浏览项目详情' : '开始探索项目详情'}
+          </motion.button>
+
+          {/* Password Hint */}
+          {!isAuthenticated && (
+            <motion.div
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 1.5 }}
+              className="mt-4 text-center"
+            >
+              <div className="bg-dark-800/50 backdrop-blur-sm border border-accent-500/20 rounded-lg px-4 py-3 inline-block">
+                <div className="flex items-center space-x-2 text-sm text-gray-300">
+                  <Shield className="w-4 h-4 text-accent-400" />
+                  <span>此文档需要密码验证才能访问</span>
+                </div>
+                <div className="text-xs text-gray-400 mt-1">
+                  点击上方按钮输入访问密码
+                </div>
+              </div>
+            </motion.div>
+          )}
         </motion.div>
       </motion.div>
 

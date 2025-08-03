@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import Sidebar from './components/Sidebar'
+import PasswordModal from './components/PasswordModal'
 import CoverPage from './components/CoverPage'
 import ProjectSummary from './components/ProjectSummary'
 import CompanyIntroduction from './components/CompanyIntroduction'
@@ -17,6 +18,11 @@ import Appendix from './components/Appendix'
 function App() {
   const [activeSection, setActiveSection] = useState('cover')
   const [isScrolling, setIsScrolling] = useState(false)
+  const [isAuthenticated, setIsAuthenticated] = useState(() => {
+    // 从sessionStorage读取认证状态（会话级别，关闭浏览器后失效）
+    return sessionStorage.getItem('zicash_authenticated') === 'true'
+  })
+  const [showPasswordModal, setShowPasswordModal] = useState(false)
 
   // 页面顺序定义
   const pageOrder = [
@@ -26,6 +32,29 @@ function App() {
 
   // 获取当前页面索引
   const getCurrentPageIndex = () => pageOrder.indexOf(activeSection)
+
+  // 认证相关函数
+  const handleAuthSuccess = () => {
+    setIsAuthenticated(true)
+    setShowPasswordModal(false)
+    // 保存认证状态到sessionStorage
+    sessionStorage.setItem('zicash_authenticated', 'true')
+    // 认证成功后跳转到项目摘要页
+    setActiveSection('summary')
+  }
+
+  const handleAuthRequired = () => {
+    if (!isAuthenticated) {
+      setShowPasswordModal(true)
+      return false
+    }
+    return true
+  }
+
+  // 检查页面是否需要认证
+  const requiresAuth = (section) => {
+    return section !== 'cover'
+  }
 
   // 滚动到顶部的函数
   const scrollToTop = () => {
@@ -39,7 +68,11 @@ function App() {
   const goToPreviousPage = () => {
     const currentIndex = getCurrentPageIndex()
     if (currentIndex > 0) {
-      setActiveSection(pageOrder[currentIndex - 1])
+      const targetSection = pageOrder[currentIndex - 1]
+      if (requiresAuth(targetSection) && !handleAuthRequired()) {
+        return
+      }
+      setActiveSection(targetSection)
     }
   }
 
@@ -47,8 +80,20 @@ function App() {
   const goToNextPage = () => {
     const currentIndex = getCurrentPageIndex()
     if (currentIndex < pageOrder.length - 1) {
-      setActiveSection(pageOrder[currentIndex + 1])
+      const targetSection = pageOrder[currentIndex + 1]
+      if (requiresAuth(targetSection) && !handleAuthRequired()) {
+        return
+      }
+      setActiveSection(targetSection)
     }
+  }
+
+  // 安全的页面切换函数
+  const navigateToSection = (section) => {
+    if (requiresAuth(section) && !handleAuthRequired()) {
+      return
+    }
+    setActiveSection(section)
   }
 
   // 键盘快捷键支持
@@ -162,7 +207,9 @@ function App() {
       onPrevious: goToPreviousPage,
       onNext: goToNextPage,
       isFirst: pageInfo.isFirst,
-      isLast: pageInfo.isLast
+      isLast: pageInfo.isLast,
+      onAuthRequired: handleAuthRequired,
+      isAuthenticated
     }
 
     switch (activeSection) {
@@ -209,7 +256,11 @@ function App() {
         <div className="absolute top-1/2 left-1/2 w-64 h-64 bg-primary-500/10 rounded-full blur-3xl animate-float" style={{animationDelay: '2s'}}></div>
       </div>
 
-      <Sidebar activeSection={activeSection} setActiveSection={setActiveSection} />
+      <Sidebar
+        activeSection={activeSection}
+        setActiveSection={navigateToSection}
+        isAuthenticated={isAuthenticated}
+      />
 
       <main className="flex-1 lg:ml-64 p-4 lg:p-8 overflow-y-auto pt-16 lg:pt-8 relative z-10">
         {/* Page Progress Indicator */}
@@ -410,6 +461,13 @@ function App() {
           </svg>
         </motion.button>
       </motion.div>
+
+      {/* Password Modal */}
+      <PasswordModal
+        isOpen={showPasswordModal}
+        onClose={() => setShowPasswordModal(false)}
+        onSuccess={handleAuthSuccess}
+      />
     </div>
   )
 }

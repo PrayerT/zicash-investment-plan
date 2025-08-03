@@ -19,7 +19,7 @@ import {
   Home
 } from 'lucide-react'
 
-const Sidebar = ({ activeSection, setActiveSection }) => {
+const Sidebar = ({ activeSection, setActiveSection, isAuthenticated }) => {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false)
 
   const menuItems = [
@@ -124,8 +124,11 @@ const Sidebar = ({ activeSection, setActiveSection }) => {
                   className={`w-full flex items-center space-x-3 px-4 py-3 rounded-xl text-left transition-all duration-300 group ${
                     isActive
                       ? 'bg-gradient-to-r from-accent-500 to-secondary-500 text-white shadow-glow border border-accent-400/30'
+                      : item.id !== 'cover' && !isAuthenticated
+                      ? 'text-gray-500 cursor-not-allowed border border-transparent opacity-50'
                       : 'text-gray-300 hover:bg-dark-800/50 hover:text-white hover:border-accent-500/20 border border-transparent'
                   }`}
+                  disabled={item.id !== 'cover' && !isAuthenticated}
                 >
                   <Icon className={`w-5 h-5 transition-colors ${
                     isActive ? 'text-white' : 'text-gray-400 group-hover:text-accent-400'
