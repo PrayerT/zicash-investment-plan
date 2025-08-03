@@ -65,47 +65,47 @@ const ProjectSummary = ({ currentPage, totalPages, onPrevious, onNext, isFirst, 
   const valuePropositions = [
     {
       icon: Zap,
-      title: t('summary.competitiveAdvantage.advantages.0'),
-      description: '对比同类产品价格优惠至少30%',
+      title: t('summary.valuePropositions.0.title'),
+      description: t('summary.valuePropositions.0.description'),
       color: 'text-warning-400',
       bgColor: 'from-warning-500/20 to-warning-600/20'
     },
     {
       icon: Globe,
-      title: t('summary.competitiveAdvantage.advantages.1'),
-      description: '无硬件直接部署，文盲店员3-5分钟可上手',
+      title: t('summary.valuePropositions.1.title'),
+      description: t('summary.valuePropositions.1.description'),
       color: 'text-accent-400',
       bgColor: 'from-accent-500/20 to-accent-600/20'
     },
     {
       icon: Shield,
-      title: '安全可靠',
-      description: '信息在云端安全加密，分层披露',
+      title: t('summary.valuePropositions.2.title'),
+      description: t('summary.valuePropositions.2.description'),
       color: 'text-success-400',
       bgColor: 'from-success-500/20 to-success-600/20'
     },
     {
       icon: Award,
-      title: 'AI驱动',
-      description: 'AI市场分析，智能库存预警',
+      title: t('summary.valuePropositions.3.title'),
+      description: t('summary.valuePropositions.3.description'),
       color: 'text-secondary-400',
       bgColor: 'from-secondary-500/20 to-secondary-600/20'
     }
   ]
 
   const businessModels = [
-    { name: '商家订阅', description: 'SaaS订阅费用', icon: '💳' },
-    { name: 'AI增值服务', description: '智能分析服务', icon: '🤖' },
-    { name: '供应链金融', description: '金融服务佣金', icon: '🏦' },
-    { name: '商户聚合平台', description: '平台交易抽成', icon: '🛒' }
+    { name: t('summary.businessModels.0.name'), description: t('summary.businessModels.0.description'), icon: '💳' },
+    { name: t('summary.businessModels.1.name'), description: t('summary.businessModels.1.description'), icon: '🤖' },
+    { name: t('summary.businessModels.2.name'), description: t('summary.businessModels.2.description'), icon: '🏦' },
+    { name: t('summary.businessModels.3.name'), description: t('summary.businessModels.3.description'), icon: '🛒' }
   ]
 
   return (
     <div className="space-y-12">
       {/* Page Header with Navigation */}
       <PageHeader
-        title="项目摘要"
-        subtitle="墨西哥轻量化智能收银SaaS项目 - 帮助墨西哥商家解决库存准确性不足、中小商户数字化程度低、管理效率有限等问题，为国内供应商和中小微商家提供决策支持。通过AI驱动的智能收银系统，实现商户数字化转型和供应链优化。"
+        title={t('summary.title')}
+        subtitle={t('summary.pageSubtitle')}
         currentPage={currentPage}
         totalPages={totalPages}
         onPrevious={onPrevious}
@@ -152,7 +152,7 @@ const ProjectSummary = ({ currentPage, totalPages, onPrevious, onNext, isFirst, 
         transition={{ delay: 0.6 }}
         className="bg-dark-800/30 backdrop-blur-sm border border-accent-500/20 rounded-xl p-8"
       >
-        <h2 className="text-2xl font-bold text-white mb-8 text-center">核心价值主张</h2>
+        <h2 className="text-2xl font-bold text-white mb-8 text-center">{t('summary.valuePropositionsTitle')}</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {valuePropositions.map((prop, index) => {
             const Icon = prop.icon
@@ -187,7 +187,7 @@ const ProjectSummary = ({ currentPage, totalPages, onPrevious, onNext, isFirst, 
         transition={{ delay: 1 }}
         className="bg-gradient-to-r from-accent-500/20 to-secondary-500/20 backdrop-blur-sm border border-accent-500/30 rounded-xl p-8"
       >
-        <h2 className="text-2xl font-bold text-white mb-8 text-center">盈利模式</h2>
+        <h2 className="text-2xl font-bold text-white mb-8 text-center">{t('summary.businessModelsTitle')}</h2>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
           {businessModels.map((model, index) => (
             <motion.div
@@ -215,22 +215,22 @@ const ProjectSummary = ({ currentPage, totalPages, onPrevious, onNext, isFirst, 
         transition={{ delay: 1.4 }}
         className="bg-dark-800/50 backdrop-blur-sm border border-accent-500/20 rounded-xl p-8 text-center"
       >
-        <h2 className="text-2xl font-bold text-white mb-6">市场机会</h2>
+        <h2 className="text-2xl font-bold text-white mb-6">{t('summary.marketOpportunity.title')}</h2>
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           <div className="space-y-2">
-            <h3 className="text-lg font-semibold text-accent-400">市场规模</h3>
-            <p className="text-white">SaaS: $87.95亿</p>
-            <p className="text-white">ERP: $5.11亿</p>
+            <h3 className="text-lg font-semibold text-accent-400">{t('summary.marketOpportunity.marketSize.title')}</h3>
+            <p className="text-white">{t('summary.marketOpportunity.marketSize.saas')}</p>
+            <p className="text-white">{t('summary.marketOpportunity.marketSize.erp')}</p>
           </div>
           <div className="space-y-2">
-            <h3 className="text-lg font-semibold text-success-400">增长率</h3>
-            <p className="text-white">SaaS: 13.9%</p>
-            <p className="text-white">ERP: 4.3%</p>
+            <h3 className="text-lg font-semibold text-success-400">{t('summary.marketOpportunity.growthRate.title')}</h3>
+            <p className="text-white">{t('summary.marketOpportunity.growthRate.saas')}</p>
+            <p className="text-white">{t('summary.marketOpportunity.growthRate.erp')}</p>
           </div>
           <div className="space-y-2">
-            <h3 className="text-lg font-semibold text-warning-400">2030年预测</h3>
-            <p className="text-white">SaaS: $199.9亿</p>
-            <p className="text-white">ERP: $12.36亿</p>
+            <h3 className="text-lg font-semibold text-warning-400">{t('summary.marketOpportunity.forecast.title')}</h3>
+            <p className="text-white">{t('summary.marketOpportunity.forecast.saas')}</p>
+            <p className="text-white">{t('summary.marketOpportunity.forecast.erp')}</p>
           </div>
         </div>
       </motion.div>

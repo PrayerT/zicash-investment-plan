@@ -76,6 +76,7 @@
   },
   "summary": {
     "title": "项目摘要",
+    "pageSubtitle": "墨西哥轻量化智能收银SaaS项目 - 帮助墨西哥商家解决库存准确性不足、中小商户数字化程度低、管理效率有限等问题，为国内供应商和中小微商家提供决策支持。通过AI驱动的智能收银系统，实现商户数字化转型和供应链优化。",
     "keyMetrics": {
       "funding": {
         "title": "融资需求",
@@ -129,11 +130,57 @@
         "一体化解决方案",
         "灵活定价策略"
       ]
+    },
+    "valuePropositions": [
+      {
+        "title": "极致性价比",
+        "description": "对比同类产品价格优惠至少30%"
+      },
+      {
+        "title": "易用部署",
+        "description": "无硬件直接部署，文盲店员3-5分钟可上手"
+      },
+      {
+        "title": "安全可靠",
+        "description": "信息在云端安全加密，分层披露"
+      },
+      {
+        "title": "AI驱动",
+        "description": "AI市场分析，智能库存预警"
+      }
+    ],
+    "valuePropositionsTitle": "核心价值主张",
+    "businessModels": [
+      { "name": "商家订阅", "description": "SaaS订阅费用" },
+      { "name": "AI增值服务", "description": "智能分析服务" },
+      { "name": "供应链金融", "description": "金融服务佣金" },
+      { "name": "商户聚合平台", "description": "平台交易抽成" }
+    ],
+    "businessModelsTitle": "盈利模式",
+    "marketOpportunity": {
+      "title": "市场机会",
+      "marketSize": {
+        "title": "市场规模",
+        "saas": "SaaS: $87.95亿",
+        "erp": "ERP: $5.11亿"
+      },
+      "growthRate": {
+        "title": "增长率",
+        "saas": "SaaS: 13.9%",
+        "erp": "ERP: 4.3%"
+      },
+      "forecast": {
+        "title": "2030年预测",
+        "saas": "SaaS: $199.9亿",
+        "erp": "ERP: $12.36亿"
+      }
     }
   },
   "company": {
     "title": "公司介绍",
+    "subtitle": "由经验丰富的技术和商业专家组成的创始团队，致力于为拉美市场提供创新的数字化解决方案",
     "founders": {
+      "title": "核心创始团队",
       "tangzhiyuan": {
         "name": "汤致远",
         "role": "创始人兼CEO",
@@ -162,6 +209,7 @@
       }
     },
     "achievements": {
+      "title": "团队成就",
       "devices": {
         "metric": "百万级",
         "description": "设备稳定运行经验"
@@ -178,6 +226,11 @@
         "metric": "多家",
         "description": "知名企业服务经验"
       }
+    },
+    "status": {
+      "title": "公司状态",
+      "companyName": "企业名称：暂时未成立主体",
+      "description": "我们正在为项目寻找合适的投资伙伴，并将在融资完成后正式成立公司主体"
     }
   }
 }
