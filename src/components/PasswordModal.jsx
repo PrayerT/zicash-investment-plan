@@ -9,8 +9,8 @@ const PasswordModal = ({ isOpen, onClose, onSuccess }) => {
   const [error, setError] = useState('')
   const [attempts, setAttempts] = useState(0)
 
-  // 设置密码（在实际项目中应该从环境变量或配置文件读取）
-  const CORRECT_PASSWORD = 'demo_password_change_me'
+  // 从环境变量读取密码，如果没有设置则使用默认密码
+  const CORRECT_PASSWORD = import.meta.env.VITE_ACCESS_PASSWORD || 'demo_password_change_me'
   const MAX_ATTEMPTS = 3
 
   const handleSubmit = async (e) => {

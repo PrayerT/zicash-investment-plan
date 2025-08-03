@@ -132,8 +132,21 @@ vercel --prod
   - 密码输入框支持显示/隐藏切换
   - 尝试次数超限后需要刷新页面重试
 
-### 修改密码
-要修改访问密码，请编辑 `src/components/PasswordModal.jsx` 文件中的 `CORRECT_PASSWORD` 常量。
+### 环境变量配置
+密码通过环境变量管理，支持在不同环境中使用不同的密码：
+
+#### 本地开发
+1. 复制 `.env.example` 为 `.env`
+2. 修改 `VITE_ACCESS_PASSWORD` 的值
+3. 重启开发服务器
+
+#### Vercel 部署
+1. 在 Vercel 项目设置中添加环境变量
+2. 变量名：`VITE_ACCESS_PASSWORD`
+3. 变量值：您的自定义密码
+4. 重新部署项目
+
+如果不设置环境变量，系统将使用默认密码 `demo_password_change_me`。
 
 ## 导航功能
 

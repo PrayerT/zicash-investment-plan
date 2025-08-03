@@ -94,13 +94,30 @@ git push -u origin main
 }
 ```
 
-## 🔧 环境变量（如需要）
+## 🔧 环境变量配置
 
-如果项目需要环境变量，在 Vercel 项目设置中添加：
-1. 进入项目 Dashboard
-2. 点击 "Settings"
+### 必需的环境变量
+
+#### VITE_ACCESS_PASSWORD
+- **用途**: 设置投资计划书的访问密码
+- **默认值**: `demo_password_change_me`
+- **配置方法**:
+
+1. 进入 Vercel 项目 Dashboard
+2. 点击 "Settings" 选项卡
 3. 选择 "Environment Variables"
-4. 添加所需的环境变量
+4. 添加新的环境变量：
+   - **Name**: `VITE_ACCESS_PASSWORD`
+   - **Value**: 您的自定义密码（例如：`your_secure_password_2025`）
+   - **Environment**: 选择 `Production`, `Preview`, `Development`（根据需要）
+5. 点击 "Save"
+6. 重新部署项目使环境变量生效
+
+### 安全建议
+- 使用强密码（建议包含字母、数字、特殊字符）
+- 定期更换密码
+- 不要在代码中硬编码密码
+- 确保只有授权人员知道密码
 
 ## 🌐 自定义域名
 
