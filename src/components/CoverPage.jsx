@@ -10,7 +10,6 @@ import {
   TrendingUp,
   DollarSign
 } from 'lucide-react'
-import LanguageSwitcher from './LanguageSwitcher'
 
 const CoverPage = ({ onAuthRequired, isAuthenticated }) => {
   const { t } = useTranslation()
@@ -44,11 +43,6 @@ const CoverPage = ({ onAuthRequired, isAuthenticated }) => {
 
   return (
     <div className="min-h-screen flex flex-col justify-center items-center relative overflow-hidden">
-      {/* Language Switcher */}
-      <div className="absolute top-6 right-6 z-50">
-        <LanguageSwitcher />
-      </div>
-
       {/* Animated Background Elements */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <motion.div
